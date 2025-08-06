@@ -1,0 +1,1001 @@
+data,campanha,segmento,regiao,estado,cidade,dispositivo,fonte_trafego,impressoes,cliques,conversoes,leads,custo,tempo_medio_sessao,taxa_rejeicao,CTR,CPC,CPA,CPL,taxa_conversao
+2025-03-02,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,Facebook,7770,445,349,271,7333.34,6.19,22.48,5.73,16.48,21.01,27.06,78.43
+2025-02-25,Natal 2024,Beleza,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,966,224,75,203,8668.45,6.21,66.65,23.19,38.7,115.58,42.7,33.48
+2025-03-04,Natal 2024,Moda,Nordeste,BA,Salvador,Desktop,Facebook,2185,318,258,294,57.75,9.93,59.4,14.55,0.18,0.22,0.2,81.13
+2025-04-25,Aniversário da Loja,Beleza,Sul,PR,Curitiba,Desktop,Tráfego Direto,3885,31,29,12,279.47,5.49,41.99,0.8,9.02,9.64,23.29,93.55
+2025-02-18,Aniversário da Loja,Educação,Sul,PR,Curitiba,Desktop,LinkedIn,2547,485,188,464,2366.07,1.36,59.47,19.04,4.88,12.59,5.1,38.76
+2025-06-15,Lançamento Produto X,Moda,Centro-Oeste,GO,Goiânia,Desktop,LinkedIn,2399,576,244,505,512.18,6.27,23.64,24.01,0.89,2.1,1.01,42.36
+2025-05-23,Lançamento Produto X,Tecnologia,Centro-Oeste,DF,Brasília,Desktop,Instagram,5893,397,89,316,5654.72,4.16,11.28,6.74,14.24,63.54,17.89,22.42
+2025-06-14,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,7541,349,92,264,392.17,9.14,30.7,4.63,1.12,4.26,1.49,26.36
+2025-02-21,Aniversário da Loja,Alimentos,Centro-Oeste,DF,Brasília,Desktop,LinkedIn,4443,397,2,390,2119.02,5.89,12.51,8.94,5.34,1059.51,5.43,0.5
+2025-04-17,Natal 2024,Educação,Norte,AM,Manaus,Desktop,Tráfego Direto,7373,565,162,202,8953.53,6.18,83.75,7.66,15.85,55.27,44.32,28.67
+2025-06-19,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Tablet,Facebook,8129,736,252,702,3287.04,4.19,31.71,9.05,4.47,13.04,4.68,34.24
+2025-06-09,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Google,9768,801,217,764,6089.99,3.12,33.7,8.2,7.6,28.06,7.97,27.09
+2025-05-11,Natal 2024,Educação,Sul,PR,Curitiba,Mobile,LinkedIn,564,530,344,129,2027.22,0.55,75.24,93.97,3.82,5.89,15.71,64.91
+2025-02-11,Black Friday,Alimentos,Centro-Oeste,DF,Brasília,Mobile,Facebook,7236,401,163,289,6079.3,9.3,62.09,5.54,15.16,37.3,21.04,40.65
+2025-02-20,Natal 2024,Beleza,Sul,RS,Porto Alegre,Tablet,Facebook,3599,144,72,12,3342.44,1.1,34.88,4.0,23.21,46.42,278.54,50.0
+2025-06-05,Black Friday,Tecnologia,Norte,AM,Manaus,Mobile,LinkedIn,9496,108,44,104,2783.48,5.83,40.63,1.14,25.77,63.26,26.76,40.74
+2025-07-12,Aniversário da Loja,Tecnologia,Sul,RS,Porto Alegre,Tablet,Instagram,8610,471,131,257,7231.21,2.74,30.49,5.47,15.35,55.2,28.14,27.81
+2025-05-12,Black Friday,Moda,Sudeste,SP,São Paulo,Mobile,LinkedIn,7438,402,207,15,1153.36,4.67,26.14,5.4,2.87,5.57,76.89,51.49
+2025-05-22,Natal 2024,Tecnologia,Sul,RS,Porto Alegre,Tablet,Instagram,1363,752,241,564,5654.59,7.11,21.15,55.17,7.52,23.46,10.03,32.05
+2025-03-03,Campanha Verão,Educação,Sul,PR,Curitiba,Tablet,LinkedIn,6874,758,655,171,2070.46,9.46,57.91,11.03,2.73,3.16,12.11,86.41
+2025-05-09,Lançamento Produto X,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,3657,805,578,682,8090.8,6.52,79.72,22.01,10.05,14.0,11.86,71.8
+2025-04-20,Lançamento Produto X,Beleza,Norte,AM,Manaus,Mobile,Tráfego Direto,4127,349,286,331,3277.23,1.66,38.5,8.46,9.39,11.46,9.9,81.95
+2025-04-27,Lançamento Produto X,Tecnologia,Nordeste,BA,Salvador,Desktop,Tráfego Direto,7892,394,377,283,4299.72,8.27,78.86,4.99,10.91,11.41,15.19,95.69
+2025-06-05,Natal 2024,Moda,Nordeste,PE,Recife,Desktop,Facebook,8026,719,456,411,4203.24,2.61,19.59,8.96,5.85,9.22,10.23,63.42
+2025-04-26,Campanha Verão,Beleza,Sudeste,MG,Belo Horizonte,Desktop,LinkedIn,1163,984,827,374,2226.7,5.8,42.31,84.61,2.26,2.69,5.95,84.04
+2025-02-15,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Tablet,Instagram,2353,506,442,52,2506.42,7.11,66.98,21.5,4.95,5.67,48.2,87.35
+2025-05-14,Natal 2024,Moda,Norte,AM,Manaus,Tablet,Tráfego Direto,2136,634,81,113,9767.32,4.4,12.64,29.68,15.41,120.58,86.44,12.78
+2025-07-23,Lançamento Produto X,Moda,Sul,RS,Porto Alegre,Mobile,LinkedIn,6355,234,129,147,6823.02,5.54,45.82,3.68,29.16,52.89,46.42,55.13
+2025-06-09,Campanha Verão,Moda,Sudeste,MG,Belo Horizonte,Tablet,Instagram,6035,256,68,183,7628.12,2.76,68.26,4.24,29.8,112.18,41.68,26.56
+2025-03-19,Black Friday,Beleza,Norte,AM,Manaus,Desktop,Instagram,2827,846,610,198,4018.3,8.26,73.87,29.93,4.75,6.59,20.29,72.1
+2025-05-05,Aniversário da Loja,Tecnologia,Norte,AM,Manaus,Desktop,Instagram,9839,196,70,93,8590.67,3.6,27.62,1.99,43.83,122.72,92.37,35.71
+2025-07-02,Aniversário da Loja,Beleza,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,2486,520,147,148,6469.47,2.16,65.28,20.92,12.44,44.01,43.71,28.27
+2025-06-10,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Desktop,Instagram,6259,560,338,473,2130.26,5.64,65.66,8.95,3.8,6.3,4.5,60.36
+2025-07-18,Black Friday,Moda,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,762,153,90,112,5574.25,5.53,29.35,20.08,36.43,61.94,49.77,58.82
+2025-07-18,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,5923,263,140,37,8832.23,2.29,32.31,4.44,33.58,63.09,238.71,53.23
+2025-05-16,Black Friday,Educação,Sudeste,MG,Belo Horizonte,Tablet,Facebook,2755,140,54,120,8883.31,8.58,84.85,5.08,63.45,164.51,74.03,38.57
+2025-03-14,Aniversário da Loja,Beleza,Sul,RS,Porto Alegre,Mobile,Facebook,6039,431,104,340,5827.83,4.04,85.21,7.14,13.52,56.04,17.14,24.13
+2025-04-17,Black Friday,Alimentos,Norte,AM,Manaus,Mobile,Instagram,2700,870,338,706,6934.36,6.69,27.94,32.22,7.97,20.52,9.82,38.85
+2025-04-29,Aniversário da Loja,Educação,Nordeste,PE,Recife,Desktop,Facebook,8852,589,398,277,1829.29,3.98,69.53,6.65,3.11,4.6,6.6,67.57
+2025-03-03,Natal 2024,Alimentos,Sul,PR,Curitiba,Desktop,Tráfego Direto,1718,410,128,33,5448.28,5.33,60.91,23.86,13.29,42.56,165.1,31.22
+2025-04-12,Black Friday,Beleza,Norte,AM,Manaus,Desktop,Google,1545,759,670,38,9789.98,5.12,82.49,49.13,12.9,14.61,257.63,88.27
+2025-06-15,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Desktop,Google,725,286,286,97,5790.19,5.18,25.62,39.45,20.25,20.25,59.69,100.0
+2025-04-05,Natal 2024,Beleza,Centro-Oeste,DF,Brasília,Desktop,Instagram,8496,825,659,516,291.94,6.63,24.17,9.71,0.35,0.44,0.57,79.88
+2025-06-22,Black Friday,Beleza,Nordeste,PE,Recife,Desktop,Tráfego Direto,9935,167,46,117,8840.77,7.6,86.25,1.68,52.94,192.19,75.56,27.54
+2025-07-18,Campanha Verão,Tecnologia,Centro-Oeste,GO,Goiânia,Mobile,LinkedIn,3920,506,302,181,5744.31,9.81,16.03,12.91,11.35,19.02,31.74,59.68
+2025-07-16,Natal 2024,Moda,Sul,PR,Curitiba,Tablet,LinkedIn,1480,937,161,256,4878.53,4.04,41.58,63.31,5.21,30.3,19.06,17.18
+2025-06-08,Campanha Verão,Educação,Centro-Oeste,DF,Brasília,Mobile,Google,7209,579,323,288,6727.88,3.91,30.33,8.03,11.62,20.83,23.36,55.79
+2025-05-29,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,1909,995,785,104,6985.31,7.17,38.76,52.12,7.02,8.9,67.17,78.89
+2025-02-08,Black Friday,Tecnologia,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,6096,691,538,408,9136.74,5.36,50.12,11.34,13.22,16.98,22.39,77.86
+2025-03-13,Black Friday,Educação,Nordeste,PE,Recife,Desktop,Instagram,5280,29,1,8,7034.57,8.06,81.2,0.55,242.57,7034.57,879.32,3.45
+2025-04-04,Black Friday,Moda,Nordeste,PE,Recife,Mobile,Tráfego Direto,7114,152,92,98,985.12,5.99,12.88,2.14,6.48,10.71,10.05,60.53
+2025-08-02,Natal 2024,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,Google,4269,584,190,125,8397.39,8.67,30.02,13.68,14.38,44.2,67.18,32.53
+2025-06-30,Black Friday,Educação,Sul,PR,Curitiba,Mobile,LinkedIn,5277,847,783,54,5393.97,3.6,76.23,16.05,6.37,6.89,99.89,92.44
+2025-02-05,Campanha Verão,Moda,Sul,PR,Curitiba,Desktop,LinkedIn,6191,629,5,103,899.21,0.99,52.51,10.16,1.43,179.84,8.73,0.79
+2025-04-03,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Mobile,Instagram,4642,876,823,820,1370.82,9.71,67.17,18.87,1.56,1.67,1.67,93.95
+2025-03-05,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Desktop,Facebook,5252,129,63,19,4417.77,1.25,12.03,2.46,34.25,70.12,232.51,48.84
+2025-07-13,Black Friday,Moda,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,8808,839,791,127,6974.94,4.39,23.86,9.53,8.31,8.82,54.92,94.28
+2025-06-24,Lançamento Produto X,Moda,Sudeste,SP,São Paulo,Desktop,Tráfego Direto,1012,760,96,638,984.04,2.24,84.77,75.1,1.29,10.25,1.54,12.63
+2025-06-24,Aniversário da Loja,Beleza,Nordeste,PE,Recife,Desktop,Google,3843,198,192,191,4384.95,7.44,13.82,5.15,22.15,22.84,22.96,96.97
+2025-02-23,Natal 2024,Tecnologia,Norte,AM,Manaus,Desktop,Tráfego Direto,4749,665,435,86,193.22,1.6,13.68,14.0,0.29,0.44,2.25,65.41
+2025-07-16,Black Friday,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,2641,759,453,204,220.75,7.75,74.55,28.74,0.29,0.49,1.08,59.68
+2025-06-28,Aniversário da Loja,Beleza,Sul,PR,Curitiba,Desktop,Tráfego Direto,7921,743,357,23,528.19,9.52,80.93,9.38,0.71,1.48,22.96,48.05
+2025-03-01,Campanha Verão,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,7890,915,762,659,5056.21,8.64,62.7,11.6,5.53,6.64,7.67,83.28
+2025-06-04,Lançamento Produto X,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,Instagram,5111,25,24,16,6442.07,0.75,56.86,0.49,257.68,268.42,402.63,96.0
+2025-02-23,Lançamento Produto X,Educação,Sul,PR,Curitiba,Desktop,Instagram,1351,673,380,545,4609.62,5.68,85.32,49.81,6.85,12.13,8.46,56.46
+2025-04-11,Lançamento Produto X,Moda,Nordeste,PE,Recife,Desktop,LinkedIn,8502,586,417,168,9058.24,2.36,15.55,6.89,15.46,21.72,53.92,71.16
+2025-05-03,Aniversário da Loja,Moda,Centro-Oeste,GO,Goiânia,Desktop,Tráfego Direto,6226,311,253,242,6845.92,1.18,35.52,5.0,22.01,27.06,28.29,81.35
+2025-07-21,Aniversário da Loja,Alimentos,Sul,PR,Curitiba,Desktop,Instagram,917,124,105,7,1225.74,7.12,60.32,13.52,9.88,11.67,175.11,84.68
+2025-06-02,Black Friday,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,912,385,217,277,9677.43,5.71,43.88,42.21,25.14,44.6,34.94,56.36
+2025-05-14,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,Tráfego Direto,3467,201,177,99,4155.55,4.03,72.11,5.8,20.67,23.48,41.98,88.06
+2025-06-26,Aniversário da Loja,Alimentos,Sudeste,SP,São Paulo,Tablet,Google,7306,199,37,12,4318.49,7.63,70.36,2.72,21.7,116.72,359.87,18.59
+2025-03-14,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,5468,807,273,62,4990.78,4.2,33.81,14.76,6.18,18.28,80.5,33.83
+2025-05-01,Lançamento Produto X,Alimentos,Sudeste,MG,Belo Horizonte,Tablet,Facebook,7686,186,100,140,9587.49,8.55,38.39,2.42,51.55,95.87,68.48,53.76
+2025-02-25,Black Friday,Alimentos,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,1217,744,384,564,5755.71,6.5,45.88,61.13,7.74,14.99,10.21,51.61
+2025-04-23,Natal 2024,Moda,Sul,RS,Porto Alegre,Tablet,LinkedIn,7766,405,25,379,2166.64,9.49,72.5,5.22,5.35,86.67,5.72,6.17
+2025-07-30,Natal 2024,Moda,Sul,RS,Porto Alegre,Mobile,Facebook,1562,118,53,42,9743.77,9.96,14.47,7.55,82.57,183.84,231.99,44.92
+2025-05-07,Black Friday,Educação,Sul,RS,Porto Alegre,Tablet,LinkedIn,7830,224,221,75,1214.82,1.86,70.92,2.86,5.42,5.5,16.2,98.66
+2025-03-31,Natal 2024,Moda,Norte,AM,Manaus,Desktop,Facebook,3039,922,253,230,886.86,7.16,15.82,30.34,0.96,3.51,3.86,27.44
+2025-06-18,Natal 2024,Alimentos,Norte,AM,Manaus,Tablet,Tráfego Direto,7438,643,194,517,5157.6,2.72,56.5,8.64,8.02,26.59,9.98,30.17
+2025-03-15,Campanha Verão,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,Instagram,1865,509,145,327,9860.71,7.66,40.1,27.29,19.37,68.0,30.16,28.49
+2025-04-07,Natal 2024,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Facebook,3986,796,445,182,7065.59,2.86,36.42,19.97,8.88,15.88,38.82,55.9
+2025-07-30,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,4768,662,220,638,610.22,1.63,19.4,13.88,0.92,2.77,0.96,33.23
+2025-03-11,Black Friday,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,LinkedIn,3572,396,348,190,4032.22,5.04,16.63,11.09,10.18,11.59,21.22,87.88
+2025-03-01,Black Friday,Alimentos,Sudeste,SP,São Paulo,Mobile,Facebook,1428,943,117,134,8030.99,9.79,54.48,66.04,8.52,68.64,59.93,12.41
+2025-07-08,Black Friday,Moda,Sul,RS,Porto Alegre,Mobile,Google,5410,158,80,118,9250.2,9.23,30.24,2.92,58.55,115.63,78.39,50.63
+2025-02-11,Black Friday,Tecnologia,Nordeste,PE,Recife,Mobile,Instagram,6690,242,49,14,2980.21,9.96,65.75,3.62,12.31,60.82,212.87,20.25
+2025-06-10,Black Friday,Tecnologia,Sul,RS,Porto Alegre,Desktop,Facebook,3830,665,471,12,9589.09,1.05,41.56,17.36,14.42,20.36,799.09,70.83
+2025-06-25,Lançamento Produto X,Alimentos,Nordeste,BA,Salvador,Desktop,Instagram,8075,677,373,8,1738.32,6.65,41.06,8.38,2.57,4.66,217.29,55.1
+2025-07-29,Aniversário da Loja,Educação,Centro-Oeste,DF,Brasília,Tablet,Tráfego Direto,7983,187,28,101,9745.23,9.87,65.85,2.34,52.11,348.04,96.49,14.97
+2025-05-12,Natal 2024,Moda,Centro-Oeste,DF,Brasília,Mobile,Facebook,7812,210,161,205,6863.08,2.04,82.87,2.69,32.68,42.63,33.48,76.67
+2025-02-18,Lançamento Produto X,Moda,Centro-Oeste,GO,Goiânia,Desktop,Tráfego Direto,3824,399,82,371,7270.91,6.33,43.46,10.43,18.22,88.67,19.6,20.55
+2025-07-25,Lançamento Produto X,Alimentos,Nordeste,BA,Salvador,Mobile,Tráfego Direto,3371,807,242,251,499.93,0.75,40.12,23.94,0.62,2.07,1.99,29.99
+2025-08-01,Natal 2024,Educação,Norte,AM,Manaus,Tablet,Facebook,2693,233,177,11,5961.6,4.12,87.59,8.65,25.59,33.68,541.96,75.97
+2025-06-14,Natal 2024,Educação,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,7438,698,461,610,416.38,1.77,11.09,9.38,0.6,0.9,0.68,66.05
+2025-03-01,Black Friday,Alimentos,Norte,AM,Manaus,Mobile,Google,2500,718,645,437,5872.24,7.4,70.57,28.72,8.18,9.1,13.44,89.83
+2025-06-10,Aniversário da Loja,Alimentos,Centro-Oeste,DF,Brasília,Tablet,Google,4678,154,85,78,2090.2,2.89,31.98,3.29,13.57,24.59,26.8,55.19
+2025-02-20,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Tablet,LinkedIn,8439,455,449,369,7582.14,0.95,31.49,5.39,16.66,16.89,20.55,98.68
+2025-02-13,Campanha Verão,Alimentos,Centro-Oeste,DF,Brasília,Tablet,Facebook,749,683,438,118,8322.15,3.42,75.31,91.19,12.18,19.0,70.53,64.13
+2025-05-20,Campanha Verão,Educação,Sul,PR,Curitiba,Tablet,Facebook,8927,398,222,251,4064.65,1.77,12.3,4.46,10.21,18.31,16.19,55.78
+2025-06-08,Aniversário da Loja,Alimentos,Centro-Oeste,GO,Goiânia,Mobile,Tráfego Direto,1752,862,578,75,2168.99,1.8,11.16,49.2,2.52,3.75,28.92,67.05
+2025-04-03,Lançamento Produto X,Alimentos,Sudeste,SP,São Paulo,Desktop,LinkedIn,7449,315,98,286,5570.42,1.36,68.11,4.23,17.68,56.84,19.48,31.11
+2025-04-24,Aniversário da Loja,Alimentos,Centro-Oeste,GO,Goiânia,Mobile,LinkedIn,4761,490,472,335,3995.6,6.41,78.99,10.29,8.15,8.47,11.93,96.33
+2025-03-19,Black Friday,Beleza,Nordeste,PE,Recife,Mobile,Facebook,2680,806,138,184,8428.81,7.8,15.3,30.07,10.46,61.08,45.81,17.12
+2025-07-08,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,4664,555,53,450,3321.08,6.52,29.21,11.9,5.98,62.66,7.38,9.55
+2025-05-04,Natal 2024,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,Instagram,2406,120,23,55,5868.42,4.3,65.81,4.99,48.9,255.15,106.7,19.17
+2025-08-04,Black Friday,Tecnologia,Sul,PR,Curitiba,Desktop,Google,9591,369,184,281,8973.04,5.0,63.4,3.85,24.32,48.77,31.93,49.86
+2025-04-17,Campanha Verão,Beleza,Sul,PR,Curitiba,Desktop,LinkedIn,7277,60,19,21,1730.9,3.15,24.16,0.82,28.85,91.1,82.42,31.67
+2025-04-07,Aniversário da Loja,Tecnologia,Nordeste,BA,Salvador,Tablet,LinkedIn,7481,522,233,346,8947.46,1.72,36.41,6.98,17.14,38.4,25.86,44.64
+2025-03-27,Campanha Verão,Tecnologia,Nordeste,PE,Recife,Desktop,Google,7740,803,249,47,6297.61,1.28,79.89,10.37,7.84,25.29,133.99,31.01
+2025-06-29,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,3378,57,17,26,8689.6,1.3,57.78,1.69,152.45,511.15,334.22,29.82
+2025-06-04,Natal 2024,Beleza,Nordeste,PE,Recife,Desktop,Google,6311,728,303,639,9244.22,2.74,70.8,11.54,12.7,30.51,14.47,41.62
+2025-02-25,Black Friday,Educação,Nordeste,PE,Recife,Tablet,Tráfego Direto,2625,225,130,109,670.3,1.9,20.65,8.57,2.98,5.16,6.15,57.78
+2025-04-28,Aniversário da Loja,Alimentos,Norte,AM,Manaus,Mobile,Tráfego Direto,5622,632,363,508,1116.36,4.75,52.61,11.24,1.77,3.08,2.2,57.44
+2025-06-09,Campanha Verão,Beleza,Norte,AM,Manaus,Mobile,Facebook,3586,201,119,28,249.71,3.56,26.92,5.61,1.24,2.1,8.92,59.2
+2025-06-19,Campanha Verão,Alimentos,Nordeste,PE,Recife,Desktop,Instagram,8141,135,44,25,8910.75,6.14,64.33,1.66,66.01,202.52,356.43,32.59
+2025-04-16,Campanha Verão,Tecnologia,Norte,AM,Manaus,Mobile,LinkedIn,8758,242,109,146,914.86,5.6,56.95,2.76,3.78,8.39,6.27,45.04
+2025-07-19,Lançamento Produto X,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,8443,945,369,748,1319.42,3.2,39.05,11.19,1.4,3.58,1.76,39.05
+2025-04-07,Aniversário da Loja,Moda,Centro-Oeste,DF,Brasília,Desktop,Facebook,5901,329,226,315,9865.83,6.25,28.98,5.58,29.99,43.65,31.32,68.69
+2025-02-16,Campanha Verão,Tecnologia,Sul,PR,Curitiba,Tablet,Facebook,2233,591,503,516,8515.63,1.33,74.47,26.47,14.41,16.93,16.5,85.11
+2025-05-03,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,4235,832,137,759,563.77,0.67,65.76,19.65,0.68,4.12,0.74,16.47
+2025-02-12,Campanha Verão,Moda,Nordeste,PE,Recife,Desktop,LinkedIn,9611,232,6,66,5781.18,9.22,10.42,2.41,24.92,963.53,87.59,2.59
+2025-07-04,Aniversário da Loja,Moda,Nordeste,BA,Salvador,Tablet,LinkedIn,617,615,504,574,9297.29,5.79,55.73,99.68,15.12,18.45,16.2,81.95
+2025-07-21,Natal 2024,Alimentos,Nordeste,PE,Recife,Mobile,LinkedIn,6816,309,133,118,7123.98,2.4,68.9,4.53,23.05,53.56,60.37,43.04
+2025-03-05,Aniversário da Loja,Beleza,Nordeste,BA,Salvador,Tablet,Facebook,6783,568,1,90,7689.41,1.33,50.49,8.37,13.54,7689.41,85.44,0.18
+2025-02-26,Black Friday,Alimentos,Nordeste,PE,Recife,Mobile,LinkedIn,7488,268,161,178,4569.97,5.71,53.91,3.58,17.05,28.38,25.67,60.07
+2025-04-01,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Tablet,LinkedIn,7541,22,8,2,924.29,1.82,10.22,0.29,42.01,115.54,462.14,36.36
+2025-02-16,Campanha Verão,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,Tráfego Direto,3324,980,911,920,6080.71,8.05,18.54,29.48,6.2,6.67,6.61,92.96
+2025-05-16,Campanha Verão,Beleza,Sudeste,SP,São Paulo,Tablet,Google,2104,327,236,137,2089.77,4.1,84.12,15.54,6.39,8.85,15.25,72.17
+2025-05-12,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,3891,927,572,832,7826.07,8.37,70.04,23.82,8.44,13.68,9.41,61.7
+2025-03-13,Lançamento Produto X,Educação,Sudeste,SP,São Paulo,Mobile,Facebook,7441,300,213,165,8155.02,6.82,51.85,4.03,27.18,38.29,49.42,71.0
+2025-02-04,Lançamento Produto X,Alimentos,Nordeste,PE,Recife,Mobile,Instagram,4727,610,42,89,6845.67,4.79,67.1,12.9,11.22,162.99,76.92,6.89
+2025-06-04,Lançamento Produto X,Moda,Nordeste,BA,Salvador,Mobile,Google,7443,700,637,422,5420.82,4.67,56.2,9.4,7.74,8.51,12.85,91.0
+2025-03-16,Natal 2024,Alimentos,Norte,AM,Manaus,Desktop,Google,2692,234,194,206,712.86,2.68,53.43,8.69,3.05,3.67,3.46,82.91
+2025-06-13,Natal 2024,Tecnologia,Sudeste,SP,São Paulo,Desktop,Google,8889,655,579,391,7318.96,7.09,23.34,7.37,11.17,12.64,18.72,88.4
+2025-07-06,Black Friday,Tecnologia,Centro-Oeste,GO,Goiânia,Desktop,LinkedIn,6242,678,289,478,8944.23,7.99,22.13,10.86,13.19,30.95,18.71,42.63
+2025-02-21,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,1620,420,289,254,2085.22,7.28,49.52,25.93,4.96,7.22,8.21,68.81
+2025-05-10,Black Friday,Beleza,Centro-Oeste,DF,Brasília,Tablet,Google,2365,874,118,806,5387.99,4.1,46.56,36.96,6.16,45.66,6.68,13.5
+2025-07-15,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Tablet,Google,8363,24,8,5,4889.26,4.39,71.75,0.29,203.72,611.16,977.85,33.33
+2025-06-29,Aniversário da Loja,Educação,Sul,RS,Porto Alegre,Mobile,Facebook,594,301,282,299,6010.34,8.35,86.73,50.67,19.97,21.31,20.1,93.69
+2025-02-13,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,6666,824,346,302,6168.76,9.16,21.13,12.36,7.49,17.83,20.43,41.99
+2025-06-01,Natal 2024,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Instagram,1484,632,616,460,1067.02,9.23,73.21,42.59,1.69,1.73,2.32,97.47
+2025-05-04,Campanha Verão,Alimentos,Norte,AM,Manaus,Desktop,Tráfego Direto,4376,849,127,106,7723.9,4.06,15.51,19.4,9.1,60.82,72.87,14.96
+2025-06-25,Natal 2024,Educação,Centro-Oeste,DF,Brasília,Mobile,Google,4646,38,14,22,9111.33,1.67,28.87,0.82,239.77,650.81,414.15,36.84
+2025-02-05,Lançamento Produto X,Educação,Nordeste,BA,Salvador,Tablet,Facebook,3917,631,420,182,8383.03,3.66,34.92,16.11,13.29,19.96,46.06,66.56
+2025-05-15,Black Friday,Beleza,Nordeste,BA,Salvador,Tablet,Instagram,7014,945,911,661,3824.09,7.57,26.45,13.47,4.05,4.2,5.79,96.4
+2025-07-01,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Mobile,LinkedIn,6956,126,26,41,1186.96,4.44,79.08,1.81,9.42,45.65,28.95,20.63
+2025-08-01,Lançamento Produto X,Alimentos,Centro-Oeste,GO,Goiânia,Desktop,Google,8473,395,391,210,4834.33,9.23,56.97,4.66,12.24,12.36,23.02,98.99
+2025-05-27,Campanha Verão,Tecnologia,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,9646,885,763,179,2519.85,5.99,23.24,9.17,2.85,3.3,14.08,86.21
+2025-03-28,Campanha Verão,Alimentos,Centro-Oeste,GO,Goiânia,Desktop,LinkedIn,4072,865,161,177,7815.93,3.14,27.61,21.24,9.04,48.55,44.16,18.61
+2025-04-08,Black Friday,Educação,Centro-Oeste,DF,Brasília,Desktop,Instagram,6088,58,7,17,9612.65,1.91,43.17,0.95,165.74,1373.24,565.45,12.07
+2025-03-06,Lançamento Produto X,Alimentos,Sul,RS,Porto Alegre,Tablet,Instagram,5682,710,360,561,3030.98,3.44,41.79,12.5,4.27,8.42,5.4,50.7
+2025-05-05,Natal 2024,Beleza,Norte,AM,Manaus,Desktop,Google,2982,900,723,318,2091.14,2.31,12.92,30.18,2.32,2.89,6.58,80.33
+2025-02-15,Campanha Verão,Educação,Sul,PR,Curitiba,Tablet,Facebook,8977,153,19,18,2975.74,7.28,52.21,1.7,19.45,156.62,165.32,12.42
+2025-02-08,Campanha Verão,Educação,Nordeste,PE,Recife,Desktop,Google,7145,997,113,114,4995.27,7.77,18.24,13.95,5.01,44.21,43.82,11.33
+2025-05-14,Black Friday,Educação,Sul,RS,Porto Alegre,Tablet,Facebook,3835,934,55,871,7544.8,3.09,81.79,24.35,8.08,137.18,8.66,5.89
+2025-05-28,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,6805,389,87,55,1603.72,7.3,62.71,5.72,4.12,18.43,29.16,22.37
+2025-03-28,Lançamento Produto X,Educação,Norte,AM,Manaus,Tablet,Tráfego Direto,1332,322,247,255,246.12,1.49,73.99,24.17,0.76,1.0,0.97,76.71
+2025-02-26,Lançamento Produto X,Educação,Centro-Oeste,DF,Brasília,Mobile,Instagram,7222,60,33,28,2419.92,1.44,29.45,0.83,40.33,73.33,86.43,55.0
+2025-02-10,Black Friday,Moda,Sul,RS,Porto Alegre,Tablet,Facebook,3038,921,452,500,6697.45,2.45,33.45,30.32,7.27,14.82,13.39,49.08
+2025-03-18,Natal 2024,Beleza,Centro-Oeste,DF,Brasília,Tablet,Facebook,1443,987,7,330,900.81,2.47,12.12,68.4,0.91,128.69,2.73,0.71
+2025-03-26,Black Friday,Educação,Sul,PR,Curitiba,Mobile,Tráfego Direto,3952,924,548,285,4243.17,8.98,75.4,23.38,4.59,7.74,14.89,59.31
+2025-04-25,Aniversário da Loja,Alimentos,Norte,AM,Manaus,Desktop,Facebook,6535,532,386,471,390.57,8.39,37.62,8.14,0.73,1.01,0.83,72.56
+2025-07-28,Black Friday,Alimentos,Sul,RS,Porto Alegre,Desktop,Instagram,1779,743,226,53,2979.93,9.51,71.09,41.77,4.01,13.19,56.23,30.42
+2025-06-04,Aniversário da Loja,Tecnologia,Sudeste,SP,São Paulo,Mobile,Google,3179,68,14,9,5439.26,6.52,30.63,2.14,79.99,388.52,604.36,20.59
+2025-07-26,Aniversário da Loja,Alimentos,Sudeste,SP,São Paulo,Tablet,Facebook,6377,287,235,4,1366.15,9.06,65.3,4.5,4.76,5.81,341.54,81.88
+2025-03-08,Natal 2024,Moda,Nordeste,PE,Recife,Tablet,Instagram,9496,84,70,18,5320.13,8.24,49.85,0.88,63.33,76.0,295.56,83.33
+2025-05-04,Campanha Verão,Educação,Nordeste,PE,Recife,Mobile,Facebook,7684,686,153,378,7216.02,1.51,21.2,8.93,10.52,47.16,19.09,22.3
+2025-06-30,Lançamento Produto X,Educação,Sudeste,SP,São Paulo,Desktop,Google,2574,834,287,646,7335.24,2.88,60.65,32.4,8.8,25.56,11.35,34.41
+2025-02-28,Campanha Verão,Moda,Nordeste,BA,Salvador,Tablet,Google,9146,915,685,401,4216.77,4.14,51.51,10.0,4.61,6.16,10.52,74.86
+2025-07-13,Black Friday,Beleza,Sudeste,MG,Belo Horizonte,Mobile,Google,4725,831,363,705,873.85,6.23,29.63,17.59,1.05,2.41,1.24,43.68
+2025-08-03,Natal 2024,Beleza,Sul,PR,Curitiba,Mobile,Tráfego Direto,8840,788,296,11,3588.94,7.33,33.77,8.91,4.55,12.12,326.27,37.56
+2025-03-08,Aniversário da Loja,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,LinkedIn,9942,319,98,55,6653.53,9.4,68.61,3.21,20.86,67.89,120.97,30.72
+2025-07-02,Campanha Verão,Alimentos,Nordeste,PE,Recife,Tablet,LinkedIn,5908,771,548,751,2659.53,6.15,14.11,13.05,3.45,4.85,3.54,71.08
+2025-05-25,Aniversário da Loja,Beleza,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,7601,516,365,482,6252.16,5.01,37.55,6.79,12.12,17.13,12.97,70.74
+2025-08-01,Black Friday,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Google,2843,26,1,25,7064.01,6.18,46.77,0.91,271.69,7064.01,282.56,3.85
+2025-06-01,Black Friday,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,Google,8470,140,108,102,5922.8,3.93,17.33,1.65,42.31,54.84,58.07,77.14
+2025-04-27,Natal 2024,Educação,Sudeste,MG,Belo Horizonte,Mobile,Tráfego Direto,4590,826,17,330,6921.07,5.45,16.94,18.0,8.38,407.12,20.97,2.06
+2025-07-07,Lançamento Produto X,Moda,Nordeste,PE,Recife,Desktop,Instagram,8907,348,264,149,7602.41,7.38,60.98,3.91,21.85,28.8,51.02,75.86
+2025-04-06,Campanha Verão,Moda,Sul,RS,Porto Alegre,Tablet,Facebook,5819,546,466,89,6484.32,7.09,14.13,9.38,11.88,13.91,72.86,85.35
+2025-02-18,Aniversário da Loja,Tecnologia,Sul,RS,Porto Alegre,Mobile,Google,8738,297,266,16,9256.22,2.22,55.44,3.4,31.17,34.8,578.51,89.56
+2025-07-03,Black Friday,Tecnologia,Norte,AM,Manaus,Mobile,Facebook,890,791,335,629,7323.69,2.33,19.22,88.88,9.26,21.86,11.64,42.35
+2025-07-29,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,9518,736,477,594,7463.39,1.02,46.41,7.73,10.14,15.65,12.56,64.81
+2025-03-18,Lançamento Produto X,Educação,Centro-Oeste,GO,Goiânia,Desktop,LinkedIn,1966,499,103,273,6519.17,3.96,54.85,25.38,13.06,63.29,23.88,20.64
+2025-05-07,Campanha Verão,Alimentos,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,8480,107,3,37,5326.14,4.69,42.36,1.26,49.78,1775.38,143.95,2.8
+2025-03-03,Campanha Verão,Moda,Nordeste,PE,Recife,Tablet,Google,8730,536,497,516,7917.7,3.53,60.07,6.14,14.77,15.93,15.34,92.72
+2025-03-17,Lançamento Produto X,Beleza,Nordeste,BA,Salvador,Mobile,Google,9184,435,108,382,4204.19,4.89,89.23,4.74,9.66,38.93,11.01,24.83
+2025-06-26,Black Friday,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Google,4846,768,141,274,9393.72,8.09,89.83,15.85,12.23,66.62,34.28,18.36
+2025-02-04,Aniversário da Loja,Moda,Sul,RS,Porto Alegre,Desktop,LinkedIn,2532,486,318,245,4823.82,6.02,31.73,19.19,9.93,15.17,19.69,65.43
+2025-02-05,Campanha Verão,Alimentos,Norte,AM,Manaus,Desktop,Tráfego Direto,4861,935,921,359,5249.07,7.46,10.27,19.23,5.61,5.7,14.62,98.5
+2025-02-10,Campanha Verão,Moda,Nordeste,BA,Salvador,Mobile,Instagram,1665,385,158,324,7169.76,6.1,32.18,23.12,18.62,45.38,22.13,41.04
+2025-05-21,Lançamento Produto X,Alimentos,Nordeste,BA,Salvador,Tablet,Google,8673,984,585,399,3874.05,6.96,27.46,11.35,3.94,6.62,9.71,59.45
+2025-07-05,Lançamento Produto X,Educação,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,2328,70,43,70,9824.19,8.9,58.06,3.01,140.35,228.47,140.35,61.43
+2025-08-03,Campanha Verão,Beleza,Sul,RS,Porto Alegre,Desktop,LinkedIn,2368,235,153,199,9912.13,2.7,85.42,9.92,42.18,64.79,49.81,65.11
+2025-05-12,Lançamento Produto X,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Google,5929,894,243,493,1247.37,0.95,40.73,15.08,1.4,5.13,2.53,27.18
+2025-06-09,Aniversário da Loja,Moda,Nordeste,BA,Salvador,Tablet,Tráfego Direto,1436,762,506,259,8270.75,8.11,60.38,53.06,10.85,16.35,31.93,66.4
+2025-04-16,Campanha Verão,Moda,Nordeste,PE,Recife,Desktop,Tráfego Direto,1226,698,521,99,5992.88,5.49,30.82,56.93,8.59,11.5,60.53,74.64
+2025-03-18,Aniversário da Loja,Educação,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,2966,699,62,145,1581.26,8.25,27.96,23.57,2.26,25.5,10.91,8.87
+2025-07-13,Black Friday,Alimentos,Sudeste,SP,São Paulo,Tablet,Facebook,7787,902,89,329,8954.47,8.67,46.59,11.58,9.93,100.61,27.22,9.87
+2025-07-11,Campanha Verão,Educação,Sul,RS,Porto Alegre,Desktop,Google,7990,644,541,195,9558.73,8.69,74.76,8.06,14.84,17.67,49.02,84.01
+2025-04-14,Black Friday,Tecnologia,Centro-Oeste,GO,Goiânia,Mobile,Tráfego Direto,1454,235,216,124,3758.25,2.97,67.87,16.16,15.99,17.4,30.31,91.91
+2025-07-07,Aniversário da Loja,Educação,Sudeste,SP,São Paulo,Desktop,Facebook,9605,463,37,316,1139.22,9.0,89.32,4.82,2.46,30.79,3.61,7.99
+2025-05-10,Campanha Verão,Moda,Sudeste,RJ,Rio de Janeiro,Tablet,Facebook,5733,49,45,32,5184.99,9.11,55.71,0.85,105.82,115.22,162.03,91.84
+2025-02-11,Lançamento Produto X,Beleza,Nordeste,PE,Recife,Tablet,Instagram,6683,868,749,289,8792.37,8.08,62.68,12.99,10.13,11.74,30.42,86.29
+2025-03-06,Campanha Verão,Educação,Nordeste,BA,Salvador,Desktop,LinkedIn,2204,790,363,557,6989.84,6.96,59.49,35.84,8.85,19.26,12.55,45.95
+2025-07-18,Black Friday,Educação,Norte,AM,Manaus,Desktop,Tráfego Direto,2969,709,7,133,8814.66,8.78,12.34,23.88,12.43,1259.24,66.28,0.99
+2025-02-15,Black Friday,Moda,Norte,AM,Manaus,Mobile,LinkedIn,8061,681,363,437,7447.91,2.03,75.44,8.45,10.94,20.52,17.04,53.3
+2025-08-01,Aniversário da Loja,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Instagram,9280,998,524,295,1971.67,1.3,36.11,10.75,1.98,3.76,6.68,52.51
+2025-02-11,Aniversário da Loja,Beleza,Sul,RS,Porto Alegre,Tablet,LinkedIn,2564,369,223,354,6358.36,5.63,72.39,14.39,17.23,28.51,17.96,60.43
+2025-07-03,Campanha Verão,Beleza,Sudeste,MG,Belo Horizonte,Mobile,Instagram,5945,476,414,455,5435.6,9.65,37.35,8.01,11.42,13.13,11.95,86.97
+2025-06-14,Aniversário da Loja,Beleza,Centro-Oeste,DF,Brasília,Mobile,LinkedIn,1071,344,222,37,1069.97,9.4,65.03,32.12,3.11,4.82,28.92,64.53
+2025-05-19,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,1765,333,219,192,7096.31,1.14,56.57,18.87,21.31,32.4,36.96,65.77
+2025-08-05,Campanha Verão,Moda,Sul,PR,Curitiba,Mobile,LinkedIn,3252,31,26,24,505.13,8.78,87.88,0.95,16.29,19.43,21.05,83.87
+2025-04-25,Campanha Verão,Tecnologia,Nordeste,BA,Salvador,Mobile,Google,8976,725,676,227,5964.24,4.14,15.25,8.08,8.23,8.82,26.27,93.24
+2025-05-14,Aniversário da Loja,Beleza,Sudeste,MG,Belo Horizonte,Mobile,Google,8313,888,79,459,6848.79,4.74,31.89,10.68,7.71,86.69,14.92,8.9
+2025-07-24,Natal 2024,Beleza,Nordeste,PE,Recife,Mobile,Google,3856,525,99,397,8549.39,5.51,76.07,13.62,16.28,86.36,21.53,18.86
+2025-04-15,Campanha Verão,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,LinkedIn,1598,893,800,130,7739.59,2.69,20.51,55.88,8.67,9.67,59.54,89.59
+2025-06-29,Lançamento Produto X,Beleza,Sul,RS,Porto Alegre,Tablet,LinkedIn,4278,858,382,748,361.46,7.45,82.76,20.06,0.42,0.95,0.48,44.52
+2025-05-27,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,4679,783,659,453,9840.58,4.39,81.53,16.73,12.57,14.93,21.72,84.16
+2025-05-12,Aniversário da Loja,Moda,Nordeste,PE,Recife,Tablet,Google,4098,171,163,64,8687.82,7.29,55.02,4.17,50.81,53.3,135.75,95.32
+2025-07-01,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Tablet,Google,7135,217,27,72,1634.5,2.44,17.29,3.04,7.53,60.54,22.7,12.44
+2025-05-25,Natal 2024,Moda,Nordeste,BA,Salvador,Mobile,Facebook,9211,600,27,562,7622.19,6.45,20.5,6.51,12.7,282.3,13.56,4.5
+2025-07-19,Natal 2024,Moda,Sul,RS,Porto Alegre,Mobile,Google,9384,545,378,527,4841.15,1.61,20.01,5.81,8.88,12.81,9.19,69.36
+2025-05-12,Lançamento Produto X,Alimentos,Sul,RS,Porto Alegre,Mobile,Facebook,2375,749,521,678,2294.12,2.03,62.12,31.54,3.06,4.4,3.38,69.56
+2025-03-18,Aniversário da Loja,Educação,Sul,PR,Curitiba,Tablet,Facebook,7144,126,2,88,4360.81,9.85,21.97,1.76,34.61,2180.41,49.55,1.59
+2025-02-22,Black Friday,Moda,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,8965,999,320,338,4825.39,6.2,33.33,11.14,4.83,15.08,14.28,32.03
+2025-06-02,Black Friday,Educação,Centro-Oeste,GO,Goiânia,Tablet,Facebook,5920,738,102,425,444.21,5.06,18.39,12.47,0.6,4.35,1.05,13.82
+2025-05-14,Campanha Verão,Alimentos,Sul,PR,Curitiba,Mobile,Instagram,7231,898,46,672,232.76,5.08,26.83,12.42,0.26,5.06,0.35,5.12
+2025-07-26,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Tablet,Tráfego Direto,3220,723,242,2,5365.71,8.88,16.6,22.45,7.42,22.17,2682.86,33.47
+2025-02-23,Natal 2024,Educação,Sudeste,MG,Belo Horizonte,Mobile,Tráfego Direto,7232,125,26,22,3254.84,9.79,26.07,1.73,26.04,125.19,147.95,20.8
+2025-07-24,Campanha Verão,Alimentos,Sul,RS,Porto Alegre,Mobile,Instagram,3541,115,44,49,9517.92,1.68,81.7,3.25,82.76,216.32,194.24,38.26
+2025-06-03,Campanha Verão,Educação,Sul,PR,Curitiba,Desktop,Facebook,2556,783,73,359,6148.79,3.34,84.82,30.63,7.85,84.23,17.13,9.32
+2025-05-15,Aniversário da Loja,Alimentos,Nordeste,BA,Salvador,Tablet,Instagram,4411,699,318,84,3427.53,8.24,16.41,15.85,4.9,10.78,40.8,45.49
+2025-04-15,Natal 2024,Educação,Sul,RS,Porto Alegre,Mobile,Google,707,399,314,22,4550.57,6.61,52.11,56.44,11.4,14.49,206.84,78.7
+2025-05-18,Natal 2024,Beleza,Centro-Oeste,GO,Goiânia,Tablet,LinkedIn,4609,980,978,12,2508.68,2.02,79.74,21.26,2.56,2.57,209.06,99.8
+2025-02-09,Black Friday,Beleza,Sul,RS,Porto Alegre,Mobile,Facebook,4138,759,356,685,1862.07,8.0,62.7,18.34,2.45,5.23,2.72,46.9
+2025-07-27,Aniversário da Loja,Alimentos,Sul,PR,Curitiba,Tablet,Facebook,806,603,549,352,5447.66,5.19,16.52,74.81,9.03,9.92,15.48,91.04
+2025-07-17,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Google,9446,44,29,15,2613.94,4.89,79.46,0.47,59.41,90.14,174.26,65.91
+2025-06-04,Lançamento Produto X,Tecnologia,Centro-Oeste,GO,Goiânia,Desktop,Instagram,658,33,20,4,7366.74,7.79,50.39,5.02,223.23,368.34,1841.68,60.61
+2025-05-08,Campanha Verão,Tecnologia,Centro-Oeste,DF,Brasília,Desktop,Facebook,2212,956,608,617,4414.22,7.39,48.93,43.22,4.62,7.26,7.15,63.6
+2025-07-04,Lançamento Produto X,Beleza,Norte,AM,Manaus,Tablet,Instagram,1894,195,125,12,3869.28,4.93,76.88,10.3,19.84,30.95,322.44,64.1
+2025-06-29,Lançamento Produto X,Educação,Sudeste,MG,Belo Horizonte,Mobile,Instagram,8404,876,794,520,4082.84,6.22,60.6,10.42,4.66,5.14,7.85,90.64
+2025-02-06,Campanha Verão,Moda,Sudeste,RJ,Rio de Janeiro,Desktop,Facebook,1025,343,2,293,8551.13,5.18,29.78,33.46,24.93,4275.56,29.18,0.58
+2025-04-28,Aniversário da Loja,Alimentos,Nordeste,BA,Salvador,Desktop,LinkedIn,2146,23,7,20,5949.86,2.05,41.29,1.07,258.69,849.98,297.49,30.43
+2025-06-26,Lançamento Produto X,Beleza,Sudeste,SP,São Paulo,Desktop,LinkedIn,8719,75,35,5,3285.64,7.85,20.47,0.86,43.81,93.88,657.13,46.67
+2025-02-19,Lançamento Produto X,Beleza,Centro-Oeste,DF,Brasília,Mobile,Instagram,7562,312,287,10,781.29,2.11,51.58,4.13,2.5,2.72,78.13,91.99
+2025-03-17,Black Friday,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,6397,853,361,257,4521.87,6.08,85.89,13.33,5.3,12.53,17.59,42.32
+2025-06-28,Lançamento Produto X,Beleza,Norte,AM,Manaus,Desktop,Google,1075,895,284,121,6075.1,3.89,52.68,83.26,6.79,21.39,50.21,31.73
+2025-05-01,Lançamento Produto X,Educação,Nordeste,PE,Recife,Desktop,Facebook,4068,641,556,156,8648.95,5.8,53.19,15.76,13.49,15.56,55.44,86.74
+2025-02-19,Natal 2024,Alimentos,Sudeste,SP,São Paulo,Mobile,Google,2439,891,334,642,1273.56,2.7,14.14,36.53,1.43,3.81,1.98,37.49
+2025-03-20,Black Friday,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,6762,44,6,37,9342.06,3.5,50.58,0.65,212.32,1557.01,252.49,13.64
+2025-04-14,Lançamento Produto X,Beleza,Nordeste,PE,Recife,Mobile,Tráfego Direto,1729,21,10,20,9866.97,9.67,10.4,1.21,469.86,986.7,493.35,47.62
+2025-06-15,Campanha Verão,Moda,Sudeste,MG,Belo Horizonte,Mobile,Tráfego Direto,7973,806,185,39,4574.66,5.4,49.11,10.11,5.68,24.73,117.3,22.95
+2025-02-14,Lançamento Produto X,Moda,Nordeste,BA,Salvador,Tablet,Instagram,8095,303,151,126,3113.9,7.19,26.15,3.74,10.28,20.62,24.71,49.83
+2025-02-22,Campanha Verão,Educação,Sul,PR,Curitiba,Desktop,Instagram,4970,17,1,8,1603.83,2.73,87.07,0.34,94.34,1603.83,200.48,5.88
+2025-07-19,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,1698,811,193,311,9787.38,4.06,11.4,47.76,12.07,50.71,31.47,23.8
+2025-07-29,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Desktop,Google,8205,657,303,588,1175.44,8.06,83.49,8.01,1.79,3.88,2.0,46.12
+2025-04-17,Natal 2024,Tecnologia,Nordeste,PE,Recife,Tablet,Tráfego Direto,3572,156,31,142,3968.95,6.69,18.53,4.37,25.44,128.03,27.95,19.87
+2025-05-30,Natal 2024,Alimentos,Sudeste,SP,São Paulo,Desktop,Facebook,3791,971,704,966,3215.21,8.73,89.47,25.61,3.31,4.57,3.33,72.5
+2025-04-03,Black Friday,Moda,Centro-Oeste,GO,Goiânia,Tablet,Facebook,7424,594,589,159,7397.57,8.85,42.33,8.0,12.45,12.56,46.53,99.16
+2025-06-20,Black Friday,Tecnologia,Centro-Oeste,GO,Goiânia,Mobile,Facebook,2167,623,19,454,9018.69,8.84,35.38,28.75,14.48,474.67,19.86,3.05
+2025-02-04,Natal 2024,Alimentos,Centro-Oeste,GO,Goiânia,Desktop,Facebook,1888,340,129,310,6508.29,3.62,60.42,18.01,19.14,50.45,20.99,37.94
+2025-03-08,Lançamento Produto X,Tecnologia,Norte,AM,Manaus,Desktop,Google,5306,152,149,147,3916.15,4.76,29.0,2.86,25.76,26.28,26.64,98.03
+2025-06-01,Natal 2024,Alimentos,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,6559,111,90,11,6054.31,6.85,59.56,1.69,54.54,67.27,550.39,81.08
+2025-08-04,Natal 2024,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Google,3489,786,3,85,8640.17,5.43,48.33,22.53,10.99,2880.06,101.65,0.38
+2025-07-08,Campanha Verão,Beleza,Sudeste,MG,Belo Horizonte,Desktop,Google,1677,674,12,133,4018.29,6.01,52.69,40.19,5.96,334.86,30.21,1.78
+2025-06-30,Campanha Verão,Alimentos,Nordeste,PE,Recife,Tablet,Tráfego Direto,8734,953,343,326,7481.41,7.3,51.7,10.91,7.85,21.81,22.95,35.99
+2025-06-16,Campanha Verão,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,8712,416,107,336,6492.37,9.03,29.48,4.78,15.61,60.68,19.32,25.72
+2025-06-01,Aniversário da Loja,Alimentos,Sudeste,SP,São Paulo,Mobile,Google,9406,60,15,4,9347.64,3.84,18.11,0.64,155.79,623.18,2336.91,25.0
+2025-04-28,Campanha Verão,Educação,Sudeste,SP,São Paulo,Mobile,Google,6512,973,373,564,6717.46,9.33,52.58,14.94,6.9,18.01,11.91,38.34
+2025-05-18,Campanha Verão,Moda,Nordeste,PE,Recife,Desktop,Instagram,7811,115,36,30,7175.7,3.09,43.08,1.47,62.4,199.32,239.19,31.3
+2025-06-02,Black Friday,Moda,Centro-Oeste,GO,Goiânia,Desktop,Instagram,4945,468,263,351,8601.19,8.1,24.77,9.46,18.38,32.7,24.5,56.2
+2025-04-13,Aniversário da Loja,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Instagram,7602,321,241,298,9181.64,4.53,16.96,4.22,28.6,38.1,30.81,75.08
+2025-05-13,Aniversário da Loja,Beleza,Nordeste,BA,Salvador,Mobile,LinkedIn,5791,385,173,362,1167.43,0.52,61.04,6.65,3.03,6.75,3.22,44.94
+2025-04-02,Aniversário da Loja,Educação,Norte,AM,Manaus,Desktop,Google,1800,735,220,26,2159.85,6.3,42.88,40.83,2.94,9.82,83.07,29.93
+2025-07-18,Black Friday,Educação,Norte,AM,Manaus,Mobile,Facebook,6795,729,49,154,2593.67,3.37,68.56,10.73,3.56,52.93,16.84,6.72
+2025-03-02,Lançamento Produto X,Educação,Nordeste,BA,Salvador,Mobile,LinkedIn,4183,69,39,18,7678.23,1.92,43.92,1.65,111.28,196.88,426.57,56.52
+2025-07-28,Lançamento Produto X,Educação,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,982,117,98,33,2206.56,1.41,11.89,11.91,18.86,22.52,66.87,83.76
+2025-07-10,Black Friday,Educação,Centro-Oeste,DF,Brasília,Desktop,Google,1487,464,160,11,2357.87,4.21,57.56,31.2,5.08,14.74,214.35,34.48
+2025-06-14,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,7921,930,770,320,1407.58,7.1,42.35,11.74,1.51,1.83,4.4,82.8
+2025-06-09,Aniversário da Loja,Moda,Sudeste,MG,Belo Horizonte,Tablet,Tráfego Direto,7280,176,169,24,1327.52,1.49,67.95,2.42,7.54,7.86,55.31,96.02
+2025-05-01,Lançamento Produto X,Moda,Norte,AM,Manaus,Mobile,Instagram,9882,630,36,353,5977.72,4.31,39.36,6.38,9.49,166.05,16.93,5.71
+2025-07-14,Natal 2024,Alimentos,Nordeste,BA,Salvador,Tablet,Instagram,5689,434,196,269,5214.64,1.14,74.03,7.63,12.02,26.61,19.39,45.16
+2025-05-27,Natal 2024,Beleza,Centro-Oeste,DF,Brasília,Tablet,Facebook,4110,169,149,8,8806.79,6.68,52.64,4.11,52.11,59.11,1100.85,88.17
+2025-05-16,Campanha Verão,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,Instagram,2928,67,3,2,9941.69,6.79,54.62,2.29,148.38,3313.9,4970.85,4.48
+2025-03-29,Lançamento Produto X,Moda,Norte,AM,Manaus,Mobile,Tráfego Direto,4711,273,150,36,9618.57,6.53,70.39,5.79,35.23,64.12,267.18,54.95
+2025-06-13,Campanha Verão,Beleza,Sul,PR,Curitiba,Tablet,Tráfego Direto,707,627,446,55,7573.83,3.8,63.19,88.68,12.08,16.98,137.71,71.13
+2025-03-06,Natal 2024,Beleza,Norte,AM,Manaus,Tablet,Instagram,7623,524,237,279,4023.19,1.95,89.4,6.87,7.68,16.98,14.42,45.23
+2025-06-16,Black Friday,Alimentos,Sudeste,SP,São Paulo,Tablet,Instagram,9055,330,121,286,5233.53,6.42,17.13,3.64,15.86,43.25,18.3,36.67
+2025-07-08,Lançamento Produto X,Moda,Centro-Oeste,DF,Brasília,Desktop,Facebook,5395,170,16,38,1635.08,1.1,19.41,3.15,9.62,102.19,43.03,9.41
+2025-06-18,Campanha Verão,Moda,Centro-Oeste,GO,Goiânia,Desktop,Google,6282,123,109,66,3840.05,3.79,29.12,1.96,31.22,35.23,58.18,88.62
+2025-08-03,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,LinkedIn,2996,852,835,180,2833.05,9.45,79.87,28.44,3.33,3.39,15.74,98.0
+2025-06-01,Lançamento Produto X,Tecnologia,Nordeste,PE,Recife,Mobile,Instagram,8953,428,406,427,5767.14,5.88,41.28,4.78,13.47,14.2,13.51,94.86
+2025-05-04,Aniversário da Loja,Beleza,Centro-Oeste,DF,Brasília,Desktop,Google,4607,248,49,42,5420.34,6.47,63.94,5.38,21.86,110.62,129.06,19.76
+2025-04-02,Black Friday,Beleza,Sudeste,MG,Belo Horizonte,Desktop,Google,8129,143,67,80,2159.23,8.28,35.8,1.76,15.1,32.23,26.99,46.85
+2025-02-23,Campanha Verão,Educação,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,8342,587,130,466,9575.36,5.94,84.62,7.04,16.31,73.66,20.55,22.15
+2025-07-14,Campanha Verão,Alimentos,Nordeste,PE,Recife,Desktop,Tráfego Direto,9484,262,164,95,4896.27,6.26,71.18,2.76,18.69,29.86,51.54,62.6
+2025-02-05,Lançamento Produto X,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,3030,946,902,25,6679.75,1.66,48.26,31.22,7.06,7.41,267.19,95.35
+2025-07-16,Campanha Verão,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Instagram,1463,546,79,173,5517.82,9.68,44.6,37.32,10.11,69.85,31.89,14.47
+2025-05-10,Black Friday,Educação,Sudeste,SP,São Paulo,Tablet,Google,9234,855,532,658,2813.64,8.59,10.03,9.26,3.29,5.29,4.28,62.22
+2025-05-26,Black Friday,Alimentos,Sudeste,SP,São Paulo,Desktop,Facebook,4849,139,60,31,660.43,7.92,46.78,2.87,4.75,11.01,21.3,43.17
+2025-06-04,Lançamento Produto X,Alimentos,Sul,RS,Porto Alegre,Desktop,Google,5237,391,267,178,624.92,7.1,88.69,7.47,1.6,2.34,3.51,68.29
+2025-04-16,Campanha Verão,Tecnologia,Nordeste,PE,Recife,Desktop,LinkedIn,5948,165,115,7,6937.01,1.09,50.75,2.77,42.04,60.32,991.0,69.7
+2025-04-05,Black Friday,Beleza,Norte,AM,Manaus,Tablet,Instagram,2138,561,101,359,2246.99,2.15,62.46,26.24,4.01,22.25,6.26,18.0
+2025-08-05,Campanha Verão,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Google,5017,240,178,63,7931.33,4.35,62.33,4.78,33.05,44.56,125.89,74.17
+2025-07-07,Natal 2024,Alimentos,Nordeste,PE,Recife,Tablet,LinkedIn,2049,464,229,86,9640.03,2.86,20.7,22.65,20.78,42.1,112.09,49.35
+2025-03-20,Campanha Verão,Educação,Centro-Oeste,GO,Goiânia,Mobile,Google,7048,255,230,79,5842.37,6.97,25.18,3.62,22.91,25.4,73.95,90.2
+2025-05-12,Natal 2024,Alimentos,Nordeste,BA,Salvador,Desktop,Tráfego Direto,9592,74,13,53,8025.29,9.62,49.03,0.77,108.45,617.33,151.42,17.57
+2025-06-29,Lançamento Produto X,Moda,Nordeste,PE,Recife,Mobile,Google,5092,709,395,703,5018.37,3.03,21.94,13.92,7.08,12.7,7.14,55.71
+2025-03-27,Campanha Verão,Beleza,Sul,PR,Curitiba,Mobile,Tráfego Direto,6327,555,227,436,8602.67,4.23,86.5,8.77,15.5,37.9,19.73,40.9
+2025-03-13,Campanha Verão,Alimentos,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,3172,114,64,17,6603.99,9.46,74.71,3.59,57.93,103.19,388.47,56.14
+2025-05-05,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Desktop,Tráfego Direto,4131,38,33,10,9306.67,2.9,72.49,0.92,244.91,282.02,930.67,86.84
+2025-04-28,Aniversário da Loja,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,7951,724,200,79,8899.44,4.78,80.6,9.11,12.29,44.5,112.65,27.62
+2025-04-15,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Desktop,Facebook,7583,458,87,101,525.92,0.86,69.7,6.04,1.15,6.05,5.21,19.0
+2025-03-31,Black Friday,Tecnologia,Sul,RS,Porto Alegre,Tablet,Facebook,3956,630,435,408,1098.41,0.84,50.69,15.93,1.74,2.53,2.69,69.05
+2025-02-11,Black Friday,Educação,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,865,237,139,180,7757.8,6.78,24.82,27.4,32.73,55.81,43.1,58.65
+2025-02-26,Campanha Verão,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,9464,359,352,8,2687.21,0.7,16.57,3.79,7.49,7.63,335.9,98.05
+2025-05-23,Lançamento Produto X,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Google,8004,232,136,104,6265.4,4.13,26.45,2.9,27.01,46.07,60.24,58.62
+2025-05-24,Campanha Verão,Alimentos,Nordeste,PE,Recife,Mobile,Tráfego Direto,2327,391,324,78,739.08,9.62,48.26,16.8,1.89,2.28,9.48,82.86
+2025-07-31,Lançamento Produto X,Beleza,Sudeste,SP,São Paulo,Desktop,Instagram,7410,379,266,149,1296.07,5.01,19.12,5.11,3.42,4.87,8.7,70.18
+2025-03-07,Campanha Verão,Moda,Nordeste,PE,Recife,Desktop,Instagram,1280,702,160,351,5231.64,6.36,22.53,54.84,7.45,32.7,14.9,22.79
+2025-06-28,Natal 2024,Moda,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,1021,792,273,402,2284.93,4.04,44.57,77.57,2.89,8.37,5.68,34.47
+2025-03-22,Campanha Verão,Educação,Norte,AM,Manaus,Tablet,Tráfego Direto,6767,994,626,790,2774.22,9.32,64.08,14.69,2.79,4.43,3.51,62.98
+2025-03-25,Campanha Verão,Beleza,Sudeste,SP,São Paulo,Tablet,Facebook,1185,122,120,21,2894.77,8.25,78.91,10.3,23.73,24.12,137.85,98.36
+2025-05-03,Aniversário da Loja,Educação,Centro-Oeste,DF,Brasília,Tablet,Facebook,5375,242,175,18,6378.9,2.6,88.27,4.5,26.36,36.45,354.38,72.31
+2025-03-15,Campanha Verão,Moda,Sudeste,SP,São Paulo,Mobile,Google,801,369,238,135,1846.92,1.01,35.6,46.07,5.01,7.76,13.68,64.5
+2025-08-03,Black Friday,Moda,Norte,AM,Manaus,Desktop,LinkedIn,9353,244,89,22,5418.58,7.42,18.64,2.61,22.21,60.88,246.3,36.48
+2025-04-24,Aniversário da Loja,Beleza,Nordeste,PE,Recife,Tablet,Facebook,5058,445,283,50,2174.44,5.31,77.26,8.8,4.89,7.68,43.49,63.6
+2025-03-18,Lançamento Produto X,Alimentos,Centro-Oeste,DF,Brasília,Mobile,LinkedIn,9152,287,171,189,7447.07,6.31,18.47,3.14,25.95,43.55,39.4,59.58
+2025-02-25,Aniversário da Loja,Moda,Centro-Oeste,DF,Brasília,Tablet,Instagram,522,422,30,295,5792.87,8.83,44.7,80.84,13.73,193.1,19.64,7.11
+2025-04-29,Lançamento Produto X,Moda,Sudeste,RJ,Rio de Janeiro,Tablet,LinkedIn,6779,371,186,144,8126.93,7.55,80.52,5.47,21.91,43.69,56.44,50.13
+2025-06-13,Lançamento Produto X,Beleza,Sul,RS,Porto Alegre,Desktop,Instagram,6519,113,99,96,8804.17,6.75,34.87,1.73,77.91,88.93,91.71,87.61
+2025-04-30,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,1928,905,302,231,6169.03,7.03,40.02,46.94,6.82,20.43,26.71,33.37
+2025-03-17,Black Friday,Beleza,Nordeste,BA,Salvador,Tablet,Google,3047,941,598,234,7621.86,0.84,69.66,30.88,8.1,12.75,32.57,63.55
+2025-02-24,Aniversário da Loja,Educação,Sul,RS,Porto Alegre,Tablet,Instagram,1537,642,418,437,3711.01,3.61,21.91,41.77,5.78,8.88,8.49,65.11
+2025-04-09,Aniversário da Loja,Moda,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,5610,79,56,58,3714.68,4.76,67.77,1.41,47.02,66.33,64.05,70.89
+2025-04-25,Lançamento Produto X,Moda,Norte,AM,Manaus,Mobile,Instagram,1513,236,154,37,6647.27,0.52,24.27,15.6,28.17,43.16,179.66,65.25
+2025-06-23,Black Friday,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,Facebook,6391,197,57,173,975.26,6.09,48.48,3.08,4.95,17.11,5.64,28.93
+2025-06-27,Black Friday,Tecnologia,Sul,PR,Curitiba,Desktop,Instagram,4086,737,336,698,5636.77,5.83,58.28,18.04,7.65,16.78,8.08,45.59
+2025-05-24,Aniversário da Loja,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,661,603,159,188,8259.24,5.23,16.16,91.23,13.7,51.94,43.93,26.37
+2025-04-26,Lançamento Produto X,Beleza,Sudeste,SP,São Paulo,Desktop,Tráfego Direto,1163,118,76,30,9820.59,2.49,76.01,10.15,83.23,129.22,327.35,64.41
+2025-06-09,Black Friday,Tecnologia,Nordeste,BA,Salvador,Desktop,Tráfego Direto,9123,694,350,183,7368.28,2.74,39.71,7.61,10.62,21.05,40.26,50.43
+2025-05-17,Campanha Verão,Moda,Sudeste,MG,Belo Horizonte,Mobile,Instagram,1636,772,476,763,7677.56,7.47,33.96,47.19,9.95,16.13,10.06,61.66
+2025-02-20,Campanha Verão,Beleza,Sul,PR,Curitiba,Mobile,LinkedIn,1783,669,47,399,4128.55,8.48,40.71,37.52,6.17,87.84,10.35,7.03
+2025-03-23,Aniversário da Loja,Tecnologia,Sul,PR,Curitiba,Mobile,LinkedIn,3971,846,505,500,3654.24,3.68,12.1,21.3,4.32,7.24,7.31,59.69
+2025-07-31,Lançamento Produto X,Beleza,Sul,PR,Curitiba,Mobile,LinkedIn,6897,639,563,426,8534.64,2.64,40.15,9.26,13.36,15.16,20.03,88.11
+2025-06-10,Campanha Verão,Beleza,Sul,RS,Porto Alegre,Tablet,LinkedIn,8499,942,49,917,4608.96,5.09,20.68,11.08,4.89,94.06,5.03,5.2
+2025-06-01,Black Friday,Beleza,Sudeste,MG,Belo Horizonte,Desktop,Instagram,3831,647,295,641,7813.12,0.57,14.58,16.89,12.08,26.49,12.19,45.6
+2025-06-18,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Tablet,Google,1185,837,364,188,4018.42,9.26,47.76,70.63,4.8,11.04,21.37,43.49
+2025-06-06,Natal 2024,Alimentos,Norte,AM,Manaus,Desktop,Facebook,7368,935,408,876,493.72,0.84,32.06,12.69,0.53,1.21,0.56,43.64
+2025-04-06,Campanha Verão,Beleza,Sul,RS,Porto Alegre,Desktop,LinkedIn,2474,229,14,120,9749.6,4.03,44.31,9.26,42.57,696.4,81.25,6.11
+2025-05-16,Black Friday,Educação,Sudeste,RJ,Rio de Janeiro,Mobile,Google,8396,214,70,44,1606.0,8.6,13.72,2.55,7.5,22.94,36.5,32.71
+2025-03-28,Natal 2024,Educação,Nordeste,BA,Salvador,Tablet,Instagram,8517,259,21,196,3186.14,7.83,16.91,3.04,12.3,151.72,16.26,8.11
+2025-02-11,Campanha Verão,Moda,Sul,PR,Curitiba,Mobile,Facebook,1171,769,203,148,1323.48,8.88,41.48,65.67,1.72,6.52,8.94,26.4
+2025-04-17,Lançamento Produto X,Moda,Sudeste,SP,São Paulo,Tablet,Instagram,3039,897,896,142,7321.67,9.82,30.52,29.52,8.16,8.17,51.56,99.89
+2025-04-16,Black Friday,Moda,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,4170,739,305,371,9721.45,6.28,37.96,17.72,13.15,31.87,26.2,41.27
+2025-03-05,Campanha Verão,Educação,Sudeste,MG,Belo Horizonte,Tablet,Google,9116,170,117,127,2547.12,8.58,54.9,1.86,14.98,21.77,20.06,68.82
+2025-04-04,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,Facebook,1072,363,28,43,723.3,7.22,53.48,33.86,1.99,25.83,16.82,7.71
+2025-08-02,Aniversário da Loja,Beleza,Norte,AM,Manaus,Mobile,Google,2017,207,98,65,4314.87,1.84,63.14,10.26,20.84,44.03,66.38,47.34
+2025-04-07,Black Friday,Alimentos,Sul,RS,Porto Alegre,Desktop,Google,3637,851,98,144,4147.07,6.68,53.63,23.4,4.87,42.32,28.8,11.52
+2025-05-25,Campanha Verão,Beleza,Sul,PR,Curitiba,Mobile,Google,9035,945,294,571,4619.44,0.99,72.9,10.46,4.89,15.71,8.09,31.11
+2025-04-20,Campanha Verão,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Google,5555,41,7,21,1688.83,3.64,70.54,0.74,41.19,241.26,80.42,17.07
+2025-02-28,Aniversário da Loja,Tecnologia,Norte,AM,Manaus,Tablet,Facebook,6274,385,232,213,6613.31,2.04,30.44,6.14,17.18,28.51,31.05,60.26
+2025-06-21,Campanha Verão,Moda,Sul,RS,Porto Alegre,Tablet,Instagram,8048,689,58,26,5601.91,5.75,17.53,8.56,8.13,96.58,215.46,8.42
+2025-07-02,Aniversário da Loja,Educação,Sul,PR,Curitiba,Desktop,Google,4470,977,44,97,3937.75,8.08,39.75,21.86,4.03,89.49,40.6,4.5
+2025-06-11,Lançamento Produto X,Moda,Norte,AM,Manaus,Tablet,Tráfego Direto,7244,388,178,197,9646.54,2.44,51.87,5.36,24.86,54.19,48.97,45.88
+2025-02-26,Aniversário da Loja,Beleza,Norte,AM,Manaus,Desktop,LinkedIn,8587,517,476,297,5797.05,6.53,73.83,6.02,11.21,12.18,19.52,92.07
+2025-05-01,Natal 2024,Educação,Nordeste,PE,Recife,Mobile,Instagram,5154,920,238,104,5225.9,4.75,54.63,17.85,5.68,21.96,50.25,25.87
+2025-07-02,Lançamento Produto X,Moda,Sudeste,SP,São Paulo,Mobile,Facebook,3322,857,387,259,8977.0,2.1,50.56,25.8,10.47,23.2,34.66,45.16
+2025-03-14,Aniversário da Loja,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,Google,3700,529,260,366,880.47,8.88,74.29,14.3,1.66,3.39,2.41,49.15
+2025-03-06,Aniversário da Loja,Alimentos,Centro-Oeste,DF,Brasília,Tablet,Facebook,7683,138,63,109,9841.9,6.85,60.77,1.8,71.32,156.22,90.29,45.65
+2025-05-20,Campanha Verão,Tecnologia,Nordeste,PE,Recife,Desktop,Google,1783,933,102,506,4303.52,2.04,11.01,52.33,4.61,42.19,8.5,10.93
+2025-07-13,Natal 2024,Alimentos,Nordeste,PE,Recife,Desktop,Google,6774,362,196,281,8238.44,2.49,40.32,5.34,22.76,42.03,29.32,54.14
+2025-02-18,Natal 2024,Alimentos,Sul,PR,Curitiba,Mobile,Tráfego Direto,726,710,476,477,3000.07,9.22,18.86,97.8,4.23,6.3,6.29,67.04
+2025-03-23,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Mobile,Google,8044,404,364,364,3174.9,2.92,75.54,5.02,7.86,8.72,8.72,90.1
+2025-02-10,Lançamento Produto X,Alimentos,Sul,PR,Curitiba,Desktop,Instagram,1087,485,286,474,2481.18,1.57,16.97,44.62,5.12,8.68,5.23,58.97
+2025-02-05,Natal 2024,Alimentos,Sul,RS,Porto Alegre,Mobile,LinkedIn,9672,684,546,41,7409.73,2.32,59.1,7.07,10.83,13.57,180.73,79.82
+2025-06-09,Campanha Verão,Alimentos,Nordeste,PE,Recife,Desktop,LinkedIn,2826,185,128,150,7393.79,8.16,77.5,6.55,39.97,57.76,49.29,69.19
+2025-03-23,Lançamento Produto X,Beleza,Nordeste,PE,Recife,Mobile,Google,9622,298,212,272,1108.12,3.49,10.31,3.1,3.72,5.23,4.07,71.14
+2025-06-03,Natal 2024,Educação,Nordeste,BA,Salvador,Tablet,Facebook,9762,944,454,201,6570.06,9.92,15.81,9.67,6.96,14.47,32.69,48.09
+2025-04-26,Lançamento Produto X,Alimentos,Norte,AM,Manaus,Desktop,Google,9331,200,67,4,8670.55,2.55,38.83,2.14,43.35,129.41,2167.64,33.5
+2025-03-03,Lançamento Produto X,Alimentos,Centro-Oeste,DF,Brasília,Mobile,Tráfego Direto,5128,236,57,117,4112.65,7.71,82.29,4.6,17.43,72.15,35.15,24.15
+2025-03-06,Black Friday,Educação,Nordeste,BA,Salvador,Mobile,LinkedIn,8068,560,393,207,2639.85,9.12,63.66,6.94,4.71,6.72,12.75,70.18
+2025-05-20,Lançamento Produto X,Beleza,Sudeste,SP,São Paulo,Mobile,Instagram,2954,452,91,354,4498.2,4.87,79.17,15.3,9.95,49.43,12.71,20.13
+2025-07-17,Natal 2024,Educação,Sudeste,SP,São Paulo,Mobile,Tráfego Direto,9531,711,547,659,9769.16,1.55,43.8,7.46,13.74,17.86,14.82,76.93
+2025-03-10,Natal 2024,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,8972,433,344,270,9184.86,3.16,78.67,4.83,21.21,26.7,34.02,79.45
+2025-05-03,Black Friday,Moda,Sudeste,SP,São Paulo,Desktop,Instagram,4678,631,426,275,8058.82,0.67,87.02,13.49,12.77,18.92,29.3,67.51
+2025-06-05,Campanha Verão,Beleza,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,7730,82,19,47,4525.93,2.58,19.62,1.06,55.19,238.21,96.3,23.17
+2025-03-31,Campanha Verão,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,3223,945,465,286,508.93,5.89,32.71,29.32,0.54,1.09,1.78,49.21
+2025-07-01,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,2262,964,334,222,6008.14,1.11,80.18,42.62,6.23,17.99,27.06,34.65
+2025-05-17,Lançamento Produto X,Alimentos,Nordeste,BA,Salvador,Desktop,Google,8304,631,598,127,6280.45,5.55,77.05,7.6,9.95,10.5,49.45,94.77
+2025-08-02,Black Friday,Educação,Sudeste,SP,São Paulo,Tablet,LinkedIn,2979,679,268,35,2714.38,8.0,55.87,22.79,4.0,10.13,77.55,39.47
+2025-04-16,Natal 2024,Alimentos,Norte,AM,Manaus,Mobile,LinkedIn,1160,334,304,276,2241.24,5.14,69.01,28.79,6.71,7.37,8.12,91.02
+2025-06-21,Aniversário da Loja,Alimentos,Sul,PR,Curitiba,Tablet,LinkedIn,7868,454,393,324,8692.09,1.11,86.47,5.77,19.15,22.12,26.83,86.56
+2025-07-13,Natal 2024,Tecnologia,Sul,PR,Curitiba,Desktop,LinkedIn,7968,352,332,76,4671.11,1.81,37.27,4.42,13.27,14.07,61.46,94.32
+2025-07-03,Campanha Verão,Moda,Sudeste,MG,Belo Horizonte,Tablet,Instagram,7248,415,232,21,6331.51,6.12,66.21,5.73,15.26,27.29,301.5,55.9
+2025-07-23,Natal 2024,Beleza,Centro-Oeste,DF,Brasília,Tablet,Instagram,2346,464,348,28,2380.14,7.97,87.66,19.78,5.13,6.84,85.0,75.0
+2025-06-21,Black Friday,Tecnologia,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,693,171,91,105,5087.35,6.52,15.67,24.68,29.75,55.9,48.45,53.22
+2025-07-04,Natal 2024,Tecnologia,Sul,PR,Curitiba,Desktop,Facebook,4236,731,573,262,504.21,1.83,32.15,17.26,0.69,0.88,1.92,78.39
+2025-04-05,Natal 2024,Alimentos,Nordeste,PE,Recife,Tablet,Tráfego Direto,8116,450,93,109,4846.31,2.36,58.86,5.54,10.77,52.11,44.46,20.67
+2025-05-22,Campanha Verão,Beleza,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,7392,861,824,689,5189.9,0.55,10.61,11.65,6.03,6.3,7.53,95.7
+2025-03-29,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,LinkedIn,9905,145,43,124,2884.83,4.9,45.08,1.46,19.9,67.09,23.26,29.66
+2025-06-09,Campanha Verão,Educação,Norte,AM,Manaus,Tablet,Google,1203,327,106,310,9320.95,4.27,16.97,27.18,28.5,87.93,30.07,32.42
+2025-04-04,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,5148,538,183,41,345.2,6.92,13.59,10.45,0.64,1.89,8.42,34.01
+2025-02-14,Lançamento Produto X,Tecnologia,Norte,AM,Manaus,Tablet,Tráfego Direto,5502,342,127,46,1693.78,4.2,68.39,6.22,4.95,13.34,36.82,37.13
+2025-02-18,Black Friday,Educação,Sudeste,MG,Belo Horizonte,Tablet,Google,6632,118,12,61,3128.26,8.33,86.4,1.78,26.51,260.69,51.28,10.17
+2025-06-30,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,3821,462,8,153,6382.19,0.99,30.61,12.09,13.81,797.77,41.71,1.73
+2025-05-23,Lançamento Produto X,Tecnologia,Sudeste,MG,Belo Horizonte,Mobile,Tráfego Direto,1226,698,687,658,1189.15,4.15,46.5,56.93,1.7,1.73,1.81,98.42
+2025-02-10,Natal 2024,Alimentos,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,1093,494,147,239,4218.53,7.64,15.68,45.2,8.54,28.7,17.65,29.76
+2025-07-07,Black Friday,Alimentos,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,8422,664,41,105,6482.18,8.94,57.9,7.88,9.76,158.1,61.74,6.17
+2025-07-23,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,9601,219,51,118,1201.59,1.97,23.75,2.28,5.49,23.56,10.18,23.29
+2025-04-09,Black Friday,Beleza,Sudeste,MG,Belo Horizonte,Tablet,Tráfego Direto,2128,687,387,350,1464.26,0.61,43.76,32.28,2.13,3.78,4.18,56.33
+2025-06-21,Aniversário da Loja,Moda,Centro-Oeste,DF,Brasília,Desktop,Google,2966,244,65,55,5793.14,0.92,19.84,8.23,23.74,89.13,105.33,26.64
+2025-07-13,Aniversário da Loja,Alimentos,Sudeste,SP,São Paulo,Tablet,Facebook,9842,232,153,23,8176.4,1.14,40.99,2.36,35.24,53.44,355.5,65.95
+2025-02-17,Campanha Verão,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Google,1630,667,420,611,822.27,5.65,78.94,40.92,1.23,1.96,1.35,62.97
+2025-07-19,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,Instagram,3759,373,354,288,8233.1,8.65,83.33,9.92,22.07,23.26,28.59,94.91
+2025-05-28,Black Friday,Educação,Nordeste,PE,Recife,Mobile,LinkedIn,3634,32,8,11,5842.88,4.03,58.09,0.88,182.59,730.36,531.17,25.0
+2025-06-03,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,LinkedIn,2135,389,167,290,1710.26,4.59,21.41,18.22,4.4,10.24,5.9,42.93
+2025-02-16,Campanha Verão,Tecnologia,Nordeste,PE,Recife,Mobile,Tráfego Direto,5428,202,47,148,3430.7,5.41,40.31,3.72,16.98,72.99,23.18,23.27
+2025-04-27,Lançamento Produto X,Alimentos,Sudeste,MG,Belo Horizonte,Tablet,Instagram,1942,436,126,395,3146.61,6.93,58.46,22.45,7.22,24.97,7.97,28.9
+2025-04-22,Black Friday,Alimentos,Nordeste,BA,Salvador,Tablet,Tráfego Direto,1429,697,628,440,9880.96,4.81,65.06,48.78,14.18,15.73,22.46,90.1
+2025-06-21,Lançamento Produto X,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Google,2400,443,325,414,323.99,5.3,87.12,18.46,0.73,1.0,0.78,73.36
+2025-06-16,Campanha Verão,Tecnologia,Sul,RS,Porto Alegre,Desktop,Google,8439,675,155,430,358.01,4.19,22.8,8.0,0.53,2.31,0.83,22.96
+2025-05-13,Lançamento Produto X,Educação,Sudeste,SP,São Paulo,Tablet,LinkedIn,2809,836,125,245,2927.99,9.05,19.29,29.76,3.5,23.42,11.95,14.95
+2025-03-19,Black Friday,Alimentos,Sul,PR,Curitiba,Tablet,Instagram,6813,133,101,35,8889.62,6.23,76.14,1.95,66.84,88.02,253.99,75.94
+2025-02-08,Black Friday,Educação,Sul,PR,Curitiba,Tablet,LinkedIn,2916,806,77,59,9613.3,4.2,40.84,27.64,11.93,124.85,162.94,9.55
+2025-05-07,Lançamento Produto X,Educação,Nordeste,PE,Recife,Desktop,Google,7651,287,68,69,1583.74,5.76,53.34,3.75,5.52,23.29,22.95,23.69
+2025-04-21,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Desktop,Facebook,5416,388,343,387,3058.22,2.96,25.57,7.16,7.88,8.92,7.9,88.4
+2025-06-26,Lançamento Produto X,Moda,Centro-Oeste,GO,Goiânia,Desktop,Instagram,840,392,21,300,8315.35,5.68,23.22,46.67,21.21,395.97,27.72,5.36
+2025-04-20,Aniversário da Loja,Educação,Nordeste,PE,Recife,Mobile,Tráfego Direto,9995,646,483,111,8176.73,2.47,72.59,6.46,12.66,16.93,73.66,74.77
+2025-07-18,Natal 2024,Educação,Sudeste,SP,São Paulo,Desktop,Instagram,3670,773,104,214,5715.3,6.4,26.1,21.06,7.39,54.95,26.71,13.45
+2025-04-25,Campanha Verão,Alimentos,Centro-Oeste,DF,Brasília,Desktop,LinkedIn,3067,293,5,145,7123.3,9.12,20.59,9.55,24.31,1424.66,49.13,1.71
+2025-04-30,Aniversário da Loja,Beleza,Sudeste,SP,São Paulo,Desktop,Instagram,3662,126,98,11,3566.93,4.86,13.04,3.44,28.31,36.4,324.27,77.78
+2025-06-21,Lançamento Produto X,Moda,Norte,AM,Manaus,Mobile,Tráfego Direto,7038,496,476,5,7952.4,3.12,80.17,7.05,16.03,16.71,1590.48,95.97
+2025-04-01,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,Tráfego Direto,1382,156,154,48,982.04,7.67,49.35,11.29,6.3,6.38,20.46,98.72
+2025-05-23,Black Friday,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,8429,237,102,75,2072.07,7.74,40.92,2.81,8.74,20.31,27.63,43.04
+2025-07-31,Aniversário da Loja,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Facebook,3308,508,242,465,8662.49,9.82,42.61,15.36,17.05,35.8,18.63,47.64
+2025-02-16,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Tablet,Google,2470,696,365,163,2044.72,1.54,78.32,28.18,2.94,5.6,12.54,52.44
+2025-07-10,Natal 2024,Tecnologia,Sudeste,SP,São Paulo,Tablet,Instagram,8516,346,225,328,671.45,8.89,45.87,4.06,1.94,2.98,2.05,65.03
+2025-02-09,Aniversário da Loja,Educação,Nordeste,PE,Recife,Desktop,Tráfego Direto,9634,503,189,287,7353.6,7.74,84.34,5.22,14.62,38.91,25.62,37.57
+2025-03-31,Black Friday,Alimentos,Norte,AM,Manaus,Tablet,Instagram,6345,692,566,320,3028.99,3.91,74.35,10.91,4.38,5.35,9.47,81.79
+2025-05-05,Campanha Verão,Beleza,Sudeste,MG,Belo Horizonte,Tablet,Instagram,4235,556,286,57,7944.27,9.91,26.05,13.13,14.29,27.78,139.37,51.44
+2025-07-18,Lançamento Produto X,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,3341,122,104,71,73.06,0.92,37.34,3.65,0.6,0.7,1.03,85.25
+2025-05-15,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Mobile,Google,6644,920,549,141,7546.61,7.8,62.68,13.85,8.2,13.75,53.52,59.67
+2025-05-11,Lançamento Produto X,Moda,Centro-Oeste,DF,Brasília,Mobile,Tráfego Direto,8948,685,547,194,1088.82,4.29,67.85,7.66,1.59,1.99,5.61,79.85
+2025-04-16,Natal 2024,Beleza,Sul,RS,Porto Alegre,Mobile,Instagram,7927,423,358,75,3520.76,1.55,74.66,5.34,8.32,9.83,46.94,84.63
+2025-04-25,Aniversário da Loja,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Google,5909,54,19,38,3030.68,1.23,50.05,0.91,56.12,159.51,79.75,35.19
+2025-03-10,Campanha Verão,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,8413,389,144,358,549.75,1.19,42.23,4.62,1.41,3.82,1.54,37.02
+2025-04-03,Black Friday,Tecnologia,Nordeste,BA,Salvador,Desktop,Tráfego Direto,3055,299,295,215,9295.82,4.35,82.49,9.79,31.09,31.51,43.24,98.66
+2025-03-26,Black Friday,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,3280,240,53,39,2298.99,6.58,88.32,7.32,9.58,43.38,58.95,22.08
+2025-04-02,Black Friday,Educação,Nordeste,BA,Salvador,Tablet,Facebook,2056,412,53,275,6495.78,1.67,81.09,20.04,15.77,122.56,23.62,12.86
+2025-05-24,Aniversário da Loja,Beleza,Nordeste,BA,Salvador,Mobile,Google,7690,553,446,74,5879.35,6.44,15.74,7.19,10.63,13.18,79.45,80.65
+2025-08-01,Aniversário da Loja,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,Instagram,659,23,18,14,8234.22,8.14,54.2,3.49,358.01,457.46,588.16,78.26
+2025-04-06,Aniversário da Loja,Educação,Nordeste,PE,Recife,Mobile,Facebook,7346,269,205,59,7764.69,3.08,49.74,3.66,28.87,37.88,131.6,76.21
+2025-02-20,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,Instagram,5445,769,354,639,590.6,7.61,35.41,14.12,0.77,1.67,0.92,46.03
+2025-02-07,Aniversário da Loja,Educação,Sul,RS,Porto Alegre,Desktop,Facebook,5586,250,250,93,516.18,3.12,66.56,4.48,2.06,2.06,5.55,100.0
+2025-04-01,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Desktop,Instagram,9509,785,390,325,9407.46,1.29,84.47,8.26,11.98,24.12,28.95,49.68
+2025-07-22,Black Friday,Educação,Sul,RS,Porto Alegre,Mobile,LinkedIn,5228,586,137,428,5739.5,9.12,85.44,11.21,9.79,41.89,13.41,23.38
+2025-04-29,Aniversário da Loja,Alimentos,Centro-Oeste,DF,Brasília,Mobile,Google,9798,186,112,56,9642.58,1.35,64.96,1.9,51.84,86.09,172.19,60.22
+2025-03-25,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Mobile,Instagram,6861,934,929,828,6345.48,7.19,10.35,13.61,6.79,6.83,7.66,99.46
+2025-06-13,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Mobile,Google,4296,926,235,13,1868.93,3.15,20.37,21.55,2.02,7.95,143.76,25.38
+2025-02-14,Campanha Verão,Alimentos,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,5388,615,533,293,529.45,3.92,86.54,11.41,0.86,0.99,1.81,86.67
+2025-03-27,Black Friday,Beleza,Sul,PR,Curitiba,Mobile,Tráfego Direto,3087,562,355,303,1154.23,6.53,71.66,18.21,2.05,3.25,3.81,63.17
+2025-07-29,Black Friday,Moda,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,5468,901,455,13,4194.22,8.31,78.03,16.48,4.66,9.22,322.63,50.5
+2025-02-22,Black Friday,Moda,Sul,PR,Curitiba,Tablet,Tráfego Direto,4924,175,54,100,6794.24,6.27,33.62,3.55,38.82,125.82,67.94,30.86
+2025-03-18,Black Friday,Moda,Sul,PR,Curitiba,Desktop,LinkedIn,2251,785,263,274,7384.11,9.76,14.18,34.87,9.41,28.08,26.95,33.5
+2025-05-19,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Tablet,Facebook,1039,497,310,438,5812.79,1.31,13.44,47.83,11.7,18.75,13.27,62.37
+2025-04-08,Aniversário da Loja,Tecnologia,Sudeste,SP,São Paulo,Mobile,LinkedIn,2048,322,49,118,7831.05,5.67,17.99,15.72,24.32,159.82,66.36,15.22
+2025-02-07,Black Friday,Alimentos,Nordeste,PE,Recife,Mobile,Instagram,4248,111,24,2,242.31,1.68,43.09,2.61,2.18,10.1,121.16,21.62
+2025-03-09,Natal 2024,Beleza,Sudeste,SP,São Paulo,Desktop,Tráfego Direto,8588,396,111,102,5332.83,6.15,10.79,4.61,13.47,48.04,52.28,28.03
+2025-02-08,Black Friday,Educação,Sudeste,SP,São Paulo,Desktop,Google,9431,387,188,346,6791.55,3.46,71.92,4.1,17.55,36.13,19.63,48.58
+2025-06-13,Campanha Verão,Tecnologia,Nordeste,BA,Salvador,Tablet,Instagram,3245,981,795,502,218.63,7.82,74.57,30.23,0.22,0.28,0.44,81.04
+2025-06-21,Natal 2024,Alimentos,Sudeste,SP,São Paulo,Tablet,Tráfego Direto,4563,745,501,665,7742.76,5.42,37.85,16.33,10.39,15.45,11.64,67.25
+2025-05-01,Lançamento Produto X,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,4209,21,16,16,3033.02,6.64,87.94,0.5,144.43,189.56,189.56,76.19
+2025-06-16,Campanha Verão,Tecnologia,Norte,AM,Manaus,Tablet,LinkedIn,4902,466,160,331,8306.14,6.26,33.29,9.51,17.82,51.91,25.09,34.33
+2025-03-01,Black Friday,Moda,Sul,RS,Porto Alegre,Mobile,Facebook,9335,625,195,489,9376.92,6.23,47.87,6.7,15.0,48.09,19.18,31.2
+2025-05-04,Lançamento Produto X,Tecnologia,Nordeste,PE,Recife,Desktop,Instagram,5743,480,428,218,5842.98,9.91,29.13,8.36,12.17,13.65,26.8,89.17
+2025-03-09,Aniversário da Loja,Tecnologia,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,9671,443,331,143,5634.87,7.88,26.4,4.58,12.72,17.02,39.4,74.72
+2025-04-01,Campanha Verão,Beleza,Nordeste,BA,Salvador,Mobile,Google,8159,208,106,185,6243.02,7.92,56.26,2.55,30.01,58.9,33.75,50.96
+2025-03-29,Natal 2024,Tecnologia,Nordeste,BA,Salvador,Desktop,LinkedIn,6910,470,181,456,6377.75,4.19,63.93,6.8,13.57,35.24,13.99,38.51
+2025-03-13,Black Friday,Moda,Centro-Oeste,DF,Brasília,Mobile,LinkedIn,9182,842,49,687,9178.98,3.26,47.6,9.17,10.9,187.33,13.36,5.82
+2025-05-20,Campanha Verão,Alimentos,Sul,PR,Curitiba,Mobile,Instagram,3106,168,26,114,128.02,6.49,45.81,5.41,0.76,4.92,1.12,15.48
+2025-04-08,Aniversário da Loja,Moda,Centro-Oeste,GO,Goiânia,Mobile,Instagram,6185,682,422,15,3574.96,9.52,86.98,11.03,5.24,8.47,238.33,61.88
+2025-04-19,Natal 2024,Moda,Sul,PR,Curitiba,Mobile,Instagram,8057,303,62,86,7620.5,5.7,24.42,3.76,25.15,122.91,88.61,20.46
+2025-03-19,Campanha Verão,Beleza,Sudeste,MG,Belo Horizonte,Tablet,Instagram,2257,12,6,8,2131.4,0.97,77.49,0.53,177.62,355.23,266.43,50.0
+2025-02-28,Lançamento Produto X,Alimentos,Sudeste,RJ,Rio de Janeiro,Tablet,Facebook,6974,342,50,11,3948.99,6.76,18.71,4.9,11.55,78.98,359.0,14.62
+2025-02-13,Black Friday,Educação,Sul,PR,Curitiba,Desktop,LinkedIn,9967,569,90,446,5716.92,2.97,44.96,5.71,10.05,63.52,12.82,15.82
+2025-03-19,Lançamento Produto X,Educação,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,7686,992,311,870,6242.32,9.82,25.21,12.91,6.29,20.07,7.18,31.35
+2025-07-15,Aniversário da Loja,Tecnologia,Nordeste,PE,Recife,Desktop,Tráfego Direto,1382,806,571,125,9439.83,9.62,51.72,58.32,11.71,16.53,75.52,70.84
+2025-07-23,Aniversário da Loja,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,7093,939,247,520,1658.63,5.03,67.47,13.24,1.77,6.72,3.19,26.3
+2025-04-14,Aniversário da Loja,Moda,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,7476,436,39,81,1668.86,5.87,71.73,5.83,3.83,42.79,20.6,8.94
+2025-05-19,Black Friday,Beleza,Norte,AM,Manaus,Tablet,Facebook,8777,53,9,37,139.93,3.89,84.1,0.6,2.64,15.55,3.78,16.98
+2025-07-13,Lançamento Produto X,Beleza,Sudeste,MG,Belo Horizonte,Mobile,Google,4509,264,171,216,8090.39,2.19,51.17,5.85,30.65,47.31,37.46,64.77
+2025-02-17,Aniversário da Loja,Educação,Sul,PR,Curitiba,Desktop,Tráfego Direto,9635,612,155,349,4834.86,6.79,19.48,6.35,7.9,31.19,13.85,25.33
+2025-07-23,Natal 2024,Educação,Nordeste,PE,Recife,Desktop,Tráfego Direto,7932,447,248,247,9199.33,9.94,13.59,5.64,20.58,37.09,37.24,55.48
+2025-02-13,Campanha Verão,Beleza,Nordeste,BA,Salvador,Desktop,Tráfego Direto,4922,762,404,629,374.55,1.05,45.55,15.48,0.49,0.93,0.6,53.02
+2025-06-03,Lançamento Produto X,Moda,Nordeste,PE,Recife,Mobile,Instagram,4429,727,17,274,9924.8,4.17,55.91,16.41,13.65,583.81,36.22,2.34
+2025-04-04,Black Friday,Beleza,Sudeste,SP,São Paulo,Desktop,Google,1605,333,114,257,1956.35,9.22,18.14,20.75,5.87,17.16,7.61,34.23
+2025-03-14,Lançamento Produto X,Moda,Nordeste,BA,Salvador,Tablet,Google,4286,50,41,5,408.39,2.16,79.34,1.17,8.17,9.96,81.68,82.0
+2025-04-28,Campanha Verão,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,LinkedIn,2272,946,733,580,5837.14,4.65,56.41,41.64,6.17,7.96,10.06,77.48
+2025-04-23,Black Friday,Educação,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,6742,597,282,403,1480.95,4.59,82.3,8.85,2.48,5.25,3.67,47.24
+2025-05-16,Campanha Verão,Educação,Nordeste,PE,Recife,Desktop,Tráfego Direto,6797,561,405,462,7814.64,5.03,49.8,8.25,13.93,19.3,16.91,72.19
+2025-04-25,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,3680,230,136,41,2992.16,6.14,12.62,6.25,13.01,22.0,72.98,59.13
+2025-07-09,Aniversário da Loja,Tecnologia,Nordeste,BA,Salvador,Tablet,Facebook,5070,845,271,421,4627.02,1.4,76.14,16.67,5.48,17.07,10.99,32.07
+2025-03-25,Natal 2024,Alimentos,Sudeste,SP,São Paulo,Mobile,Tráfego Direto,4107,545,4,290,8765.04,5.62,32.6,13.27,16.08,2191.26,30.22,0.73
+2025-05-26,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Desktop,Facebook,778,590,254,181,7667.19,0.5,43.33,75.84,13.0,30.19,42.36,43.05
+2025-07-17,Lançamento Produto X,Tecnologia,Nordeste,PE,Recife,Mobile,Facebook,5945,366,313,138,2045.57,2.43,10.81,6.16,5.59,6.54,14.82,85.52
+2025-02-26,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Google,4807,524,384,342,7306.98,9.69,27.94,10.9,13.94,19.03,21.37,73.28
+2025-02-22,Black Friday,Moda,Sul,PR,Curitiba,Desktop,Tráfego Direto,3740,974,909,343,6115.83,9.01,75.44,26.04,6.28,6.73,17.83,93.33
+2025-04-11,Campanha Verão,Beleza,Sudeste,SP,São Paulo,Tablet,Google,9827,420,206,185,3740.86,9.07,74.54,4.27,8.91,18.16,20.22,49.05
+2025-05-06,Natal 2024,Educação,Sul,PR,Curitiba,Mobile,Facebook,5641,222,54,149,1538.53,4.12,43.16,3.94,6.93,28.49,10.33,24.32
+2025-02-26,Black Friday,Moda,Norte,AM,Manaus,Desktop,Tráfego Direto,3773,41,34,9,2725.03,6.47,48.55,1.09,66.46,80.15,302.78,82.93
+2025-04-15,Black Friday,Beleza,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,3332,845,560,436,6339.99,1.73,54.81,25.36,7.5,11.32,14.54,66.27
+2025-06-09,Lançamento Produto X,Tecnologia,Centro-Oeste,GO,Goiânia,Mobile,Facebook,3300,842,191,729,1762.29,9.74,45.91,25.52,2.09,9.23,2.42,22.68
+2025-03-15,Black Friday,Educação,Norte,AM,Manaus,Mobile,Instagram,7861,113,15,96,1027.44,8.13,19.76,1.44,9.09,68.5,10.7,13.27
+2025-07-19,Aniversário da Loja,Beleza,Sudeste,SP,São Paulo,Tablet,Facebook,666,518,313,418,8080.36,2.35,37.63,77.78,15.6,25.82,19.33,60.42
+2025-04-02,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Desktop,Instagram,4857,349,308,245,8572.55,7.16,68.16,7.19,24.56,27.83,34.99,88.25
+2025-03-17,Aniversário da Loja,Alimentos,Nordeste,BA,Salvador,Tablet,LinkedIn,674,118,55,64,4987.77,4.11,23.04,17.51,42.27,90.69,77.93,46.61
+2025-07-07,Black Friday,Alimentos,Nordeste,BA,Salvador,Mobile,Facebook,2067,873,128,452,3874.33,0.74,77.12,42.24,4.44,30.27,8.57,14.66
+2025-05-15,Campanha Verão,Tecnologia,Norte,AM,Manaus,Desktop,Instagram,3035,87,58,33,9704.06,4.66,28.8,2.87,111.54,167.31,294.06,66.67
+2025-02-27,Campanha Verão,Moda,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,3472,860,168,339,4324.48,3.43,48.58,24.77,5.03,25.74,12.76,19.53
+2025-06-10,Aniversário da Loja,Beleza,Nordeste,BA,Salvador,Desktop,LinkedIn,1499,534,240,483,9527.05,2.65,80.35,35.62,17.84,39.7,19.72,44.94
+2025-04-01,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Mobile,Google,7756,669,95,452,6269.04,3.51,75.31,8.63,9.37,65.99,13.87,14.2
+2025-07-02,Lançamento Produto X,Moda,Nordeste,PE,Recife,Tablet,Facebook,4908,849,519,206,6267.5,5.93,76.63,17.3,7.38,12.08,30.42,61.13
+2025-04-05,Lançamento Produto X,Educação,Sudeste,SP,São Paulo,Tablet,Tráfego Direto,5190,188,72,124,1909.8,0.69,41.25,3.62,10.16,26.52,15.4,38.3
+2025-02-09,Natal 2024,Moda,Centro-Oeste,GO,Goiânia,Desktop,Tráfego Direto,639,410,390,97,4333.88,8.84,58.44,64.16,10.57,11.11,44.68,95.12
+2025-07-30,Black Friday,Educação,Norte,AM,Manaus,Desktop,Instagram,1387,68,33,62,885.0,3.67,64.2,4.9,13.01,26.82,14.27,48.53
+2025-05-15,Natal 2024,Tecnologia,Sul,RS,Porto Alegre,Desktop,Google,8558,459,47,167,9447.26,6.6,63.72,5.36,20.58,201.01,56.57,10.24
+2025-02-27,Black Friday,Beleza,Nordeste,PE,Recife,Tablet,Facebook,6858,412,128,310,6030.97,9.91,36.02,6.01,14.64,47.12,19.45,31.07
+2025-05-12,Black Friday,Beleza,Nordeste,BA,Salvador,Mobile,Instagram,3261,370,57,218,4528.66,9.78,18.25,11.35,12.24,79.45,20.77,15.41
+2025-02-13,Campanha Verão,Beleza,Nordeste,BA,Salvador,Tablet,Instagram,8237,334,318,169,7391.96,7.19,43.82,4.05,22.13,23.25,43.74,95.21
+2025-02-20,Lançamento Produto X,Alimentos,Sul,RS,Porto Alegre,Tablet,LinkedIn,4302,698,204,583,2679.55,2.45,48.64,16.23,3.84,13.14,4.6,29.23
+2025-02-11,Natal 2024,Educação,Nordeste,PE,Recife,Mobile,Facebook,8899,523,166,22,1482.22,6.16,23.77,5.88,2.83,8.93,67.37,31.74
+2025-05-11,Lançamento Produto X,Educação,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,2018,239,20,219,4332.23,7.11,46.64,11.84,18.13,216.61,19.78,8.37
+2025-02-18,Black Friday,Moda,Sul,PR,Curitiba,Mobile,Tráfego Direto,4054,376,322,309,200.35,9.67,30.07,9.27,0.53,0.62,0.65,85.64
+2025-05-23,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Mobile,Facebook,4349,82,48,70,3163.43,3.08,57.81,1.89,38.58,65.9,45.19,58.54
+2025-02-25,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Mobile,Tráfego Direto,8119,74,26,10,6141.97,2.52,85.12,0.91,83.0,236.23,614.2,35.14
+2025-07-02,Campanha Verão,Beleza,Sul,PR,Curitiba,Tablet,Instagram,1771,799,610,414,6817.11,4.38,11.23,45.12,8.53,11.18,16.47,76.35
+2025-03-23,Campanha Verão,Educação,Sul,RS,Porto Alegre,Mobile,Facebook,9783,16,1,9,4530.03,9.6,41.92,0.16,283.13,4530.03,503.34,6.25
+2025-02-04,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,Tráfego Direto,2593,627,262,176,6666.7,5.23,69.43,24.18,10.63,25.45,37.88,41.79
+2025-06-16,Black Friday,Beleza,Nordeste,PE,Recife,Tablet,Google,3990,765,507,341,9149.76,4.62,30.7,19.17,11.96,18.05,26.83,66.27
+2025-03-01,Natal 2024,Moda,Norte,AM,Manaus,Tablet,Google,4176,388,73,248,2330.26,5.7,63.65,9.29,6.01,31.92,9.4,18.81
+2025-02-19,Campanha Verão,Tecnologia,Sudeste,SP,São Paulo,Tablet,Facebook,4517,221,168,39,2032.74,8.84,69.1,4.89,9.2,12.1,52.12,76.02
+2025-02-15,Black Friday,Moda,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,5666,584,366,69,817.59,9.16,38.39,10.31,1.4,2.23,11.85,62.67
+2025-04-27,Lançamento Produto X,Moda,Nordeste,PE,Recife,Tablet,Tráfego Direto,5541,972,830,314,5991.1,6.15,39.78,17.54,6.16,7.22,19.08,85.39
+2025-04-13,Campanha Verão,Moda,Nordeste,PE,Recife,Desktop,Tráfego Direto,2026,659,338,550,3863.68,5.19,32.66,32.53,5.86,11.43,7.02,51.29
+2025-04-09,Campanha Verão,Moda,Norte,AM,Manaus,Desktop,Tráfego Direto,2493,879,833,603,5238.42,1.15,39.69,35.26,5.96,6.29,8.69,94.77
+2025-03-02,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,7740,518,390,295,2725.09,4.0,81.63,6.69,5.26,6.99,9.24,75.29
+2025-08-02,Black Friday,Moda,Nordeste,BA,Salvador,Desktop,Tráfego Direto,5244,859,568,187,4570.74,6.49,29.87,16.38,5.32,8.05,24.44,66.12
+2025-04-16,Black Friday,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,Tráfego Direto,5807,751,680,420,5373.5,1.87,72.72,12.93,7.16,7.9,12.79,90.55
+2025-04-13,Lançamento Produto X,Alimentos,Sul,RS,Porto Alegre,Mobile,Google,8197,875,63,662,7861.72,6.19,26.09,10.67,8.98,124.79,11.88,7.2
+2025-06-19,Campanha Verão,Educação,Centro-Oeste,DF,Brasília,Tablet,Facebook,8826,582,88,207,2846.33,7.27,10.92,6.59,4.89,32.34,13.75,15.12
+2025-05-13,Lançamento Produto X,Moda,Sul,PR,Curitiba,Tablet,Google,8812,394,102,38,1163.21,5.41,72.92,4.47,2.95,11.4,30.61,25.89
+2025-04-16,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,2568,251,199,195,8150.55,7.01,18.83,9.77,32.47,40.96,41.8,79.28
+2025-05-13,Natal 2024,Moda,Nordeste,PE,Recife,Tablet,Facebook,695,149,27,56,5556.13,2.92,69.4,21.44,37.29,205.78,99.22,18.12
+2025-03-14,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,4427,162,55,46,9142.2,9.55,36.14,3.66,56.43,166.22,198.74,33.95
+2025-03-12,Natal 2024,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Facebook,6621,186,106,58,9414.15,8.83,18.21,2.81,50.61,88.81,162.31,56.99
+2025-04-04,Aniversário da Loja,Educação,Sul,PR,Curitiba,Mobile,Google,636,15,3,13,5056.17,2.34,78.71,2.36,337.08,1685.39,388.94,20.0
+2025-02-14,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Google,586,474,76,471,4645.34,4.44,11.06,80.89,9.8,61.12,9.86,16.03
+2025-08-02,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,2200,608,558,372,2334.5,1.62,23.22,27.64,3.84,4.18,6.28,91.78
+2025-07-07,Campanha Verão,Moda,Sudeste,MG,Belo Horizonte,Mobile,Facebook,4187,606,450,485,7337.39,5.39,22.91,14.47,12.11,16.31,15.13,74.26
+2025-02-06,Black Friday,Beleza,Centro-Oeste,GO,Goiânia,Mobile,Tráfego Direto,4884,423,209,126,1699.19,8.96,29.32,8.66,4.02,8.13,13.49,49.41
+2025-08-05,Campanha Verão,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,Google,2173,124,36,34,5216.28,6.27,29.63,5.71,42.07,144.9,153.42,29.03
+2025-05-10,Lançamento Produto X,Moda,Norte,AM,Manaus,Desktop,LinkedIn,2794,568,127,147,3389.95,7.62,55.75,20.33,5.97,26.69,23.06,22.36
+2025-05-19,Natal 2024,Alimentos,Sul,PR,Curitiba,Tablet,Tráfego Direto,6128,146,33,19,6805.84,4.41,70.29,2.38,46.62,206.24,358.2,22.6
+2025-04-10,Campanha Verão,Alimentos,Centro-Oeste,GO,Goiânia,Desktop,Instagram,2448,955,354,499,5489.52,5.97,11.77,39.01,5.75,15.51,11.0,37.07
+2025-06-07,Campanha Verão,Tecnologia,Nordeste,PE,Recife,Mobile,Tráfego Direto,738,214,48,177,4982.25,9.36,45.13,29.0,23.28,103.8,28.15,22.43
+2025-03-24,Campanha Verão,Tecnologia,Nordeste,BA,Salvador,Tablet,Tráfego Direto,5451,291,17,71,1187.14,7.77,64.31,5.34,4.08,69.83,16.72,5.84
+2025-06-10,Natal 2024,Beleza,Nordeste,BA,Salvador,Mobile,Facebook,1316,112,53,65,230.33,8.03,15.52,8.51,2.06,4.35,3.54,47.32
+2025-05-26,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,2288,396,207,29,6302.84,7.04,30.26,17.31,15.92,30.45,217.34,52.27
+2025-06-11,Campanha Verão,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,Google,4393,677,73,632,7538.75,4.92,79.93,15.41,11.14,103.27,11.93,10.78
+2025-06-27,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,7273,754,199,718,5130.09,8.3,42.37,10.37,6.8,25.78,7.14,26.39
+2025-05-22,Natal 2024,Tecnologia,Sul,RS,Porto Alegre,Desktop,Facebook,5494,148,30,57,8045.2,9.07,26.28,2.69,54.36,268.17,141.14,20.27
+2025-03-22,Campanha Verão,Beleza,Nordeste,BA,Salvador,Tablet,Tráfego Direto,4219,543,518,185,7443.66,8.56,53.65,12.87,13.71,14.37,40.24,95.4
+2025-02-17,Natal 2024,Moda,Nordeste,BA,Salvador,Desktop,Instagram,5280,91,66,77,8047.95,4.62,89.77,1.72,88.44,121.94,104.52,72.53
+2025-02-10,Natal 2024,Beleza,Norte,AM,Manaus,Tablet,Instagram,1134,755,733,323,2240.11,3.83,39.8,66.58,2.97,3.06,6.94,97.09
+2025-04-30,Natal 2024,Alimentos,Nordeste,BA,Salvador,Mobile,LinkedIn,6126,581,122,479,7102.22,0.58,27.41,9.48,12.22,58.21,14.83,21.0
+2025-05-10,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,9777,265,49,159,8054.72,7.84,53.87,2.71,30.4,164.38,50.66,18.49
+2025-04-16,Campanha Verão,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,Instagram,5755,210,58,101,5234.68,3.83,64.2,3.65,24.93,90.25,51.83,27.62
+2025-06-04,Lançamento Produto X,Educação,Sul,RS,Porto Alegre,Desktop,Google,4292,364,211,192,7146.7,4.17,63.0,8.48,19.63,33.87,37.22,57.97
+2025-04-09,Campanha Verão,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,Instagram,3442,229,134,157,1628.85,2.95,58.43,6.65,7.11,12.16,10.37,58.52
+2025-06-30,Natal 2024,Alimentos,Nordeste,PE,Recife,Mobile,Facebook,2312,585,490,485,5439.38,7.7,34.55,25.3,9.3,11.1,11.22,83.76
+2025-07-16,Aniversário da Loja,Beleza,Nordeste,PE,Recife,Desktop,LinkedIn,4016,278,267,54,3892.81,6.09,24.83,6.92,14.0,14.58,72.09,96.04
+2025-04-11,Black Friday,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,7904,964,386,606,8692.96,7.38,69.66,12.2,9.02,22.52,14.34,40.04
+2025-04-14,Aniversário da Loja,Educação,Centro-Oeste,DF,Brasília,Mobile,LinkedIn,5955,602,514,178,3858.85,8.31,62.76,10.11,6.41,7.51,21.68,85.38
+2025-06-10,Campanha Verão,Beleza,Centro-Oeste,DF,Brasília,Desktop,Instagram,883,71,38,67,9393.73,6.55,35.96,8.04,132.31,247.2,140.2,53.52
+2025-04-01,Aniversário da Loja,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Instagram,6611,165,149,122,2820.65,6.72,75.9,2.5,17.09,18.93,23.12,90.3
+2025-03-15,Campanha Verão,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,3546,446,207,388,4642.15,9.84,72.94,12.58,10.41,22.43,11.96,46.41
+2025-06-29,Black Friday,Alimentos,Centro-Oeste,GO,Goiânia,Mobile,Instagram,4440,349,204,161,4351.84,0.8,30.77,7.86,12.47,21.33,27.03,58.45
+2025-05-11,Lançamento Produto X,Moda,Nordeste,BA,Salvador,Tablet,Facebook,1593,902,405,608,2471.8,5.79,13.12,56.62,2.74,6.1,4.07,44.9
+2025-06-15,Aniversário da Loja,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,1189,697,217,56,2050.6,5.38,68.9,58.62,2.94,9.45,36.62,31.13
+2025-06-30,Campanha Verão,Tecnologia,Sudeste,SP,São Paulo,Mobile,Instagram,4672,239,146,2,7492.65,8.22,66.55,5.12,31.35,51.32,3746.32,61.09
+2025-02-17,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,6169,697,27,276,9035.78,9.37,74.11,11.3,12.96,334.66,32.74,3.87
+2025-07-10,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Tablet,LinkedIn,1974,374,347,163,5733.06,3.39,35.45,18.95,15.33,16.52,35.17,92.78
+2025-02-07,Natal 2024,Educação,Nordeste,BA,Salvador,Tablet,LinkedIn,3350,468,187,405,7848.2,5.88,35.02,13.97,16.77,41.97,19.38,39.96
+2025-05-31,Campanha Verão,Beleza,Centro-Oeste,GO,Goiânia,Tablet,LinkedIn,7144,812,598,166,220.64,9.21,66.49,11.37,0.27,0.37,1.33,73.65
+2025-05-10,Natal 2024,Alimentos,Norte,AM,Manaus,Tablet,Tráfego Direto,6547,704,207,235,103.19,9.41,43.19,10.75,0.15,0.5,0.44,29.4
+2025-05-18,Natal 2024,Moda,Centro-Oeste,GO,Goiânia,Desktop,Instagram,567,550,383,19,4450.82,7.22,41.14,97.0,8.09,11.62,234.25,69.64
+2025-05-29,Aniversário da Loja,Moda,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,5895,57,19,23,9285.41,9.33,37.35,0.97,162.9,488.71,403.71,33.33
+2025-05-11,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Desktop,Google,8376,200,59,133,9956.53,9.82,61.96,2.39,49.78,168.75,74.86,29.5
+2025-02-25,Black Friday,Beleza,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,5732,179,166,153,5064.84,9.52,76.63,3.12,28.3,30.51,33.1,92.74
+2025-04-15,Aniversário da Loja,Beleza,Norte,AM,Manaus,Desktop,LinkedIn,3726,576,471,75,1715.2,5.25,65.27,15.46,2.98,3.64,22.87,81.77
+2025-04-06,Campanha Verão,Educação,Centro-Oeste,DF,Brasília,Tablet,Tráfego Direto,3404,191,150,83,7490.55,8.2,43.11,5.61,39.22,49.94,90.25,78.53
+2025-02-05,Black Friday,Alimentos,Norte,AM,Manaus,Desktop,LinkedIn,1115,981,406,726,5818.28,4.8,85.9,87.98,5.93,14.33,8.01,41.39
+2025-02-21,Lançamento Produto X,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Google,4005,413,112,375,1755.77,4.81,46.39,10.31,4.25,15.68,4.68,27.12
+2025-03-30,Lançamento Produto X,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,5127,231,166,131,6408.37,9.56,80.53,4.51,27.74,38.6,48.92,71.86
+2025-04-19,Aniversário da Loja,Educação,Sul,PR,Curitiba,Mobile,LinkedIn,2357,814,742,804,831.65,7.54,17.59,34.54,1.02,1.12,1.03,91.15
+2025-04-24,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Mobile,Google,4382,159,148,8,711.95,2.69,83.25,3.63,4.48,4.81,88.99,93.08
+2025-02-21,Natal 2024,Moda,Sul,RS,Porto Alegre,Desktop,Instagram,2887,637,439,144,6922.26,6.17,50.13,22.06,10.87,15.77,48.07,68.92
+2025-02-12,Black Friday,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Facebook,9646,248,184,176,3785.64,8.1,80.77,2.57,15.26,20.57,21.51,74.19
+2025-04-01,Black Friday,Alimentos,Norte,AM,Manaus,Tablet,LinkedIn,2759,814,234,465,6245.17,9.75,47.2,29.5,7.67,26.69,13.43,28.75
+2025-03-07,Black Friday,Educação,Nordeste,PE,Recife,Tablet,Facebook,9576,743,366,276,3507.7,4.64,41.68,7.76,4.72,9.58,12.71,49.26
+2025-06-05,Campanha Verão,Educação,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,4356,73,42,29,896.78,4.16,15.68,1.68,12.28,21.35,30.92,57.53
+2025-06-19,Campanha Verão,Beleza,Sul,PR,Curitiba,Mobile,LinkedIn,2911,579,276,50,2722.19,1.46,23.4,19.89,4.7,9.86,54.44,47.67
+2025-05-27,Black Friday,Tecnologia,Sudeste,SP,São Paulo,Mobile,Google,7128,93,3,37,7604.96,9.69,45.18,1.3,81.77,2534.99,205.54,3.23
+2025-03-23,Natal 2024,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Instagram,2442,369,110,192,3028.86,2.71,20.37,15.11,8.21,27.54,15.78,29.81
+2025-03-12,Black Friday,Educação,Centro-Oeste,DF,Brasília,Desktop,Instagram,4634,549,49,420,6756.24,1.09,26.84,11.85,12.31,137.88,16.09,8.93
+2025-04-25,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,LinkedIn,5957,969,166,383,9867.95,3.08,17.89,16.27,10.18,59.45,25.76,17.13
+2025-03-01,Campanha Verão,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Instagram,8042,20,14,5,4811.04,7.92,34.29,0.25,240.55,343.65,962.21,70.0
+2025-03-09,Campanha Verão,Beleza,Centro-Oeste,DF,Brasília,Desktop,Instagram,8022,949,112,828,4903.95,1.28,46.77,11.83,5.17,43.79,5.92,11.8
+2025-06-22,Aniversário da Loja,Moda,Centro-Oeste,GO,Goiânia,Tablet,Facebook,9682,499,313,439,616.94,4.48,46.67,5.15,1.24,1.97,1.41,62.73
+2025-05-01,Natal 2024,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Google,5708,697,530,371,9918.14,6.81,25.94,12.21,14.23,18.71,26.73,76.04
+2025-02-17,Lançamento Produto X,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,6594,840,503,679,5647.42,7.77,85.23,12.74,6.72,11.23,8.32,59.88
+2025-07-04,Aniversário da Loja,Tecnologia,Nordeste,BA,Salvador,Tablet,LinkedIn,7624,91,77,80,6577.75,5.82,64.96,1.19,72.28,85.43,82.22,84.62
+2025-03-13,Black Friday,Educação,Nordeste,BA,Salvador,Tablet,Tráfego Direto,7087,336,249,227,8007.19,1.67,65.88,4.74,23.83,32.16,35.27,74.11
+2025-02-27,Aniversário da Loja,Tecnologia,Sudeste,MG,Belo Horizonte,Mobile,Instagram,686,354,224,318,9037.82,8.95,75.43,51.6,25.53,40.35,28.42,63.28
+2025-06-23,Black Friday,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,Tráfego Direto,6009,988,589,188,4921.76,6.63,28.39,16.44,4.98,8.36,26.18,59.62
+2025-03-27,Lançamento Produto X,Moda,Sudeste,SP,São Paulo,Mobile,Facebook,2074,81,25,77,6633.59,1.84,55.67,3.91,81.9,265.34,86.15,30.86
+2025-03-29,Campanha Verão,Beleza,Sul,PR,Curitiba,Tablet,LinkedIn,8911,62,30,3,2226.16,2.24,76.06,0.7,35.91,74.21,742.05,48.39
+2025-03-20,Campanha Verão,Educação,Nordeste,BA,Salvador,Tablet,LinkedIn,9097,617,422,247,5734.04,1.86,39.96,6.78,9.29,13.59,23.21,68.4
+2025-04-20,Black Friday,Moda,Nordeste,PE,Recife,Tablet,Google,4982,777,699,76,5590.01,8.53,73.67,15.6,7.19,8.0,73.55,89.96
+2025-06-06,Lançamento Produto X,Moda,Sul,PR,Curitiba,Mobile,Facebook,8369,317,127,287,2221.16,8.8,29.97,3.79,7.01,17.49,7.74,40.06
+2025-06-27,Lançamento Produto X,Tecnologia,Norte,AM,Manaus,Mobile,Tráfego Direto,7031,534,276,500,7515.14,1.94,46.67,7.59,14.07,27.23,15.03,51.69
+2025-02-22,Aniversário da Loja,Beleza,Nordeste,PE,Recife,Desktop,Tráfego Direto,1410,982,273,920,4887.0,9.25,13.2,69.65,4.98,17.9,5.31,27.8
+2025-06-05,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,9019,785,315,474,7868.84,6.1,10.51,8.7,10.02,24.98,16.6,40.13
+2025-05-21,Campanha Verão,Beleza,Sudeste,SP,São Paulo,Desktop,LinkedIn,8847,482,189,272,6171.77,7.72,51.03,5.45,12.8,32.65,22.69,39.21
+2025-02-26,Black Friday,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,3857,880,13,608,3789.26,7.23,48.06,22.82,4.31,291.48,6.23,1.48
+2025-06-02,Lançamento Produto X,Moda,Sul,RS,Porto Alegre,Mobile,Google,2147,576,467,143,9110.53,5.34,50.1,26.83,15.82,19.51,63.71,81.08
+2025-04-01,Black Friday,Beleza,Sul,PR,Curitiba,Tablet,Instagram,7569,426,313,308,9287.42,9.97,73.68,5.63,21.8,29.67,30.15,73.47
+2025-07-14,Campanha Verão,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Facebook,4291,274,271,140,7259.75,1.56,58.67,6.39,26.5,26.79,51.86,98.91
+2025-04-05,Black Friday,Moda,Sul,PR,Curitiba,Tablet,Instagram,8763,676,190,268,3828.53,8.11,41.37,7.71,5.66,20.15,14.29,28.11
+2025-07-22,Lançamento Produto X,Beleza,Norte,AM,Manaus,Tablet,Facebook,8350,872,273,481,2407.49,6.94,55.26,10.44,2.76,8.82,5.01,31.31
+2025-04-12,Lançamento Produto X,Alimentos,Centro-Oeste,DF,Brasília,Tablet,Instagram,4985,351,102,192,4339.57,1.33,32.62,7.04,12.36,42.54,22.6,29.06
+2025-08-01,Natal 2024,Tecnologia,Norte,AM,Manaus,Mobile,Google,7499,826,149,115,2973.07,0.89,60.97,11.01,3.6,19.95,25.85,18.04
+2025-04-03,Black Friday,Tecnologia,Sul,RS,Porto Alegre,Desktop,Facebook,8964,15,3,8,3209.62,8.56,85.77,0.17,213.97,1069.87,401.2,20.0
+2025-07-16,Black Friday,Educação,Centro-Oeste,DF,Brasília,Mobile,Facebook,8038,253,68,214,2810.77,3.18,87.07,3.15,11.11,41.33,13.13,26.88
+2025-02-17,Lançamento Produto X,Educação,Centro-Oeste,GO,Goiânia,Mobile,LinkedIn,807,579,288,105,3501.52,4.64,73.56,71.75,6.05,12.16,33.35,49.74
+2025-03-26,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,6369,881,696,796,2647.43,3.76,76.77,13.83,3.01,3.8,3.33,79.0
+2025-07-12,Campanha Verão,Educação,Centro-Oeste,DF,Brasília,Mobile,Tráfego Direto,7103,977,472,720,4555.5,2.39,23.19,13.75,4.66,9.65,6.33,48.31
+2025-02-19,Natal 2024,Educação,Sudeste,SP,São Paulo,Tablet,Instagram,683,597,287,472,3447.18,4.76,83.06,87.41,5.77,12.01,7.3,48.07
+2025-03-26,Aniversário da Loja,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,6198,259,118,73,7524.21,7.66,56.23,4.18,29.05,63.76,103.07,45.56
+2025-06-25,Campanha Verão,Alimentos,Sul,PR,Curitiba,Mobile,Instagram,8502,161,5,27,603.27,0.57,27.0,1.89,3.75,120.65,22.34,3.11
+2025-03-22,Aniversário da Loja,Beleza,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,6805,992,351,434,8960.85,9.14,35.11,14.58,9.03,25.53,20.65,35.38
+2025-07-20,Lançamento Produto X,Moda,Nordeste,PE,Recife,Desktop,Google,2730,377,129,246,1946.57,2.25,37.37,13.81,5.16,15.09,7.91,34.22
+2025-05-18,Natal 2024,Moda,Nordeste,PE,Recife,Desktop,LinkedIn,6052,637,469,446,4883.88,1.61,64.57,10.53,7.67,10.41,10.95,73.63
+2025-02-27,Natal 2024,Educação,Nordeste,PE,Recife,Desktop,Facebook,8685,259,25,70,9029.01,3.77,68.64,2.98,34.86,361.16,128.99,9.65
+2025-03-11,Black Friday,Alimentos,Sul,RS,Porto Alegre,Desktop,Instagram,2487,100,18,21,8218.76,5.88,62.56,4.02,82.19,456.6,391.37,18.0
+2025-03-10,Natal 2024,Alimentos,Sul,RS,Porto Alegre,Tablet,Facebook,7909,147,89,61,7810.88,1.44,16.05,1.86,53.14,87.76,128.05,60.54
+2025-04-23,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Tablet,Facebook,5038,246,102,93,2301.44,9.01,72.68,4.88,9.36,22.56,24.75,41.46
+2025-04-30,Natal 2024,Moda,Nordeste,BA,Salvador,Desktop,Facebook,9051,709,30,108,1077.49,2.14,55.44,7.83,1.52,35.92,9.98,4.23
+2025-04-21,Natal 2024,Tecnologia,Nordeste,PE,Recife,Tablet,Facebook,6578,969,445,893,8196.47,9.84,30.77,14.73,8.46,18.42,9.18,45.92
+2025-08-03,Campanha Verão,Moda,Norte,AM,Manaus,Desktop,Instagram,4306,707,696,495,1485.88,1.6,12.18,16.42,2.1,2.13,3.0,98.44
+2025-05-13,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Google,1396,448,278,40,9894.85,5.96,21.03,32.09,22.09,35.59,247.37,62.05
+2025-04-25,Campanha Verão,Moda,Sul,PR,Curitiba,Tablet,Google,7337,435,405,335,8215.93,5.03,38.07,5.93,18.89,20.29,24.53,93.1
+2025-06-19,Lançamento Produto X,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,7345,696,529,602,1602.56,8.43,38.67,9.48,2.3,3.03,2.66,76.01
+2025-06-01,Black Friday,Tecnologia,Nordeste,BA,Salvador,Desktop,Tráfego Direto,5024,783,163,366,1867.59,1.83,56.12,15.59,2.39,11.46,5.1,20.82
+2025-05-28,Natal 2024,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Facebook,4080,804,269,753,2793.79,2.44,11.34,19.71,3.47,10.39,3.71,33.46
+2025-06-17,Lançamento Produto X,Tecnologia,Nordeste,PE,Recife,Tablet,Facebook,8484,416,217,26,9374.23,3.46,29.98,4.9,22.53,43.2,360.55,52.16
+2025-06-05,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Desktop,Google,3118,457,242,146,3354.49,9.32,77.59,14.66,7.34,13.86,22.98,52.95
+2025-05-21,Black Friday,Moda,Sudeste,RJ,Rio de Janeiro,Tablet,LinkedIn,8066,28,11,15,6634.69,1.23,38.37,0.35,236.95,603.15,442.31,39.29
+2025-02-28,Campanha Verão,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Facebook,2135,684,122,432,515.52,3.54,45.05,32.04,0.75,4.23,1.19,17.84
+2025-06-20,Natal 2024,Tecnologia,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,1573,74,32,36,4161.07,6.92,62.65,4.7,56.23,130.03,115.59,43.24
+2025-05-26,Aniversário da Loja,Alimentos,Centro-Oeste,GO,Goiânia,Tablet,Google,7523,472,239,324,5585.46,0.78,82.58,6.27,11.83,23.37,17.24,50.64
+2025-07-14,Black Friday,Beleza,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,5024,867,284,864,8799.34,5.79,28.51,17.26,10.15,30.98,10.18,32.76
+2025-04-26,Campanha Verão,Alimentos,Sul,PR,Curitiba,Tablet,Google,5387,792,171,159,9583.27,2.59,80.89,14.7,12.1,56.04,60.27,21.59
+2025-04-05,Campanha Verão,Educação,Sul,PR,Curitiba,Desktop,Facebook,4075,885,371,103,6372.37,6.48,42.26,21.72,7.2,17.18,61.87,41.92
+2025-04-13,Aniversário da Loja,Moda,Nordeste,PE,Recife,Tablet,Google,9349,891,197,885,4313.16,7.45,75.96,9.53,4.84,21.89,4.87,22.11
+2025-06-28,Lançamento Produto X,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Tráfego Direto,6816,672,453,350,5425.95,8.52,44.5,9.86,8.07,11.98,15.5,67.41
+2025-07-28,Lançamento Produto X,Beleza,Nordeste,BA,Salvador,Tablet,Facebook,3575,102,23,6,2549.13,8.52,48.72,2.85,24.99,110.83,424.86,22.55
+2025-02-19,Natal 2024,Moda,Nordeste,PE,Recife,Tablet,Google,1107,466,229,202,5751.77,3.59,13.14,42.1,12.34,25.12,28.47,49.14
+2025-02-17,Lançamento Produto X,Tecnologia,Sudeste,SP,São Paulo,Desktop,Google,3677,660,401,96,9659.18,4.25,68.27,17.95,14.64,24.09,100.62,60.76
+2025-03-25,Aniversário da Loja,Alimentos,Nordeste,BA,Salvador,Tablet,Tráfego Direto,1225,513,454,291,9470.22,4.3,72.66,41.88,18.46,20.86,32.54,88.5
+2025-03-28,Campanha Verão,Educação,Nordeste,BA,Salvador,Desktop,Tráfego Direto,9470,982,763,515,9976.35,2.32,46.77,10.37,10.16,13.08,19.37,77.7
+2025-06-20,Aniversário da Loja,Tecnologia,Norte,AM,Manaus,Mobile,Google,9532,800,714,83,8876.84,4.49,49.75,8.39,11.1,12.43,106.95,89.25
+2025-02-25,Natal 2024,Beleza,Sul,RS,Porto Alegre,Desktop,Facebook,3471,246,112,239,7584.97,9.03,16.73,7.09,30.83,67.72,31.74,45.53
+2025-02-17,Lançamento Produto X,Educação,Norte,AM,Manaus,Tablet,Google,7282,946,25,334,1638.27,3.69,16.14,12.99,1.73,65.53,4.91,2.64
+2025-03-07,Campanha Verão,Tecnologia,Sul,RS,Porto Alegre,Desktop,Facebook,6078,532,405,214,9748.17,1.79,28.52,8.75,18.32,24.07,45.55,76.13
+2025-02-09,Campanha Verão,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,6195,267,121,54,2176.3,4.49,10.77,4.31,8.15,17.99,40.3,45.32
+2025-06-15,Natal 2024,Alimentos,Centro-Oeste,GO,Goiânia,Tablet,Facebook,1512,196,90,144,162.46,7.98,34.51,12.96,0.83,1.81,1.13,45.92
+2025-05-31,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Google,6947,307,76,188,4006.96,9.75,53.54,4.42,13.05,52.72,21.31,24.76
+2025-04-09,Campanha Verão,Alimentos,Sudeste,MG,Belo Horizonte,Tablet,Tráfego Direto,5422,932,283,591,2751.35,9.09,39.98,17.19,2.95,9.72,4.66,30.36
+2025-06-24,Black Friday,Alimentos,Sul,RS,Porto Alegre,Desktop,Instagram,5170,901,12,141,8332.02,8.15,27.95,17.43,9.25,694.34,59.09,1.33
+2025-05-24,Natal 2024,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,4971,813,520,90,998.84,4.78,37.0,16.35,1.23,1.92,11.1,63.96
+2025-06-19,Natal 2024,Alimentos,Norte,AM,Manaus,Tablet,Tráfego Direto,9617,672,400,71,560.37,5.18,45.37,6.99,0.83,1.4,7.89,59.52
+2025-06-28,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,4790,920,228,431,5322.91,2.03,55.76,19.21,5.79,23.35,12.35,24.78
+2025-03-12,Campanha Verão,Beleza,Sudeste,SP,São Paulo,Desktop,Instagram,4659,174,27,55,1581.3,1.92,31.45,3.73,9.09,58.57,28.75,15.52
+2025-06-08,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Tablet,Google,9879,907,224,784,1754.38,8.36,56.79,9.18,1.93,7.83,2.24,24.7
+2025-03-04,Aniversário da Loja,Moda,Sul,PR,Curitiba,Desktop,Google,2310,480,34,141,2502.87,9.77,37.59,20.78,5.21,73.61,17.75,7.08
+2025-07-27,Natal 2024,Educação,Sul,PR,Curitiba,Mobile,LinkedIn,1191,957,367,932,1265.01,1.56,61.85,80.35,1.32,3.45,1.36,38.35
+2025-04-30,Black Friday,Moda,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,6882,344,148,9,5478.54,1.5,13.62,5.0,15.93,37.02,608.73,43.02
+2025-07-12,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Mobile,Instagram,7281,596,278,300,858.23,9.93,22.5,8.19,1.44,3.09,2.86,46.64
+2025-07-09,Natal 2024,Beleza,Sul,RS,Porto Alegre,Mobile,Google,5175,156,128,85,8667.71,3.25,47.41,3.01,55.56,67.72,101.97,82.05
+2025-06-08,Natal 2024,Tecnologia,Norte,AM,Manaus,Desktop,Tráfego Direto,6453,196,116,138,4303.49,3.64,55.14,3.04,21.96,37.1,31.18,59.18
+2025-05-20,Campanha Verão,Moda,Sudeste,SP,São Paulo,Mobile,Instagram,643,25,14,7,9347.61,7.05,75.86,3.89,373.9,667.69,1335.37,56.0
+2025-05-09,Lançamento Produto X,Moda,Sul,RS,Porto Alegre,Tablet,LinkedIn,1386,350,4,327,211.19,8.27,13.21,25.25,0.6,52.8,0.65,1.14
+2025-05-01,Lançamento Produto X,Tecnologia,Sudeste,SP,São Paulo,Mobile,Tráfego Direto,7892,980,348,321,6538.33,7.92,73.32,12.42,6.67,18.79,20.37,35.51
+2025-06-09,Aniversário da Loja,Tecnologia,Sul,RS,Porto Alegre,Mobile,Instagram,9823,540,410,296,978.05,9.66,20.81,5.5,1.81,2.39,3.3,75.93
+2025-07-06,Campanha Verão,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,694,499,283,369,9442.09,7.78,10.43,71.9,18.92,33.36,25.59,56.71
+2025-06-17,Black Friday,Moda,Sul,PR,Curitiba,Mobile,Google,2577,605,96,381,4667.46,9.46,35.91,23.48,7.71,48.62,12.25,15.87
+2025-04-04,Aniversário da Loja,Alimentos,Sul,PR,Curitiba,Tablet,Google,1515,370,42,303,646.44,1.74,58.48,24.42,1.75,15.39,2.13,11.35
+2025-03-01,Natal 2024,Educação,Centro-Oeste,DF,Brasília,Tablet,Instagram,5063,763,363,283,7354.81,3.74,48.28,15.07,9.64,20.26,25.99,47.58
+2025-04-07,Black Friday,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,6655,433,73,76,327.05,6.42,74.54,6.51,0.76,4.48,4.3,16.86
+2025-07-02,Natal 2024,Tecnologia,Nordeste,PE,Recife,Tablet,Instagram,6307,797,39,60,7785.68,6.89,67.94,12.64,9.77,199.63,129.76,4.89
+2025-05-21,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,LinkedIn,1909,680,569,78,4008.95,8.16,57.36,35.62,5.9,7.05,51.4,83.68
+2025-07-12,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Tablet,Google,2672,880,280,622,944.27,6.21,37.28,32.93,1.07,3.37,1.52,31.82
+2025-02-07,Black Friday,Educação,Norte,AM,Manaus,Desktop,Tráfego Direto,5747,323,150,36,9914.96,7.4,72.78,5.62,30.7,66.1,275.42,46.44
+2025-06-11,Natal 2024,Educação,Centro-Oeste,GO,Goiânia,Tablet,Facebook,5035,738,96,164,6164.13,6.02,30.29,14.66,8.35,64.21,37.59,13.01
+2025-07-18,Lançamento Produto X,Alimentos,Sul,PR,Curitiba,Mobile,LinkedIn,8544,132,104,81,6667.31,5.79,37.42,1.54,50.51,64.11,82.31,78.79
+2025-04-13,Lançamento Produto X,Educação,Centro-Oeste,DF,Brasília,Mobile,Facebook,6419,536,401,310,9188.06,6.67,18.27,8.35,17.14,22.91,29.64,74.81
+2025-02-28,Black Friday,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Google,871,864,616,768,7809.22,1.62,10.0,99.2,9.04,12.68,10.17,71.3
+2025-02-21,Natal 2024,Tecnologia,Sudeste,MG,Belo Horizonte,Mobile,LinkedIn,7954,364,273,83,1524.76,1.37,75.22,4.58,4.19,5.59,18.37,75.0
+2025-02-12,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Tablet,Instagram,6894,733,291,645,5168.89,1.31,53.91,10.63,7.05,17.76,8.01,39.7
+2025-06-05,Campanha Verão,Alimentos,Sul,PR,Curitiba,Mobile,Instagram,4361,971,941,837,3917.83,2.78,17.6,22.27,4.03,4.16,4.68,96.91
+2025-02-06,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,8254,944,566,344,4077.01,1.33,15.26,11.44,4.32,7.2,11.85,59.96
+2025-04-13,Natal 2024,Tecnologia,Centro-Oeste,GO,Goiânia,Mobile,Facebook,2081,972,193,895,3303.06,3.4,42.22,46.71,3.4,17.11,3.69,19.86
+2025-02-21,Black Friday,Alimentos,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,9543,335,8,29,6961.81,3.96,69.08,3.51,20.78,870.23,240.06,2.39
+2025-07-27,Lançamento Produto X,Alimentos,Sudeste,SP,São Paulo,Desktop,Google,6094,373,204,212,7021.08,7.66,79.83,6.12,18.82,34.42,33.12,54.69
+2025-03-08,Campanha Verão,Beleza,Nordeste,BA,Salvador,Tablet,Tráfego Direto,4585,796,102,685,7814.46,6.9,71.4,17.36,9.82,76.61,11.41,12.81
+2025-06-15,Natal 2024,Educação,Sul,PR,Curitiba,Desktop,Facebook,1999,61,47,53,7975.26,2.71,28.08,3.05,130.74,169.69,150.48,77.05
+2025-04-26,Natal 2024,Moda,Sudeste,RJ,Rio de Janeiro,Desktop,Facebook,8477,867,752,627,4810.99,6.06,53.31,10.23,5.55,6.4,7.67,86.74
+2025-06-22,Campanha Verão,Alimentos,Sul,PR,Curitiba,Tablet,Google,4806,761,551,435,5876.6,5.67,28.7,15.83,7.72,10.67,13.51,72.4
+2025-04-18,Aniversário da Loja,Alimentos,Centro-Oeste,GO,Goiânia,Desktop,Google,3157,436,275,390,2560.5,3.42,59.09,13.81,5.87,9.31,6.57,63.07
+2025-02-18,Black Friday,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Google,6196,876,232,328,5852.15,7.44,39.19,14.14,6.68,25.22,17.84,26.48
+2025-06-12,Natal 2024,Moda,Centro-Oeste,DF,Brasília,Mobile,Google,4862,368,317,324,1939.86,7.17,54.52,7.57,5.27,6.12,5.99,86.14
+2025-02-15,Aniversário da Loja,Educação,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,8606,572,421,46,7337.27,9.28,88.01,6.65,12.83,17.43,159.51,73.6
+2025-04-04,Natal 2024,Educação,Nordeste,PE,Recife,Tablet,LinkedIn,9072,127,54,57,9667.15,6.47,84.45,1.4,76.12,179.02,169.6,42.52
+2025-08-03,Lançamento Produto X,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,Instagram,9057,643,523,348,9350.56,2.88,19.64,7.1,14.54,17.88,26.87,81.34
+2025-03-24,Campanha Verão,Tecnologia,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,8207,756,367,313,3809.5,1.09,37.14,9.21,5.04,10.38,12.17,48.54
+2025-05-04,Aniversário da Loja,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Instagram,2881,556,348,273,1108.06,1.58,85.28,19.3,1.99,3.18,4.06,62.59
+2025-05-17,Campanha Verão,Beleza,Nordeste,PE,Recife,Mobile,Google,5280,88,51,47,6183.46,4.85,41.76,1.67,70.27,121.24,131.56,57.95
+2025-06-03,Lançamento Produto X,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,6860,499,7,278,1396.79,2.38,24.44,7.27,2.8,199.54,5.02,1.4
+2025-05-02,Aniversário da Loja,Tecnologia,Sul,PR,Curitiba,Tablet,Tráfego Direto,1964,400,381,306,4044.54,3.71,20.15,20.37,10.11,10.62,13.22,95.25
+2025-02-07,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Mobile,Tráfego Direto,1711,939,516,913,6218.69,7.13,27.19,54.88,6.62,12.05,6.81,54.95
+2025-03-05,Lançamento Produto X,Beleza,Nordeste,PE,Recife,Tablet,Instagram,7845,466,189,291,1208.95,2.92,33.64,5.94,2.59,6.4,4.15,40.56
+2025-07-09,Lançamento Produto X,Tecnologia,Nordeste,BA,Salvador,Desktop,Instagram,9447,644,283,544,9084.78,4.26,33.71,6.82,14.11,32.1,16.7,43.94
+2025-07-24,Black Friday,Moda,Centro-Oeste,GO,Goiânia,Mobile,Google,9250,772,187,31,5977.01,1.27,85.17,8.35,7.74,31.96,192.81,24.22
+2025-03-04,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,Facebook,8611,48,41,4,2047.67,3.49,73.31,0.56,42.66,49.94,511.92,85.42
+2025-07-29,Natal 2024,Tecnologia,Sudeste,MG,Belo Horizonte,Tablet,Facebook,6911,231,36,18,3104.37,2.35,64.28,3.34,13.44,86.23,172.47,15.58
+2025-05-25,Aniversário da Loja,Moda,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,941,867,599,90,1812.68,7.36,13.22,92.14,2.09,3.03,20.14,69.09
+2025-07-04,Lançamento Produto X,Tecnologia,Nordeste,BA,Salvador,Desktop,Facebook,3145,28,5,18,5827.42,9.39,63.78,0.89,208.12,1165.48,323.75,17.86
+2025-06-22,Lançamento Produto X,Alimentos,Centro-Oeste,GO,Goiânia,Tablet,Google,2580,979,229,524,9507.8,0.71,88.6,37.95,9.71,41.52,18.14,23.39
+2025-05-27,Aniversário da Loja,Beleza,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,904,853,759,541,2839.33,1.76,45.19,94.36,3.33,3.74,5.25,88.98
+2025-03-20,Campanha Verão,Beleza,Sul,PR,Curitiba,Mobile,Facebook,6311,496,373,172,592.93,6.19,82.19,7.86,1.2,1.59,3.45,75.2
+2025-06-01,Natal 2024,Moda,Nordeste,PE,Recife,Desktop,Facebook,921,430,186,417,8361.96,2.37,45.29,46.69,19.45,44.96,20.05,43.26
+2025-03-02,Black Friday,Moda,Centro-Oeste,GO,Goiânia,Tablet,LinkedIn,9582,731,196,98,8007.84,5.77,76.07,7.63,10.95,40.86,81.71,26.81
+2025-07-04,Lançamento Produto X,Beleza,Sudeste,SP,São Paulo,Desktop,Facebook,2681,435,25,185,194.94,2.85,79.3,16.23,0.45,7.8,1.05,5.75
+2025-04-02,Black Friday,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Google,6298,421,224,220,192.59,5.04,11.68,6.68,0.46,0.86,0.88,53.21
+2025-07-10,Aniversário da Loja,Tecnologia,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,7059,462,215,197,7648.74,5.47,28.14,6.54,16.56,35.58,38.83,46.54
+2025-03-03,Natal 2024,Alimentos,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,9581,792,123,387,1885.37,2.42,40.94,8.27,2.38,15.33,4.87,15.53
+2025-04-08,Natal 2024,Alimentos,Centro-Oeste,GO,Goiânia,Mobile,Instagram,6015,632,294,589,9526.53,8.89,31.65,10.51,15.07,32.4,16.17,46.52
+2025-06-07,Black Friday,Educação,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,9031,184,132,179,667.31,1.18,55.91,2.04,3.63,5.06,3.73,71.74
+2025-07-16,Black Friday,Beleza,Centro-Oeste,DF,Brasília,Tablet,Tráfego Direto,5952,204,9,60,2618.13,1.58,83.4,3.43,12.83,290.9,43.64,4.41
+2025-07-18,Black Friday,Beleza,Centro-Oeste,DF,Brasília,Desktop,LinkedIn,9530,623,226,425,9032.5,5.49,46.1,6.54,14.5,39.97,21.25,36.28
+2025-03-03,Lançamento Produto X,Tecnologia,Sul,RS,Porto Alegre,Desktop,Google,2813,500,208,110,4570.07,4.79,84.95,17.77,9.14,21.97,41.55,41.6
+2025-06-05,Campanha Verão,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Facebook,2189,503,368,334,2496.18,3.9,89.16,22.98,4.96,6.78,7.47,73.16
+2025-02-04,Lançamento Produto X,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Tráfego Direto,6149,199,141,43,5569.58,1.23,10.33,3.24,27.99,39.5,129.53,70.85
+2025-05-16,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Google,6060,101,51,56,4137.35,5.15,43.24,1.67,40.96,81.12,73.88,50.5
+2025-05-19,Lançamento Produto X,Alimentos,Sul,PR,Curitiba,Desktop,Google,7735,823,249,323,9679.64,5.72,87.05,10.64,11.76,38.87,29.97,30.26
+2025-07-09,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Mobile,Facebook,3153,438,269,197,1014.81,2.2,73.8,13.89,2.32,3.77,5.15,61.42
+2025-03-03,Natal 2024,Alimentos,Sul,PR,Curitiba,Mobile,Google,9781,979,813,370,3353.27,7.93,44.96,10.01,3.43,4.12,9.06,83.04
+2025-03-19,Natal 2024,Educação,Sudeste,SP,São Paulo,Mobile,LinkedIn,2284,448,203,147,9925.52,2.79,79.94,19.61,22.16,48.89,67.52,45.31
+2025-07-09,Campanha Verão,Educação,Sudeste,MG,Belo Horizonte,Mobile,Instagram,5158,948,887,726,1849.87,8.09,36.74,18.38,1.95,2.09,2.55,93.57
+2025-02-04,Campanha Verão,Moda,Norte,AM,Manaus,Mobile,Tráfego Direto,5034,741,699,289,8334.49,8.14,79.31,14.72,11.25,11.92,28.84,94.33
+2025-04-17,Black Friday,Educação,Sul,PR,Curitiba,Desktop,Google,5796,46,26,35,1442.87,4.45,53.89,0.79,31.37,55.49,41.22,56.52
+2025-05-22,Natal 2024,Alimentos,Sul,RS,Porto Alegre,Mobile,Google,1866,319,150,16,6346.39,7.8,89.53,17.1,19.89,42.31,396.65,47.02
+2025-05-04,Lançamento Produto X,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,3387,245,183,214,8802.03,9.12,89.32,7.23,35.93,48.1,41.13,74.69
+2025-03-27,Aniversário da Loja,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,5258,636,64,343,4863.84,4.47,38.62,12.1,7.65,76.0,14.18,10.06
+2025-08-01,Campanha Verão,Moda,Centro-Oeste,GO,Goiânia,Mobile,Facebook,990,667,463,225,6576.24,2.39,35.2,67.37,9.86,14.2,29.23,69.42
+2025-05-08,Campanha Verão,Tecnologia,Centro-Oeste,GO,Goiânia,Desktop,Google,3487,475,88,371,8283.61,2.92,47.84,13.62,17.44,94.13,22.33,18.53
+2025-05-23,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Tráfego Direto,2887,356,134,347,6964.78,5.89,73.7,12.33,19.56,51.98,20.07,37.64
+2025-05-15,Lançamento Produto X,Alimentos,Norte,AM,Manaus,Mobile,Facebook,7757,305,112,301,4907.37,1.77,30.91,3.93,16.09,43.82,16.3,36.72
+2025-07-10,Natal 2024,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,7272,613,401,28,5161.39,3.24,10.52,8.43,8.42,12.87,184.34,65.42
+2025-06-12,Black Friday,Moda,Nordeste,PE,Recife,Mobile,Google,2681,340,249,38,958.52,3.53,18.37,12.68,2.82,3.85,25.22,73.24
+2025-03-22,Natal 2024,Alimentos,Nordeste,BA,Salvador,Tablet,Tráfego Direto,6122,894,355,225,959.65,6.44,54.04,14.6,1.07,2.7,4.27,39.71
+2025-06-14,Black Friday,Moda,Nordeste,PE,Recife,Desktop,Facebook,7536,353,237,35,8970.92,2.36,11.81,4.68,25.41,37.85,256.31,67.14
+2025-06-06,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Mobile,Google,5103,135,89,25,7511.11,9.17,55.77,2.65,55.64,84.39,300.44,65.93
+2025-04-30,Campanha Verão,Educação,Sul,RS,Porto Alegre,Mobile,Instagram,5076,939,848,748,7917.38,4.15,44.88,18.5,8.43,9.34,10.58,90.31
+2025-02-21,Aniversário da Loja,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,8736,655,21,634,720.4,8.4,24.19,7.5,1.1,34.3,1.14,3.21
+2025-04-09,Lançamento Produto X,Tecnologia,Nordeste,BA,Salvador,Mobile,Google,1501,19,18,9,6068.15,4.18,79.08,1.27,319.38,337.12,674.24,94.74
+2025-02-17,Campanha Verão,Educação,Sul,RS,Porto Alegre,Mobile,Facebook,6797,397,209,272,3361.17,5.8,66.56,5.84,8.47,16.08,12.36,52.64
+2025-06-24,Aniversário da Loja,Moda,Sul,RS,Porto Alegre,Desktop,Google,3832,797,79,658,8864.84,8.25,11.52,20.8,11.12,112.21,13.47,9.91
+2025-03-20,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,8288,339,189,95,1372.63,6.57,35.58,4.09,4.05,7.26,14.45,55.75
+2025-04-20,Aniversário da Loja,Moda,Sul,PR,Curitiba,Mobile,Tráfego Direto,5116,999,117,267,2245.48,1.81,78.73,19.53,2.25,19.19,8.41,11.71
+2025-07-28,Aniversário da Loja,Educação,Nordeste,BA,Salvador,Tablet,Facebook,4971,662,268,549,2428.71,7.7,70.8,13.32,3.67,9.06,4.42,40.48
+2025-06-13,Lançamento Produto X,Moda,Nordeste,PE,Recife,Mobile,Google,1071,800,615,487,883.06,4.17,39.92,74.7,1.1,1.44,1.81,76.88
+2025-06-06,Aniversário da Loja,Beleza,Norte,AM,Manaus,Tablet,Tráfego Direto,2744,744,89,434,3319.15,1.02,24.6,27.11,4.46,37.29,7.65,11.96
+2025-07-25,Natal 2024,Educação,Sudeste,MG,Belo Horizonte,Desktop,Facebook,3584,643,106,375,5069.34,3.47,44.2,17.94,7.88,47.82,13.52,16.49
+2025-04-10,Black Friday,Tecnologia,Sul,PR,Curitiba,Desktop,LinkedIn,3433,861,192,325,2360.64,4.35,31.53,25.08,2.74,12.29,7.26,22.3
+2025-02-09,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Facebook,1890,327,144,216,8260.85,8.05,35.9,17.3,25.26,57.37,38.24,44.04
+2025-02-16,Lançamento Produto X,Alimentos,Centro-Oeste,GO,Goiânia,Tablet,Google,6826,279,100,7,304.42,7.99,82.26,4.09,1.09,3.04,43.49,35.84
+2025-03-21,Campanha Verão,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,5609,241,179,72,869.94,6.2,48.85,4.3,3.61,4.86,12.08,74.27
+2025-04-29,Lançamento Produto X,Beleza,Centro-Oeste,DF,Brasília,Mobile,Google,9988,712,173,7,8579.45,7.76,21.74,7.13,12.05,49.59,1225.64,24.3
+2025-06-26,Aniversário da Loja,Beleza,Centro-Oeste,GO,Goiânia,Mobile,Google,1413,224,134,29,3315.19,1.01,63.55,15.85,14.8,24.74,114.32,59.82
+2025-05-06,Black Friday,Tecnologia,Nordeste,BA,Salvador,Tablet,Tráfego Direto,7537,491,284,387,1812.42,0.55,45.63,6.51,3.69,6.38,4.68,57.84
+2025-03-19,Natal 2024,Moda,Centro-Oeste,GO,Goiânia,Tablet,Google,1187,30,22,24,2394.45,9.46,79.7,2.53,79.81,108.84,99.77,73.33
+2025-04-02,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Mobile,Instagram,3683,745,726,59,8042.29,9.87,57.83,20.23,10.8,11.08,136.31,97.45
+2025-05-26,Campanha Verão,Beleza,Nordeste,BA,Salvador,Tablet,LinkedIn,1835,717,35,379,6401.59,3.42,78.77,39.07,8.93,182.9,16.89,4.88
+2025-04-18,Black Friday,Alimentos,Sudeste,SP,São Paulo,Mobile,Facebook,2254,473,230,455,3864.8,2.1,76.92,20.98,8.17,16.8,8.49,48.63
+2025-04-01,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Desktop,LinkedIn,6504,938,690,575,7217.82,5.36,58.35,14.42,7.69,10.46,12.55,73.56
+2025-04-20,Black Friday,Moda,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,1912,569,224,3,7108.42,1.5,77.11,29.76,12.49,31.73,2369.47,39.37
+2025-06-23,Lançamento Produto X,Moda,Sul,RS,Porto Alegre,Mobile,Instagram,946,377,253,317,3661.68,8.85,68.03,39.85,9.71,14.47,11.55,67.11
+2025-06-13,Lançamento Produto X,Educação,Sul,RS,Porto Alegre,Tablet,Google,6469,59,54,14,3294.77,1.17,37.98,0.91,55.84,61.01,235.34,91.53
+2025-03-20,Black Friday,Alimentos,Sul,PR,Curitiba,Tablet,LinkedIn,5157,813,247,776,6967.12,6.48,79.08,15.76,8.57,28.21,8.98,30.38
+2025-02-27,Lançamento Produto X,Educação,Centro-Oeste,DF,Brasília,Tablet,Google,8533,993,488,352,5847.16,9.96,82.92,11.64,5.89,11.98,16.61,49.14
+2025-04-10,Campanha Verão,Tecnologia,Sul,PR,Curitiba,Mobile,LinkedIn,7424,10,2,9,1757.38,2.09,47.01,0.13,175.74,878.69,195.26,20.0
+2025-02-17,Lançamento Produto X,Moda,Norte,AM,Manaus,Tablet,Facebook,4498,713,550,14,9828.26,2.87,15.87,15.85,13.78,17.87,702.02,77.14
+2025-06-11,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,4935,606,445,22,1997.34,8.29,61.9,12.28,3.3,4.49,90.79,73.43
+2025-04-27,Aniversário da Loja,Moda,Norte,AM,Manaus,Desktop,Facebook,7268,948,273,848,2603.64,7.65,51.03,13.04,2.75,9.54,3.07,28.8
+2025-07-22,Natal 2024,Tecnologia,Sul,PR,Curitiba,Desktop,LinkedIn,2005,871,390,593,9957.56,4.63,83.66,43.44,11.43,25.53,16.79,44.78
+2025-07-18,Lançamento Produto X,Tecnologia,Sudeste,SP,São Paulo,Mobile,Instagram,2051,828,617,165,2082.21,4.48,27.57,40.37,2.51,3.37,12.62,74.52
+2025-06-29,Aniversário da Loja,Educação,Nordeste,PE,Recife,Tablet,Google,8956,884,612,342,8446.6,7.55,23.43,9.87,9.55,13.8,24.7,69.23
+2025-02-07,Black Friday,Alimentos,Sudeste,SP,São Paulo,Mobile,Tráfego Direto,3425,618,530,327,9291.64,4.59,19.53,18.04,15.04,17.53,28.41,85.76
+2025-03-21,Black Friday,Educação,Nordeste,PE,Recife,Tablet,Tráfego Direto,3653,292,171,59,6232.24,7.33,18.85,7.99,21.34,36.45,105.63,58.56
+2025-03-09,Lançamento Produto X,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Google,8367,591,318,464,2364.73,7.63,31.96,7.06,4.0,7.44,5.1,53.81
+2025-02-17,Natal 2024,Educação,Sul,RS,Porto Alegre,Desktop,Facebook,3241,982,113,229,6880.81,8.24,80.2,30.3,7.01,60.89,30.05,11.51
+2025-06-15,Black Friday,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,Facebook,7301,928,182,499,365.64,5.58,13.02,12.71,0.39,2.01,0.73,19.61
+2025-06-15,Lançamento Produto X,Educação,Sul,PR,Curitiba,Tablet,Google,2618,257,146,106,5646.17,3.15,72.6,9.82,21.97,38.67,53.27,56.81
+2025-07-29,Campanha Verão,Tecnologia,Sudeste,SP,São Paulo,Tablet,Facebook,5687,503,305,52,8636.08,3.04,52.77,8.84,17.17,28.32,166.08,60.64
+2025-03-04,Natal 2024,Tecnologia,Centro-Oeste,GO,Goiânia,Mobile,Tráfego Direto,3068,772,431,298,2385.81,8.28,36.99,25.16,3.09,5.54,8.01,55.83
+2025-04-07,Lançamento Produto X,Educação,Sul,RS,Porto Alegre,Mobile,Instagram,6603,420,328,65,9516.4,1.8,53.01,6.36,22.66,29.01,146.41,78.1
+2025-05-17,Lançamento Produto X,Tecnologia,Nordeste,PE,Recife,Mobile,Instagram,8774,991,831,697,2949.04,4.47,40.15,11.29,2.98,3.55,4.23,83.85
+2025-02-21,Aniversário da Loja,Educação,Norte,AM,Manaus,Tablet,Google,4105,468,212,126,4954.92,3.64,18.54,11.4,10.59,23.37,39.32,45.3
+2025-05-15,Aniversário da Loja,Alimentos,Sudeste,SP,São Paulo,Tablet,Tráfego Direto,7825,121,18,119,9938.15,3.49,63.92,1.55,82.13,552.12,83.51,14.88
+2025-03-09,Lançamento Produto X,Alimentos,Centro-Oeste,GO,Goiânia,Tablet,Google,1730,119,56,22,7193.43,3.19,36.1,6.88,60.45,128.45,326.97,47.06
+2025-07-10,Natal 2024,Alimentos,Nordeste,PE,Recife,Mobile,Instagram,8470,123,1,52,8653.29,1.63,23.75,1.45,70.35,8653.29,166.41,0.81
+2025-02-23,Lançamento Produto X,Alimentos,Sul,RS,Porto Alegre,Desktop,Facebook,9588,228,21,181,1433.07,4.68,48.63,2.38,6.29,68.24,7.92,9.21
+2025-05-21,Black Friday,Moda,Norte,AM,Manaus,Tablet,LinkedIn,7181,857,65,612,9351.22,9.14,75.57,11.93,10.91,143.86,15.28,7.58
+2025-06-26,Black Friday,Moda,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,1034,400,181,327,5061.9,8.84,86.2,38.68,12.65,27.97,15.48,45.25
+2025-07-14,Lançamento Produto X,Educação,Sul,RS,Porto Alegre,Mobile,LinkedIn,5825,599,16,327,5942.6,7.16,25.54,10.28,9.92,371.41,18.17,2.67
+2025-03-21,Aniversário da Loja,Beleza,Sudeste,SP,São Paulo,Desktop,Instagram,1604,494,140,326,6564.52,4.41,63.07,30.8,13.29,46.89,20.14,28.34
+2025-03-28,Aniversário da Loja,Educação,Sul,PR,Curitiba,Tablet,Instagram,5346,510,58,198,7941.63,2.59,24.88,9.54,15.57,136.92,40.11,11.37
+2025-07-26,Lançamento Produto X,Tecnologia,Norte,AM,Manaus,Tablet,Tráfego Direto,7178,419,391,335,9538.64,3.85,13.45,5.84,22.77,24.4,28.47,93.32
+2025-07-19,Lançamento Produto X,Moda,Sudeste,MG,Belo Horizonte,Mobile,Facebook,9258,713,219,185,7074.26,5.29,76.33,7.7,9.92,32.3,38.24,30.72
+2025-04-01,Aniversário da Loja,Tecnologia,Sul,RS,Porto Alegre,Tablet,Instagram,5443,608,334,154,7691.3,6.47,60.66,11.17,12.65,23.03,49.94,54.93
+2025-03-25,Black Friday,Alimentos,Sudeste,RJ,Rio de Janeiro,Desktop,Instagram,3228,672,583,515,8268.11,7.12,83.93,20.82,12.3,14.18,16.05,86.76
+2025-02-10,Lançamento Produto X,Alimentos,Nordeste,BA,Salvador,Mobile,Tráfego Direto,1116,10,4,6,3591.78,1.91,57.72,0.9,359.18,897.95,598.63,40.0
+2025-02-19,Campanha Verão,Moda,Sul,RS,Porto Alegre,Mobile,Google,6769,965,209,97,2007.05,2.76,33.99,14.26,2.08,9.6,20.69,21.66
+2025-06-20,Aniversário da Loja,Beleza,Centro-Oeste,GO,Goiânia,Desktop,LinkedIn,4651,729,553,32,3656.89,8.33,26.33,15.67,5.02,6.61,114.28,75.86
+2025-05-20,Aniversário da Loja,Moda,Sul,PR,Curitiba,Tablet,LinkedIn,4065,196,186,130,3813.33,5.41,43.05,4.82,19.46,20.5,29.33,94.9
+2025-05-17,Lançamento Produto X,Educação,Norte,AM,Manaus,Desktop,Facebook,4172,224,188,22,769.16,5.97,78.29,5.37,3.43,4.09,34.96,83.93
+2025-02-26,Black Friday,Alimentos,Sudeste,MG,Belo Horizonte,Mobile,Tráfego Direto,2723,436,117,166,2061.39,5.68,26.56,16.01,4.73,17.62,12.42,26.83
+2025-05-17,Black Friday,Alimentos,Nordeste,PE,Recife,Tablet,Facebook,5204,666,229,130,4002.85,2.83,74.99,12.8,6.01,17.48,30.79,34.38
+2025-02-25,Campanha Verão,Alimentos,Sudeste,RJ,Rio de Janeiro,Tablet,Facebook,3383,346,273,117,5725.57,6.02,67.18,10.23,16.55,20.97,48.94,78.9
+2025-07-30,Natal 2024,Moda,Centro-Oeste,DF,Brasília,Mobile,Instagram,1864,670,152,586,5368.86,2.36,23.3,35.94,8.01,35.32,9.16,22.69
+2025-07-12,Black Friday,Beleza,Sul,PR,Curitiba,Desktop,LinkedIn,2648,566,82,529,3752.22,7.72,37.11,21.37,6.63,45.76,7.09,14.49
+2025-04-12,Black Friday,Beleza,Sudeste,RJ,Rio de Janeiro,Mobile,LinkedIn,8005,413,376,376,5810.7,1.02,35.12,5.16,14.07,15.45,15.45,91.04
+2025-03-14,Campanha Verão,Educação,Nordeste,BA,Salvador,Mobile,Google,654,256,19,90,9196.12,4.53,37.37,39.14,35.92,484.01,102.18,7.42
+2025-03-29,Aniversário da Loja,Tecnologia,Sudeste,SP,São Paulo,Tablet,Instagram,6981,489,181,131,3548.92,9.14,55.52,7.0,7.26,19.61,27.09,37.01
+2025-03-30,Lançamento Produto X,Beleza,Sudeste,SP,São Paulo,Desktop,Google,8596,597,177,49,8492.29,3.95,73.51,6.95,14.22,47.98,173.31,29.65
+2025-02-25,Black Friday,Tecnologia,Sudeste,SP,São Paulo,Tablet,Instagram,8552,639,46,302,5468.72,0.89,69.59,7.47,8.56,118.89,18.11,7.2
+2025-03-23,Black Friday,Moda,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,9844,570,537,266,671.94,4.18,56.67,5.79,1.18,1.25,2.53,94.21
+2025-04-04,Lançamento Produto X,Tecnologia,Centro-Oeste,GO,Goiânia,Desktop,Google,5082,869,134,148,1904.88,7.62,53.66,17.1,2.19,14.22,12.87,15.42
+2025-05-25,Lançamento Produto X,Educação,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,4685,343,199,161,7498.66,5.08,27.28,7.32,21.86,37.68,46.58,58.02
+2025-08-01,Aniversário da Loja,Alimentos,Centro-Oeste,GO,Goiânia,Mobile,Facebook,6055,77,26,75,6150.86,8.15,33.97,1.27,79.88,236.57,82.01,33.77
+2025-06-22,Campanha Verão,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Facebook,5325,565,282,457,3611.71,3.67,41.02,10.61,6.39,12.81,7.9,49.91
+2025-03-28,Natal 2024,Tecnologia,Nordeste,BA,Salvador,Desktop,Facebook,6947,389,130,84,8576.8,9.42,49.39,5.6,22.05,65.98,102.1,33.42
+2025-04-23,Natal 2024,Beleza,Sul,PR,Curitiba,Tablet,Facebook,7989,521,78,339,3449.33,6.66,15.48,6.52,6.62,44.22,10.18,14.97
+2025-07-17,Lançamento Produto X,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,5811,365,278,18,3312.04,8.25,57.78,6.28,9.07,11.91,184.0,76.16
+2025-04-04,Aniversário da Loja,Moda,Norte,AM,Manaus,Tablet,Google,3622,80,48,19,3433.04,8.76,17.05,2.21,42.91,71.52,180.69,60.0
+2025-05-02,Natal 2024,Moda,Sudeste,RJ,Rio de Janeiro,Tablet,Google,1315,656,443,69,1859.09,4.59,23.24,49.89,2.83,4.2,26.94,67.53
+2025-03-03,Campanha Verão,Educação,Nordeste,BA,Salvador,Desktop,Tráfego Direto,1034,702,293,9,6371.47,2.37,26.94,67.89,9.08,21.75,707.94,41.74
+2025-06-10,Campanha Verão,Tecnologia,Sul,RS,Porto Alegre,Desktop,Google,5000,849,149,267,7058.14,9.32,69.1,16.98,8.31,47.37,26.43,17.55
+2025-06-11,Campanha Verão,Moda,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,5226,535,503,14,6977.11,2.33,17.42,10.24,13.04,13.87,498.36,94.02
+2025-02-10,Aniversário da Loja,Beleza,Sul,RS,Porto Alegre,Tablet,Facebook,1045,178,10,122,1058.73,8.02,74.93,17.03,5.95,105.87,8.68,5.62
+2025-03-02,Natal 2024,Beleza,Nordeste,BA,Salvador,Tablet,Tráfego Direto,4340,789,516,397,7088.89,7.26,81.87,18.18,8.98,13.74,17.86,65.4
+2025-06-29,Lançamento Produto X,Moda,Sudeste,RJ,Rio de Janeiro,Desktop,LinkedIn,2744,28,2,12,7634.01,6.12,25.36,1.02,272.64,3817.01,636.17,7.14
+2025-03-16,Aniversário da Loja,Tecnologia,Sul,PR,Curitiba,Mobile,Tráfego Direto,4018,450,383,140,4923.37,5.52,36.76,11.2,10.94,12.85,35.17,85.11
+2025-05-13,Lançamento Produto X,Educação,Sul,PR,Curitiba,Mobile,Facebook,1239,531,469,212,2611.92,7.86,40.84,42.86,4.92,5.57,12.32,88.32
+2025-07-17,Aniversário da Loja,Educação,Sudeste,SP,São Paulo,Desktop,LinkedIn,6145,761,438,754,2803.7,5.8,37.76,12.38,3.68,6.4,3.72,57.56
+2025-02-24,Black Friday,Moda,Centro-Oeste,DF,Brasília,Desktop,Google,7498,144,137,129,7260.73,8.45,79.0,1.92,50.42,53.0,56.28,95.14
+2025-06-25,Aniversário da Loja,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Google,3103,851,375,446,169.43,5.75,69.25,27.43,0.2,0.45,0.38,44.07
+2025-07-11,Natal 2024,Moda,Norte,AM,Manaus,Mobile,Facebook,9611,572,266,120,9725.99,5.42,59.13,5.95,17.0,36.56,81.05,46.5
+2025-06-28,Lançamento Produto X,Alimentos,Nordeste,PE,Recife,Mobile,Google,2507,810,443,18,795.21,1.51,77.0,32.31,0.98,1.8,44.18,54.69
+2025-02-07,Black Friday,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,6435,307,283,74,5073.87,7.8,14.96,4.77,16.53,17.93,68.57,92.18
+2025-06-04,Campanha Verão,Moda,Centro-Oeste,DF,Brasília,Desktop,Google,8716,852,791,738,4052.96,4.54,40.63,9.78,4.76,5.12,5.49,92.84
+2025-06-18,Black Friday,Tecnologia,Sudeste,SP,São Paulo,Mobile,Instagram,6418,585,455,232,9440.59,2.88,18.05,9.11,16.14,20.75,40.69,77.78
+2025-04-03,Aniversário da Loja,Alimentos,Nordeste,PE,Recife,Tablet,Google,2776,235,84,35,8614.95,3.79,62.3,8.47,36.66,102.56,246.14,35.74
+2025-06-27,Lançamento Produto X,Tecnologia,Centro-Oeste,DF,Brasília,Desktop,LinkedIn,8433,97,72,30,3699.64,1.45,71.33,1.15,38.14,51.38,123.32,74.23
+2025-07-20,Campanha Verão,Alimentos,Nordeste,BA,Salvador,Mobile,LinkedIn,638,203,186,164,5190.44,3.2,51.38,31.82,25.57,27.91,31.65,91.63
+2025-06-13,Black Friday,Moda,Nordeste,BA,Salvador,Desktop,Google,6853,750,275,279,2688.82,2.11,17.65,10.94,3.59,9.78,9.64,36.67
+2025-04-26,Natal 2024,Educação,Sudeste,MG,Belo Horizonte,Tablet,LinkedIn,1045,830,530,57,5495.88,2.06,15.11,79.43,6.62,10.37,96.42,63.86
+2025-05-08,Campanha Verão,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,LinkedIn,5878,99,58,76,9067.02,7.56,52.63,1.68,91.59,156.33,119.3,58.59
+2025-05-12,Aniversário da Loja,Moda,Centro-Oeste,DF,Brasília,Tablet,Facebook,5592,912,282,88,3491.3,0.83,69.69,16.31,3.83,12.38,39.67,30.92
+2025-03-29,Campanha Verão,Moda,Nordeste,PE,Recife,Mobile,LinkedIn,9020,553,397,517,1959.96,7.33,31.72,6.13,3.54,4.94,3.79,71.79
+2025-07-07,Natal 2024,Alimentos,Sudeste,SP,São Paulo,Tablet,Instagram,1154,371,248,127,6714.06,4.32,33.84,32.15,18.1,27.07,52.87,66.85
+2025-07-08,Aniversário da Loja,Beleza,Sudeste,SP,São Paulo,Tablet,Tráfego Direto,5762,761,740,710,4767.87,2.65,59.33,13.21,6.27,6.44,6.72,97.24
+2025-02-05,Lançamento Produto X,Beleza,Sul,PR,Curitiba,Tablet,Tráfego Direto,5016,672,221,496,2562.68,4.71,77.78,13.4,3.81,11.6,5.17,32.89
+2025-08-03,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,3008,672,635,144,3451.56,9.87,77.09,22.34,5.14,5.44,23.97,94.49
+2025-02-15,Black Friday,Beleza,Nordeste,BA,Salvador,Tablet,Google,7464,883,409,300,4485.96,8.26,80.82,11.83,5.08,10.97,14.95,46.32
+2025-07-15,Black Friday,Beleza,Sudeste,SP,São Paulo,Mobile,LinkedIn,8188,533,284,312,1251.43,9.78,24.95,6.51,2.35,4.41,4.01,53.28
+2025-05-31,Natal 2024,Educação,Sudeste,MG,Belo Horizonte,Mobile,Facebook,3165,374,368,58,3665.87,9.41,32.05,11.82,9.8,9.96,63.2,98.4
+2025-02-25,Lançamento Produto X,Moda,Centro-Oeste,DF,Brasília,Tablet,Facebook,1044,80,56,72,9240.47,9.98,12.6,7.66,115.51,165.01,128.34,70.0
+2025-02-27,Campanha Verão,Educação,Norte,AM,Manaus,Desktop,Google,1154,687,399,221,3902.87,3.19,34.36,59.53,5.68,9.78,17.66,58.08
+2025-06-07,Campanha Verão,Beleza,Nordeste,PE,Recife,Mobile,Google,4485,857,804,281,4081.23,2.77,60.31,19.11,4.76,5.08,14.52,93.82
+2025-06-08,Campanha Verão,Alimentos,Nordeste,PE,Recife,Desktop,LinkedIn,1072,318,146,63,6553.19,3.1,57.44,29.66,20.61,44.88,104.02,45.91
+2025-04-18,Natal 2024,Educação,Sudeste,SP,São Paulo,Mobile,Google,7922,438,434,207,2952.35,9.28,28.43,5.53,6.74,6.8,14.26,99.09
+2025-04-18,Aniversário da Loja,Moda,Norte,AM,Manaus,Desktop,Tráfego Direto,9557,755,513,167,6654.24,1.62,86.32,7.9,8.81,12.97,39.85,67.95
+2025-02-04,Lançamento Produto X,Beleza,Centro-Oeste,GO,Goiânia,Tablet,Facebook,5451,940,686,170,6756.68,0.66,37.12,17.24,7.19,9.85,39.75,72.98
+2025-02-11,Lançamento Produto X,Alimentos,Nordeste,PE,Recife,Desktop,Facebook,9610,159,132,59,4136.78,5.29,10.59,1.65,26.02,31.34,70.11,83.02
+2025-02-14,Lançamento Produto X,Beleza,Nordeste,PE,Recife,Tablet,Tráfego Direto,5067,753,247,382,432.09,4.0,88.32,14.86,0.57,1.75,1.13,32.8
+2025-05-25,Lançamento Produto X,Educação,Nordeste,PE,Recife,Desktop,Google,9766,820,610,728,4695.44,3.92,52.89,8.4,5.73,7.7,6.45,74.39
+2025-03-18,Natal 2024,Alimentos,Sul,PR,Curitiba,Mobile,Instagram,6080,920,539,452,9391.83,3.3,48.04,15.13,10.21,17.42,20.78,58.59
+2025-04-08,Aniversário da Loja,Alimentos,Norte,AM,Manaus,Tablet,Google,1206,223,113,86,8643.23,9.97,44.15,18.49,38.76,76.49,100.5,50.67
+2025-03-01,Black Friday,Educação,Sudeste,SP,São Paulo,Desktop,LinkedIn,9279,320,312,196,8783.61,2.44,76.12,3.45,27.45,28.15,44.81,97.5
+2025-03-30,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,Facebook,7311,537,165,145,4720.6,8.65,34.39,7.35,8.79,28.61,32.56,30.73
+2025-06-14,Campanha Verão,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Facebook,6849,71,36,52,9733.95,2.41,10.76,1.04,137.1,270.39,187.19,50.7
+2025-04-02,Natal 2024,Educação,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,1079,516,325,55,9881.83,5.11,24.33,47.82,19.15,30.41,179.67,62.98
+2025-02-10,Campanha Verão,Educação,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,952,899,394,522,7111.23,9.85,14.01,94.43,7.91,18.05,13.62,43.83
+2025-05-25,Black Friday,Educação,Norte,AM,Manaus,Desktop,Tráfego Direto,9908,613,78,85,7670.39,1.25,13.76,6.19,12.51,98.34,90.24,12.72
+2025-06-13,Aniversário da Loja,Educação,Sudeste,SP,São Paulo,Tablet,LinkedIn,3629,706,574,479,4173.36,9.39,46.56,19.45,5.91,7.27,8.71,81.3
+2025-05-18,Black Friday,Beleza,Norte,AM,Manaus,Desktop,Facebook,4055,315,161,141,7630.8,8.99,44.63,7.77,24.22,47.4,54.12,51.11
+2025-02-15,Campanha Verão,Beleza,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,4516,813,378,620,3922.63,8.93,81.51,18.0,4.82,10.38,6.33,46.49
+2025-03-13,Campanha Verão,Educação,Norte,AM,Manaus,Tablet,Facebook,4525,228,21,92,9272.73,9.64,50.72,5.04,40.67,441.56,100.79,9.21
+2025-05-02,Campanha Verão,Alimentos,Sul,RS,Porto Alegre,Mobile,LinkedIn,5511,495,182,25,9590.78,1.86,56.39,8.98,19.38,52.7,383.63,36.77
+2025-04-16,Black Friday,Educação,Sudeste,MG,Belo Horizonte,Tablet,Tráfego Direto,6224,28,1,1,5896.89,8.3,41.38,0.45,210.6,5896.89,5896.89,3.57
+2025-06-20,Aniversário da Loja,Alimentos,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,1051,332,153,127,3609.66,1.11,15.95,31.59,10.87,23.59,28.42,46.08
+2025-05-05,Black Friday,Tecnologia,Sul,PR,Curitiba,Tablet,Instagram,4552,193,183,112,9449.84,3.68,55.67,4.24,48.96,51.64,84.37,94.82
+2025-02-05,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,Tráfego Direto,2748,858,509,322,9379.52,6.96,55.61,31.22,10.93,18.43,29.13,59.32
+2025-04-28,Natal 2024,Alimentos,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,4125,51,20,9,191.26,2.95,46.0,1.24,3.75,9.56,21.25,39.22
+2025-05-28,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,6085,382,246,251,2405.32,8.88,17.76,6.28,6.3,9.78,9.58,64.4
+2025-07-24,Campanha Verão,Moda,Sul,RS,Porto Alegre,Tablet,Google,3959,930,709,670,5008.41,6.23,28.18,23.49,5.39,7.06,7.48,76.24
+2025-05-14,Campanha Verão,Tecnologia,Sudeste,SP,São Paulo,Desktop,Google,8998,673,14,146,951.07,6.85,20.67,7.48,1.41,67.93,6.51,2.08
+2025-05-31,Lançamento Produto X,Tecnologia,Sul,PR,Curitiba,Mobile,Instagram,5393,353,203,99,185.93,9.01,12.32,6.55,0.53,0.92,1.88,57.51
+2025-05-26,Natal 2024,Alimentos,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,1419,709,419,211,3412.92,7.2,25.0,49.96,4.81,8.15,16.17,59.1
+2025-07-29,Lançamento Produto X,Educação,Sudeste,SP,São Paulo,Desktop,Tráfego Direto,7284,531,47,379,140.42,6.66,50.89,7.29,0.26,2.99,0.37,8.85
+2025-04-05,Black Friday,Beleza,Norte,AM,Manaus,Mobile,Facebook,7694,741,530,679,8731.57,2.82,46.01,9.63,11.78,16.47,12.86,71.52
+2025-04-06,Lançamento Produto X,Moda,Norte,AM,Manaus,Mobile,LinkedIn,2002,775,162,402,1357.55,2.99,56.5,38.71,1.75,8.38,3.38,20.9
+2025-05-09,Lançamento Produto X,Beleza,Nordeste,BA,Salvador,Desktop,Google,7356,503,200,255,6015.99,5.73,51.12,6.84,11.96,30.08,23.59,39.76
+2025-04-28,Black Friday,Beleza,Sul,RS,Porto Alegre,Mobile,Facebook,9719,176,153,156,3243.92,5.5,65.02,1.81,18.43,21.2,20.79,86.93
+2025-05-28,Aniversário da Loja,Beleza,Centro-Oeste,DF,Brasília,Tablet,Tráfego Direto,5411,413,381,166,1108.8,8.31,21.12,7.63,2.68,2.91,6.68,92.25
+2025-03-17,Black Friday,Alimentos,Sul,PR,Curitiba,Mobile,Facebook,9850,706,351,140,9487.78,7.26,10.54,7.17,13.44,27.03,67.77,49.72
+2025-03-07,Black Friday,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Tráfego Direto,7023,917,871,658,7804.68,5.46,61.28,13.06,8.51,8.96,11.86,94.98
+2025-04-19,Campanha Verão,Moda,Sudeste,RJ,Rio de Janeiro,Mobile,Instagram,2564,205,71,62,76.95,8.57,40.47,8.0,0.38,1.08,1.24,34.63
+2025-02-09,Lançamento Produto X,Tecnologia,Norte,AM,Manaus,Desktop,Tráfego Direto,618,507,486,45,7408.83,2.5,77.33,82.04,14.61,15.24,164.64,95.86
+2025-02-22,Natal 2024,Alimentos,Sul,RS,Porto Alegre,Mobile,Facebook,1601,335,178,3,1381.09,9.56,15.81,20.92,4.12,7.76,460.36,53.13
+2025-02-28,Black Friday,Alimentos,Sudeste,SP,São Paulo,Tablet,Google,2879,102,48,17,6221.34,5.68,20.05,3.54,60.99,129.61,365.96,47.06
+2025-05-26,Lançamento Produto X,Educação,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,7898,609,529,52,2174.75,4.41,66.32,7.71,3.57,4.11,41.82,86.86
+2025-04-02,Natal 2024,Alimentos,Centro-Oeste,DF,Brasília,Tablet,Facebook,4057,525,152,483,8011.37,2.8,15.44,12.94,15.26,52.71,16.59,28.95
+2025-05-04,Aniversário da Loja,Moda,Sudeste,MG,Belo Horizonte,Tablet,Facebook,9001,812,479,56,5083.96,7.89,78.67,9.02,6.26,10.61,90.78,58.99
+2025-05-08,Aniversário da Loja,Beleza,Nordeste,BA,Salvador,Mobile,Google,1345,150,6,17,1869.5,2.71,60.85,11.15,12.46,311.58,109.97,4.0
+2025-04-24,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,Instagram,3317,770,589,180,2297.1,2.17,79.3,23.21,2.98,3.9,12.76,76.49
+2025-05-17,Lançamento Produto X,Alimentos,Centro-Oeste,DF,Brasília,Desktop,Tráfego Direto,3081,376,107,323,2974.47,4.74,68.16,12.2,7.91,27.8,9.21,28.46
+2025-07-23,Campanha Verão,Beleza,Norte,AM,Manaus,Tablet,Google,1536,818,693,493,6116.33,9.19,22.51,53.26,7.48,8.83,12.41,84.72
+2025-06-10,Lançamento Produto X,Educação,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,6683,895,336,640,2782.93,5.01,36.7,13.39,3.11,8.28,4.35,37.54
+2025-07-12,Black Friday,Moda,Centro-Oeste,GO,Goiânia,Tablet,Instagram,9214,903,839,117,5714.58,6.5,51.5,9.8,6.33,6.81,48.84,92.91
+2025-03-18,Natal 2024,Educação,Nordeste,BA,Salvador,Mobile,Tráfego Direto,3090,596,237,66,9300.01,1.68,62.2,19.29,15.6,39.24,140.91,39.77
+2025-06-24,Natal 2024,Beleza,Sul,RS,Porto Alegre,Mobile,Tráfego Direto,3285,955,464,921,5562.1,3.33,46.41,29.07,5.82,11.99,6.04,48.59
+2025-07-18,Campanha Verão,Educação,Norte,AM,Manaus,Desktop,Instagram,8560,928,91,750,7769.98,8.18,71.42,10.84,8.37,85.38,10.36,9.81
+2025-02-28,Lançamento Produto X,Beleza,Sul,PR,Curitiba,Desktop,Google,8268,344,252,72,5794.67,6.64,46.67,4.16,16.84,22.99,80.48,73.26
+2025-03-31,Aniversário da Loja,Beleza,Sudeste,MG,Belo Horizonte,Desktop,Google,7906,142,18,118,860.4,4.63,33.41,1.8,6.06,47.8,7.29,12.68
+2025-05-24,Black Friday,Educação,Sul,PR,Curitiba,Desktop,Facebook,5277,644,300,82,2242.26,1.48,56.8,12.2,3.48,7.47,27.34,46.58
+2025-05-25,Campanha Verão,Moda,Norte,AM,Manaus,Tablet,Facebook,8277,677,514,350,6686.01,3.04,82.85,8.18,9.88,13.01,19.1,75.92
+2025-04-25,Campanha Verão,Alimentos,Sudeste,SP,São Paulo,Desktop,Google,3290,310,148,280,6448.89,3.5,59.72,9.42,20.8,43.57,23.03,47.74
+2025-05-05,Natal 2024,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,Tráfego Direto,8589,137,7,47,2637.48,4.16,85.44,1.6,19.25,376.78,56.12,5.11
+2025-07-13,Aniversário da Loja,Tecnologia,Sudeste,RJ,Rio de Janeiro,Mobile,LinkedIn,7381,574,224,154,5094.65,5.94,84.59,7.78,8.88,22.74,33.08,39.02
+2025-05-24,Campanha Verão,Educação,Nordeste,BA,Salvador,Mobile,Instagram,5232,188,39,4,4666.8,8.0,58.23,3.59,24.82,119.66,1166.7,20.74
+2025-05-03,Campanha Verão,Moda,Sudeste,SP,São Paulo,Tablet,Google,6740,879,442,203,7267.0,8.45,87.96,13.04,8.27,16.44,35.8,50.28
+2025-07-17,Natal 2024,Beleza,Centro-Oeste,GO,Goiânia,Desktop,Google,3617,75,36,75,6825.49,8.85,51.14,2.07,91.01,189.6,91.01,48.0
+2025-06-24,Aniversário da Loja,Moda,Centro-Oeste,DF,Brasília,Mobile,Instagram,3983,624,281,43,4419.35,0.88,38.98,15.67,7.08,15.73,102.78,45.03
+2025-05-27,Natal 2024,Alimentos,Centro-Oeste,GO,Goiânia,Mobile,LinkedIn,4805,135,69,9,4297.6,4.96,84.28,2.81,31.83,62.28,477.51,51.11
+2025-04-10,Natal 2024,Educação,Nordeste,BA,Salvador,Desktop,Tráfego Direto,3685,85,36,85,707.25,9.74,38.8,2.31,8.32,19.65,8.32,42.35
+2025-07-29,Black Friday,Educação,Sul,PR,Curitiba,Tablet,Instagram,1469,398,218,189,7507.98,7.15,34.55,27.09,18.86,34.44,39.72,54.77
+2025-06-07,Lançamento Produto X,Alimentos,Sudeste,MG,Belo Horizonte,Desktop,Tráfego Direto,4866,132,1,3,8703.47,8.96,45.92,2.71,65.94,8703.47,2901.16,0.76
+2025-02-05,Black Friday,Moda,Norte,AM,Manaus,Desktop,Google,648,447,155,166,5035.35,5.94,20.98,68.98,11.26,32.49,30.33,34.68
+2025-02-12,Aniversário da Loja,Educação,Centro-Oeste,GO,Goiânia,Tablet,Tráfego Direto,5836,916,456,776,4489.19,6.88,36.71,15.7,4.9,9.84,5.79,49.78
+2025-06-19,Lançamento Produto X,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Instagram,8891,380,341,248,535.22,8.52,45.04,4.27,1.41,1.57,2.16,89.74
+2025-03-02,Campanha Verão,Beleza,Sul,PR,Curitiba,Desktop,Facebook,1104,786,271,606,7578.63,6.03,24.93,71.2,9.64,27.97,12.51,34.48
+2025-04-29,Black Friday,Beleza,Sudeste,MG,Belo Horizonte,Mobile,Facebook,8032,895,549,342,9480.57,4.27,19.99,11.14,10.59,17.27,27.72,61.34
+2025-04-02,Black Friday,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,Tráfego Direto,5209,421,166,159,8203.98,3.6,37.97,8.08,19.49,49.42,51.6,39.43
+2025-04-09,Aniversário da Loja,Moda,Nordeste,PE,Recife,Mobile,Google,5198,225,205,90,4435.35,2.97,77.07,4.33,19.71,21.64,49.28,91.11
+2025-05-29,Natal 2024,Tecnologia,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,1226,230,133,42,2098.53,3.85,20.09,18.76,9.12,15.78,49.97,57.83
+2025-04-30,Lançamento Produto X,Alimentos,Nordeste,PE,Recife,Desktop,Facebook,4385,843,537,73,8593.07,9.65,60.27,19.22,10.19,16.0,117.71,63.7
+2025-02-23,Lançamento Produto X,Beleza,Sudeste,RJ,Rio de Janeiro,Desktop,Facebook,1447,674,125,67,6042.45,3.56,72.15,46.58,8.97,48.34,90.19,18.55
+2025-04-10,Campanha Verão,Educação,Centro-Oeste,DF,Brasília,Mobile,Tráfego Direto,9517,515,82,2,609.33,7.6,78.07,5.41,1.18,7.43,304.67,15.92
+2025-05-20,Aniversário da Loja,Tecnologia,Sul,RS,Porto Alegre,Tablet,Tráfego Direto,1735,586,209,117,382.56,6.01,23.32,33.78,0.65,1.83,3.27,35.67
+2025-07-28,Lançamento Produto X,Educação,Centro-Oeste,DF,Brasília,Desktop,Google,4641,832,331,216,2392.06,5.2,83.19,17.93,2.88,7.23,11.07,39.78
+2025-05-05,Black Friday,Tecnologia,Centro-Oeste,DF,Brasília,Tablet,LinkedIn,6077,556,536,540,2261.71,2.48,70.3,9.15,4.07,4.22,4.19,96.4
+2025-05-11,Lançamento Produto X,Tecnologia,Sul,RS,Porto Alegre,Tablet,Instagram,1794,770,705,730,3129.15,4.76,42.44,42.92,4.06,4.44,4.29,91.56
+2025-05-18,Campanha Verão,Educação,Nordeste,PE,Recife,Mobile,Instagram,2941,84,82,41,3577.75,5.86,30.19,2.86,42.59,43.63,87.26,97.62
+2025-05-27,Aniversário da Loja,Moda,Nordeste,PE,Recife,Desktop,Tráfego Direto,4287,16,1,10,2006.84,9.5,26.45,0.37,125.43,2006.84,200.68,6.25
+2025-04-21,Lançamento Produto X,Tecnologia,Sudeste,RJ,Rio de Janeiro,Tablet,Facebook,6514,464,416,132,5479.4,7.0,25.22,7.12,11.81,13.17,41.51,89.66
+2025-03-10,Natal 2024,Moda,Sul,RS,Porto Alegre,Desktop,Tráfego Direto,1856,10,8,3,3072.16,1.38,21.51,0.54,307.22,384.02,1024.05,80.0
+2025-06-12,Aniversário da Loja,Beleza,Sudeste,SP,São Paulo,Mobile,Tráfego Direto,2252,601,595,577,1116.86,4.52,46.19,26.69,1.86,1.88,1.94,99.0
+2025-04-13,Natal 2024,Beleza,Sul,PR,Curitiba,Mobile,Tráfego Direto,1632,381,357,181,5472.57,1.32,28.95,23.35,14.36,15.33,30.24,93.7
+2025-05-04,Campanha Verão,Tecnologia,Norte,AM,Manaus,Mobile,LinkedIn,8133,443,169,402,5395.89,6.93,64.61,5.45,12.18,31.93,13.42,38.15
+2025-02-18,Aniversário da Loja,Alimentos,Sul,PR,Curitiba,Desktop,LinkedIn,2082,48,29,26,4582.89,8.96,55.56,2.31,95.48,158.03,176.27,60.42
+2025-08-05,Aniversário da Loja,Moda,Norte,AM,Manaus,Mobile,Instagram,5692,488,462,49,1677.98,7.07,63.94,8.57,3.44,3.63,34.24,94.67
+2025-06-29,Natal 2024,Tecnologia,Norte,AM,Manaus,Tablet,Facebook,7726,874,99,871,1361.48,8.93,32.0,11.31,1.56,13.75,1.56,11.33
+2025-07-18,Black Friday,Educação,Norte,AM,Manaus,Desktop,Facebook,7896,603,388,140,4917.93,2.57,16.26,7.64,8.16,12.68,35.13,64.34
+2025-05-28,Aniversário da Loja,Tecnologia,Centro-Oeste,GO,Goiânia,Tablet,LinkedIn,9197,115,32,74,9407.95,9.55,29.15,1.25,81.81,294.0,127.13,27.83
+2025-08-02,Natal 2024,Tecnologia,Centro-Oeste,DF,Brasília,Mobile,Facebook,4567,109,18,9,2750.74,0.54,23.0,2.39,25.24,152.82,305.64,16.51

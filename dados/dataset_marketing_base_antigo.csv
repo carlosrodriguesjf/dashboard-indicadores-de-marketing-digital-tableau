@@ -1,0 +1,1001 @@
+Data,Campanha,Canal,Região,Cidade,Dispositivo,Segmento,Tipo de Campanha,Fonte Tráfego,Custo (R$),Impressões,Cliques,Leads,Conversões,Receita (R$),Tempo Médio no Site (min),Bounce Rate (%),Ad ID,CPC (R$),CPL (R$),CPA (R$),Faixa Etária,Gênero
+2025-07-24,Promoção Verão 25,Instagram,Nordeste,Fortaleza,Tablet,Educação,Conversão,Referral,587.18,69732,2684,216,47,17606.24,6.18,35.82,KD56550,0.22,2.72,12.49,25-34,Masculino
+2025-07-12,Black Friday Teaser,Instagram,Sul,Curitiba,Tablet,Tecnologia,Consideração,Orgânico,438.76,43544,1217,67,20,6533.06,5.53,43.66,HS68357,0.36,6.55,21.94,45-54,Feminino
+2025-07-27,Promoção Verão 25,Instagram,Centro-Oeste,Goiânia,Mobile,Tecnologia,Consideração,Orgânico,329.35,47799,1767,245,60,14813.3,6.35,42.31,HK37475,0.19,1.34,5.49,45-54,Masculino
+2025-07-30,Campanha Inverno,Google Ads,Sul,Curitiba,Desktop,Saúde,Conversão,Social,608.48,55389,2660,177,58,10039.14,4.57,39.1,EJ31397,0.23,3.44,10.49,18-24,Masculino
+2025-07-15,Campanha Inverno,Instagram,Nordeste,Natal,Tablet,Saúde,Awareness,Pago,342.75,46282,2174,293,66,8323.73,4.59,28.86,EV09336,0.16,1.17,5.19,25-34,Masculino
+2025-07-07,Campanha Primavera,LinkedIn,Centro-Oeste,Brasília,Desktop,Saúde,Conversão,Social,619.23,58056,1276,80,23,9710.56,5.16,40.37,TV08473,0.49,7.74,26.92,25-34,Masculino
+2025-07-16,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Tablet,Educação,Awareness,Referral,677.01,15562,419,31,9,4141.81,4.09,32.46,IO06458,1.62,21.84,75.22,25-34,Masculino
+2025-07-30,Black Friday Teaser,Google Ads,Nordeste,Recife,Tablet,Tecnologia,Remarketing,Social,374.9,39506,948,62,20,8901.61,6.34,31.28,TN43332,0.4,6.05,18.74,18-24,Masculino
+2025-07-09,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Mobile,Tecnologia,Awareness,Orgânico,414.61,24911,1171,65,20,2770.3,6.84,36.54,ZH32652,0.35,6.38,20.73,45-54,Masculino
+2025-07-21,Promoção Verão 25,LinkedIn,Norte,Belém,Mobile,Tecnologia,Remarketing,Orgânico,670.99,56652,1168,160,55,19645.95,5.75,28.0,WT79328,0.57,4.19,12.2,25-34,Masculino
+2025-07-23,Campanha Inverno,Google Ads,Sul,Porto Alegre,Mobile,Educação,Conversão,Pago,386.42,22465,717,44,8,2942.39,3.08,31.83,ID13559,0.54,8.78,48.3,25-34,Feminino
+2025-07-09,Campanha Primavera,Facebook Ads,Norte,Boa Vista,Desktop,Moda,Remarketing,Orgânico,673.59,66438,1896,124,48,20233.05,3.28,39.6,NS13289,0.36,5.43,14.03,45-54,Masculino
+2025-07-11,Black Friday Teaser,LinkedIn,Sul,Florianópolis,Desktop,Saúde,Consideração,Social,643.02,64053,3108,313,108,29892.35,3.6,26.11,KG14431,0.21,2.05,5.95,25-34,Feminino
+2025-07-21,Promoção Verão 25,Google Ads,Centro-Oeste,Brasília,Tablet,Moda,Conversão,Referral,249.05,21406,621,40,14,1719.15,6.65,30.76,TH39946,0.4,6.23,17.79,25-34,Feminino
+2025-07-14,Campanha Inverno,Google Ads,Norte,Belém,Desktop,Moda,Conversão,Referral,433.69,15290,664,56,12,4945.04,4.21,40.56,ZC88317,0.65,7.74,36.14,18-24,Masculino
+2025-07-13,Campanha Inverno,Instagram,Nordeste,Fortaleza,Mobile,Educação,Conversão,Orgânico,767.83,25313,1228,72,15,4585.69,3.59,40.27,UH87065,0.63,10.66,51.19,18-24,Masculino
+2025-07-12,Black Friday Teaser,Instagram,Norte,Belém,Tablet,Moda,Awareness,Pago,398.87,57671,2467,313,92,14800.58,6.9,31.22,YR18907,0.16,1.27,4.34,25-34,Masculino
+2025-07-26,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Tablet,Tecnologia,Consideração,Orgânico,755.62,57510,1809,248,92,11218.26,3.08,25.2,OY63134,0.42,3.05,8.21,35-44,Masculino
+2025-07-07,Black Friday Teaser,Facebook Ads,Centro-Oeste,Goiânia,Tablet,Moda,Conversão,Pago,503.28,33636,917,79,25,7959.07,4.54,37.52,YP77443,0.55,6.37,20.13,18-24,Masculino
+2025-08-02,Campanha Inverno,Instagram,Sul,Porto Alegre,Desktop,Saúde,Conversão,Pago,759.37,20514,591,72,18,7693.08,7.44,42.14,HC17955,1.28,10.55,42.19,35-44,Feminino
+2025-08-03,Black Friday Teaser,LinkedIn,Centro-Oeste,Brasília,Mobile,Educação,Consideração,Referral,531.97,25587,640,41,15,4504.95,5.38,30.35,UI37109,0.83,12.97,35.46,18-24,Masculino
+2025-07-23,Black Friday Teaser,Facebook Ads,Centro-Oeste,Cuiabá,Tablet,Educação,Conversão,Social,355.91,27235,568,36,7,1880.59,4.98,25.11,VC67849,0.63,9.89,50.84,45-54,Feminino
+2025-07-26,Campanha Primavera,Instagram,Sul,Florianópolis,Mobile,Moda,Conversão,Social,367.81,61735,1520,178,53,18129.83,4.45,35.63,HX00662,0.24,2.07,6.94,25-34,Masculino
+2025-07-14,Campanha Inverno,Google Ads,Sudeste,Belo Horizonte,Tablet,Saúde,Consideração,Referral,292.54,40176,1824,213,68,13761.99,4.57,30.76,PL83829,0.16,1.37,4.3,45-54,Feminino
+2025-07-20,Black Friday Teaser,Facebook Ads,Sul,Florianópolis,Desktop,Saúde,Remarketing,Referral,681.72,60264,2618,225,65,13805.06,5.3,43.81,EJ18577,0.26,3.03,10.49,45-54,Masculino
+2025-07-07,Promoção Verão 25,Instagram,Sul,Porto Alegre,Tablet,Tecnologia,Remarketing,Pago,447.07,17968,658,42,9,4118.78,3.41,25.3,YV64701,0.68,10.64,49.67,35-44,Feminino
+2025-07-17,Black Friday Teaser,Facebook Ads,Nordeste,Recife,Desktop,Educação,Consideração,Referral,646.05,39323,959,83,19,8788.54,3.67,34.58,HA26153,0.67,7.78,34.0,35-44,Feminino
+2025-07-12,Campanha Inverno,Instagram,Nordeste,Fortaleza,Desktop,Moda,Awareness,Orgânico,559.44,44752,1107,153,42,17157.81,7.06,44.31,GH07267,0.51,3.66,13.32,25-34,Feminino
+2025-07-12,Black Friday Teaser,Instagram,Nordeste,Fortaleza,Desktop,Tecnologia,Remarketing,Referral,509.5,21177,930,115,30,9046.5,5.69,25.63,DL04184,0.55,4.43,16.98,18-24,Feminino
+2025-07-21,Promoção Verão 25,Google Ads,Sudeste,São Paulo,Mobile,Educação,Consideração,Social,524.51,32608,701,36,11,4031.56,7.07,27.66,PE65422,0.75,14.57,47.68,25-34,Feminino
+2025-07-20,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Mobile,Educação,Consideração,Orgânico,781.44,37863,1527,228,79,34491.36,6.82,44.47,PM51035,0.51,3.43,9.89,18-24,Masculino
+2025-07-07,Campanha Inverno,Google Ads,Sul,Porto Alegre,Mobile,Moda,Remarketing,Pago,663.58,21387,644,55,11,2488.81,5.9,39.61,TS92451,1.03,12.07,60.33,45-54,Masculino
+2025-07-13,Campanha Inverno,LinkedIn,Norte,Boa Vista,Mobile,Educação,Consideração,Social,415.72,20998,759,62,18,5752.32,4.19,36.8,GH63934,0.55,6.71,23.1,25-34,Feminino
+2025-07-14,Campanha Primavera,Google Ads,Sudeste,Belo Horizonte,Tablet,Tecnologia,Consideração,Referral,673.95,28089,715,98,22,6783.05,6.65,34.22,CP26129,0.94,6.88,30.63,25-34,Masculino
+2025-08-01,Black Friday Teaser,Facebook Ads,Nordeste,Fortaleza,Mobile,Moda,Remarketing,Pago,272.03,31835,951,128,35,12999.47,6.55,25.65,KH09668,0.29,2.13,7.77,45-54,Masculino
+2025-08-02,Promoção Verão 25,Google Ads,Norte,Belém,Tablet,Educação,Remarketing,Referral,442.59,27852,752,99,37,12090.19,4.45,31.44,UF25989,0.59,4.47,11.96,18-24,Feminino
+2025-08-03,Promoção Verão 25,Facebook Ads,Sul,Curitiba,Tablet,Tecnologia,Consideração,Social,477.63,45560,1924,111,32,4319.43,7.82,34.0,ZI47574,0.25,4.3,14.93,45-54,Feminino
+2025-07-21,Campanha Inverno,Google Ads,Sul,Florianópolis,Tablet,Tecnologia,Consideração,Social,468.85,56984,1771,212,72,9036.81,6.8,35.01,RZ77631,0.26,2.21,6.51,35-44,Masculino
+2025-07-11,Promoção Verão 25,Google Ads,Norte,Boa Vista,Desktop,Educação,Conversão,Orgânico,435.53,17628,641,74,22,7394.22,5.87,32.04,OH11546,0.68,5.89,19.8,25-34,Masculino
+2025-07-13,Campanha Inverno,Facebook Ads,Sul,Curitiba,Tablet,Moda,Remarketing,Social,334.46,55365,1753,186,48,5794.41,6.71,30.08,GL37841,0.19,1.8,6.97,45-54,Feminino
+2025-07-28,Campanha Primavera,Google Ads,Sul,Florianópolis,Mobile,Educação,Awareness,Referral,776.61,20501,691,92,22,9253.53,3.89,31.36,NT75169,1.12,8.44,35.3,45-54,Masculino
+2025-07-12,Campanha Primavera,Instagram,Norte,Boa Vista,Mobile,Educação,Conversão,Social,532.06,34352,1487,121,38,11580.6,5.63,43.31,OR18699,0.36,4.4,14.0,18-24,Masculino
+2025-07-31,Campanha Primavera,LinkedIn,Nordeste,Natal,Mobile,Moda,Awareness,Social,532.03,64640,1397,161,50,15822.87,6.91,26.37,ZE54638,0.38,3.3,10.64,35-44,Feminino
+2025-07-22,Promoção Verão 25,Facebook Ads,Centro-Oeste,Brasília,Desktop,Saúde,Awareness,Orgânico,384.52,32941,1361,108,35,13530.52,4.4,27.8,OE23913,0.28,3.56,10.99,35-44,Feminino
+2025-07-28,Campanha Primavera,Google Ads,Centro-Oeste,Goiânia,Desktop,Moda,Consideração,Pago,448.37,64605,2643,137,51,12555.61,4.35,39.96,IQ98154,0.17,3.27,8.79,25-34,Feminino
+2025-07-16,Promoção Verão 25,Google Ads,Sul,Florianópolis,Desktop,Tecnologia,Remarketing,Orgânico,650.65,62798,2884,227,90,33048.04,7.53,39.22,AS24702,0.23,2.87,7.23,18-24,Feminino
+2025-07-24,Promoção Verão 25,Instagram,Centro-Oeste,Brasília,Tablet,Educação,Remarketing,Pago,498.08,54589,1611,165,44,9570.02,3.69,34.61,HX93703,0.31,3.02,11.32,35-44,Masculino
+2025-07-31,Campanha Inverno,Google Ads,Norte,Boa Vista,Desktop,Tecnologia,Awareness,Pago,418.26,50282,1932,254,90,22470.95,4.88,31.03,IL40091,0.22,1.65,4.65,35-44,Feminino
+2025-07-18,Black Friday Teaser,Facebook Ads,Norte,Boa Vista,Mobile,Educação,Conversão,Orgânico,541.2,64961,2850,189,49,7384.06,3.35,40.76,SN51099,0.19,2.86,11.04,35-44,Masculino
+2025-07-15,Black Friday Teaser,LinkedIn,Sul,Curitiba,Mobile,Moda,Remarketing,Orgânico,339.53,66747,2623,199,67,26563.62,3.84,29.0,RV67811,0.13,1.71,5.07,45-54,Masculino
+2025-07-12,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Tablet,Saúde,Conversão,Referral,504.72,64696,2738,173,45,4832.13,6.07,32.29,HR57659,0.18,2.92,11.22,18-24,Masculino
+2025-07-16,Promoção Verão 25,Instagram,Nordeste,Recife,Desktop,Educação,Awareness,Social,253.72,20915,946,119,25,8416.08,3.16,28.82,OK31196,0.27,2.13,10.15,18-24,Feminino
+2025-07-22,Black Friday Teaser,LinkedIn,Nordeste,Recife,Desktop,Moda,Remarketing,Social,754.19,21735,974,130,39,10281.91,3.91,40.05,QS78850,0.77,5.8,19.34,25-34,Masculino
+2025-07-18,Black Friday Teaser,LinkedIn,Centro-Oeste,Brasília,Mobile,Educação,Consideração,Pago,465.65,30765,1454,95,37,7605.65,7.27,34.69,TS88799,0.32,4.9,12.59,35-44,Feminino
+2025-07-31,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Tablet,Saúde,Conversão,Referral,769.95,22246,475,25,9,2719.29,3.98,31.47,IT15522,1.62,30.8,85.55,45-54,Feminino
+2025-07-29,Campanha Primavera,Instagram,Nordeste,Recife,Desktop,Educação,Conversão,Pago,649.32,48601,2029,184,62,23641.03,3.56,41.07,SQ64279,0.32,3.53,10.47,25-34,Masculino
+2025-07-10,Campanha Inverno,Instagram,Sudeste,São Paulo,Tablet,Educação,Consideração,Pago,202.5,27750,1222,121,38,8816.13,7.56,28.6,LB60994,0.17,1.67,5.33,18-24,Feminino
+2025-07-26,Black Friday Teaser,Facebook Ads,Norte,Belém,Desktop,Educação,Remarketing,Pago,730.06,15352,532,40,14,6038.49,6.32,44.25,SF78777,1.37,18.25,52.15,45-54,Feminino
+2025-07-10,Campanha Primavera,LinkedIn,Centro-Oeste,Goiânia,Tablet,Saúde,Consideração,Orgânico,466.61,33292,747,73,25,11353.12,3.18,33.64,EK39472,0.62,6.39,18.66,35-44,Feminino
+2025-07-23,Promoção Verão 25,Facebook Ads,Norte,Boa Vista,Desktop,Educação,Remarketing,Social,665.86,44073,1227,83,30,11678.7,3.38,39.68,RM12538,0.54,8.02,22.2,25-34,Feminino
+2025-07-27,Promoção Verão 25,Google Ads,Nordeste,Recife,Tablet,Moda,Remarketing,Social,698.83,39206,1847,180,67,21148.57,4.5,29.45,OA36937,0.38,3.88,10.43,45-54,Masculino
+2025-07-08,Promoção Verão 25,LinkedIn,Centro-Oeste,Goiânia,Mobile,Educação,Consideração,Pago,624.2,30240,1369,138,50,16366.27,4.86,35.41,UC69653,0.46,4.52,12.48,25-34,Feminino
+2025-07-10,Campanha Primavera,Instagram,Norte,Boa Vista,Mobile,Moda,Consideração,Referral,451.7,15995,541,53,16,2677.57,3.28,41.17,RV15958,0.83,8.52,28.23,18-24,Feminino
+2025-07-16,Promoção Verão 25,Instagram,Norte,Boa Vista,Mobile,Educação,Consideração,Referral,551.23,22859,704,55,13,6443.8,7.77,44.84,ZX40773,0.78,10.02,42.4,25-34,Feminino
+2025-07-07,Campanha Inverno,Instagram,Norte,Belém,Tablet,Tecnologia,Conversão,Pago,450.71,52096,1669,232,60,7105.59,4.23,35.55,PP54732,0.27,1.94,7.51,25-34,Feminino
+2025-08-04,Black Friday Teaser,Instagram,Centro-Oeste,Cuiabá,Mobile,Saúde,Remarketing,Referral,696.63,66074,1731,145,42,8954.66,4.71,34.12,YG16803,0.4,4.8,16.59,25-34,Feminino
+2025-07-19,Black Friday Teaser,Instagram,Norte,Belém,Tablet,Moda,Conversão,Social,720.85,33476,1324,86,33,5163.45,5.64,32.86,KO49282,0.54,8.38,21.84,35-44,Masculino
+2025-07-24,Promoção Verão 25,Facebook Ads,Sul,Curitiba,Mobile,Saúde,Consideração,Referral,433.04,40497,1245,94,33,14921.56,3.85,30.46,EG52965,0.35,4.61,13.12,25-34,Feminino
+2025-07-09,Promoção Verão 25,Google Ads,Sul,Porto Alegre,Desktop,Saúde,Conversão,Pago,502.21,33236,1437,178,38,5094.82,5.53,37.72,ID78825,0.35,2.82,13.22,45-54,Masculino
+2025-07-14,Black Friday Teaser,Google Ads,Norte,Belém,Desktop,Moda,Conversão,Referral,640.66,59976,2712,143,48,20006.82,7.2,32.12,FO20429,0.24,4.48,13.35,18-24,Masculino
+2025-08-04,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Tablet,Saúde,Conversão,Pago,450.46,48937,2313,217,69,13152.23,3.42,35.51,YX07286,0.19,2.08,6.53,25-34,Feminino
+2025-07-22,Black Friday Teaser,LinkedIn,Sul,Porto Alegre,Tablet,Saúde,Consideração,Orgânico,775.16,67387,3027,317,101,45628.39,4.21,27.78,YP76791,0.26,2.45,7.67,35-44,Feminino
+2025-08-02,Black Friday Teaser,Google Ads,Sudeste,Rio de Janeiro,Desktop,Tecnologia,Remarketing,Social,307.82,35037,1599,181,70,33068.52,5.75,36.74,RB29552,0.19,1.7,4.4,18-24,Feminino
+2025-07-10,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Moda,Remarketing,Pago,745.24,41732,862,89,27,9896.04,6.54,25.71,SD32424,0.86,8.37,27.6,25-34,Feminino
+2025-07-29,Campanha Primavera,Instagram,Sudeste,Campinas,Desktop,Saúde,Awareness,Pago,737.61,63216,2938,381,96,37095.17,3.93,43.09,VO83761,0.25,1.94,7.68,25-34,Feminino
+2025-07-28,Black Friday Teaser,Facebook Ads,Nordeste,Salvador,Mobile,Moda,Awareness,Social,582.92,16209,550,37,13,3655.83,5.9,41.65,NG37615,1.06,15.75,44.84,45-54,Feminino
+2025-08-04,Promoção Verão 25,Facebook Ads,Sul,Florianópolis,Desktop,Tecnologia,Conversão,Pago,511.61,42259,1998,101,35,11972.6,4.45,27.59,YS15133,0.26,5.07,14.62,45-54,Feminino
+2025-07-19,Campanha Inverno,Google Ads,Sudeste,São Paulo,Mobile,Moda,Awareness,Social,245.66,49378,2294,264,75,13936.62,4.29,35.59,VK53578,0.11,0.93,3.28,45-54,Masculino
+2025-08-04,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Saúde,Awareness,Social,700.53,32702,1605,159,34,10704.11,7.16,30.11,ND72567,0.44,4.41,20.6,35-44,Feminino
+2025-07-26,Black Friday Teaser,Facebook Ads,Norte,Belém,Tablet,Saúde,Conversão,Referral,480.54,17967,528,76,18,3913.37,4.74,37.59,VA17391,0.91,6.32,26.7,35-44,Feminino
+2025-07-20,Campanha Inverno,Google Ads,Sudeste,Belo Horizonte,Desktop,Saúde,Conversão,Pago,696.33,40642,1155,130,32,5618.19,7.79,40.18,GX38036,0.6,5.36,21.76,45-54,Masculino
+2025-07-23,Promoção Verão 25,Facebook Ads,Norte,Belém,Tablet,Moda,Remarketing,Referral,217.74,23408,884,112,42,20490.16,3.06,41.96,JA22311,0.25,1.94,5.18,45-54,Masculino
+2025-07-15,Campanha Primavera,Instagram,Centro-Oeste,Goiânia,Mobile,Educação,Conversão,Referral,476.45,50277,1073,102,23,4943.82,6.45,43.63,FA57435,0.44,4.67,20.72,25-34,Masculino
+2025-07-16,Black Friday Teaser,Instagram,Norte,Belém,Mobile,Saúde,Remarketing,Pago,383.61,48347,1938,163,36,11929.81,4.06,25.74,AS66780,0.2,2.35,10.66,25-34,Masculino
+2025-07-28,Promoção Verão 25,Google Ads,Nordeste,Natal,Mobile,Tecnologia,Consideração,Pago,267.3,39501,1098,78,16,5807.47,7.34,38.97,HM38072,0.24,3.43,16.71,25-34,Masculino
+2025-08-04,Black Friday Teaser,LinkedIn,Centro-Oeste,Brasília,Mobile,Educação,Awareness,Referral,215.04,34099,797,61,22,5866.67,7.54,25.29,UC96109,0.27,3.53,9.77,35-44,Feminino
+2025-08-03,Black Friday Teaser,Google Ads,Sudeste,Belo Horizonte,Mobile,Tecnologia,Consideração,Social,620.6,65881,3276,305,85,38703.47,3.49,36.46,MG78040,0.19,2.03,7.3,25-34,Masculino
+2025-07-23,Promoção Verão 25,Google Ads,Sudeste,Belo Horizonte,Tablet,Educação,Conversão,Social,350.72,63882,1927,123,41,18546.37,5.07,32.45,FZ57580,0.18,2.85,8.55,25-34,Feminino
+2025-07-20,Black Friday Teaser,Google Ads,Sudeste,São Paulo,Desktop,Educação,Remarketing,Referral,420.41,41159,1906,132,41,8784.69,7.78,35.52,GD98827,0.22,3.18,10.25,45-54,Feminino
+2025-07-15,Promoção Verão 25,Instagram,Norte,Belém,Mobile,Saúde,Remarketing,Social,795.51,37818,1791,203,44,9530.89,4.1,26.3,DX54277,0.44,3.92,18.08,45-54,Masculino
+2025-07-31,Campanha Primavera,LinkedIn,Nordeste,Recife,Mobile,Educação,Consideração,Referral,281.19,28823,1389,86,34,15476.61,3.37,39.2,IA83831,0.2,3.27,8.27,35-44,Masculino
+2025-08-05,Campanha Inverno,Instagram,Sul,Florianópolis,Desktop,Tecnologia,Remarketing,Pago,745.97,63109,1724,155,61,29847.15,3.23,31.48,PX40650,0.43,4.81,12.23,45-54,Feminino
+2025-07-18,Promoção Verão 25,Google Ads,Norte,Belém,Tablet,Saúde,Conversão,Referral,606.79,56941,2352,196,40,13487.0,6.62,29.04,OP31503,0.26,3.1,15.17,18-24,Feminino
+2025-07-26,Campanha Primavera,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Tecnologia,Remarketing,Pago,203.22,28475,1327,196,63,13698.24,3.15,32.32,KJ23843,0.15,1.04,3.23,25-34,Feminino
+2025-07-23,Campanha Inverno,Instagram,Sul,Curitiba,Tablet,Tecnologia,Consideração,Social,356.71,34830,1164,130,29,5543.39,6.49,25.01,DL62784,0.31,2.74,12.3,45-54,Masculino
+2025-07-22,Black Friday Teaser,Instagram,Centro-Oeste,Goiânia,Mobile,Tecnologia,Conversão,Social,685.87,20909,809,92,28,4131.14,6.21,39.17,ZT03192,0.85,7.46,24.5,35-44,Feminino
+2025-07-16,Campanha Inverno,Facebook Ads,Sudeste,São Paulo,Desktop,Moda,Awareness,Social,674.85,33480,840,91,31,12642.06,7.94,39.6,BB47713,0.8,7.42,21.77,25-34,Feminino
+2025-07-14,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Desktop,Educação,Conversão,Pago,282.97,45863,2091,194,58,6784.96,7.98,27.03,DW37399,0.14,1.46,4.88,35-44,Feminino
+2025-08-05,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Desktop,Educação,Remarketing,Social,291.81,29411,797,86,21,9716.12,5.39,28.41,XU46751,0.37,3.39,13.9,35-44,Masculino
+2025-07-10,Promoção Verão 25,Instagram,Nordeste,Fortaleza,Tablet,Saúde,Consideração,Social,641.21,19895,844,66,22,4719.55,4.65,34.82,WW26465,0.76,9.72,29.15,25-34,Masculino
+2025-07-08,Campanha Inverno,Instagram,Sudeste,Belo Horizonte,Desktop,Saúde,Consideração,Referral,267.23,35312,1717,109,37,5891.71,4.71,34.35,XO51190,0.16,2.45,7.22,35-44,Feminino
+2025-07-28,Campanha Primavera,Instagram,Nordeste,Salvador,Desktop,Moda,Conversão,Social,284.15,63471,2169,216,48,7401.36,6.14,40.58,YT64881,0.13,1.32,5.92,45-54,Masculino
+2025-07-26,Campanha Primavera,Instagram,Sul,Curitiba,Mobile,Moda,Consideração,Social,755.47,46661,2142,137,39,5281.09,3.97,41.0,ZZ86881,0.35,5.51,19.37,35-44,Masculino
+2025-07-17,Campanha Inverno,Facebook Ads,Nordeste,Natal,Mobile,Educação,Awareness,Orgânico,287.51,68852,3348,355,117,42085.72,5.48,26.61,XT36762,0.09,0.81,2.46,35-44,Masculino
+2025-07-31,Promoção Verão 25,Instagram,Centro-Oeste,Cuiabá,Desktop,Moda,Conversão,Social,566.97,16137,725,76,20,7897.64,4.31,42.25,QC24708,0.78,7.46,28.35,45-54,Masculino
+2025-08-03,Campanha Primavera,Facebook Ads,Norte,Boa Vista,Tablet,Moda,Remarketing,Pago,223.39,63457,2337,236,56,21646.17,3.7,38.86,QF68285,0.1,0.95,3.99,45-54,Feminino
+2025-07-07,Campanha Primavera,Google Ads,Sul,Porto Alegre,Tablet,Tecnologia,Consideração,Pago,771.26,31732,1478,128,40,18538.71,7.53,34.58,LN35375,0.52,6.03,19.28,35-44,Masculino
+2025-07-15,Campanha Primavera,Google Ads,Nordeste,Recife,Tablet,Moda,Remarketing,Pago,697.07,61693,2466,288,108,30102.17,6.59,38.08,BK29351,0.28,2.42,6.45,45-54,Masculino
+2025-07-23,Black Friday Teaser,LinkedIn,Norte,Manaus,Mobile,Moda,Conversão,Pago,763.91,47007,1493,177,63,23827.56,4.77,36.47,KH71137,0.51,4.32,12.13,18-24,Masculino
+2025-07-30,Campanha Primavera,LinkedIn,Sudeste,São Paulo,Tablet,Tecnologia,Awareness,Referral,704.72,37153,1717,141,47,16640.34,5.61,35.78,TX76937,0.41,5.0,14.99,25-34,Feminino
+2025-07-11,Black Friday Teaser,Instagram,Norte,Belém,Tablet,Tecnologia,Awareness,Pago,323.47,60612,2017,224,64,21471.49,5.27,42.5,ZD38993,0.16,1.44,5.05,45-54,Feminino
+2025-07-22,Campanha Primavera,Facebook Ads,Nordeste,Salvador,Tablet,Educação,Consideração,Orgânico,239.31,41944,1411,125,41,18768.73,7.94,25.78,CR55916,0.17,1.91,5.84,35-44,Masculino
+2025-07-27,Black Friday Teaser,Instagram,Nordeste,Recife,Mobile,Tecnologia,Awareness,Social,468.67,68204,1952,216,65,15776.22,3.87,42.37,NF08432,0.24,2.17,7.21,18-24,Feminino
+2025-08-03,Campanha Primavera,Instagram,Sudeste,São Paulo,Mobile,Tecnologia,Consideração,Social,556.41,36218,1778,210,48,15497.42,5.64,33.78,LG55459,0.31,2.65,11.59,35-44,Feminino
+2025-07-26,Campanha Primavera,LinkedIn,Sudeste,Campinas,Tablet,Tecnologia,Consideração,Orgânico,708.55,63357,1760,222,78,10223.74,6.52,40.69,AX37200,0.4,3.19,9.08,45-54,Feminino
+2025-07-15,Campanha Inverno,Instagram,Centro-Oeste,Brasília,Desktop,Saúde,Conversão,Social,472.25,56876,2806,331,103,49342.84,3.2,32.11,TK68068,0.17,1.43,4.58,45-54,Masculino
+2025-07-19,Campanha Primavera,Google Ads,Sul,Florianópolis,Desktop,Saúde,Conversão,Pago,746.99,37646,1339,174,47,17970.29,5.71,32.98,WD23220,0.56,4.29,15.89,18-24,Feminino
+2025-07-31,Campanha Inverno,Facebook Ads,Sudeste,São Paulo,Desktop,Saúde,Awareness,Orgânico,202.47,30194,1385,169,50,14810.39,6.86,26.05,FN24609,0.15,1.2,4.05,45-54,Feminino
+2025-07-25,Campanha Inverno,Google Ads,Centro-Oeste,Goiânia,Mobile,Moda,Consideração,Pago,606.03,29011,1237,92,35,8865.49,5.17,41.75,XX56475,0.49,6.59,17.32,45-54,Masculino
+2025-07-16,Campanha Inverno,Google Ads,Sul,Florianópolis,Tablet,Educação,Conversão,Referral,701.15,16770,589,37,13,4841.22,6.37,44.66,CI57886,1.19,18.95,53.93,25-34,Masculino
+2025-07-25,Black Friday Teaser,Google Ads,Sudeste,Campinas,Mobile,Saúde,Consideração,Social,517.79,44706,1827,108,23,2672.07,7.1,30.31,VK29034,0.28,4.79,22.51,35-44,Masculino
+2025-08-02,Campanha Primavera,Facebook Ads,Sul,Porto Alegre,Tablet,Moda,Conversão,Orgânico,307.74,41855,967,135,37,15523.14,3.32,40.09,LT93786,0.32,2.28,8.32,25-34,Feminino
+2025-08-04,Promoção Verão 25,Facebook Ads,Sudeste,Campinas,Mobile,Moda,Awareness,Orgânico,405.62,33124,761,64,18,5670.75,4.07,38.89,CS06062,0.53,6.34,22.53,25-34,Feminino
+2025-07-20,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Mobile,Educação,Remarketing,Orgânico,788.98,63814,1720,145,45,19886.97,7.43,27.82,QR30550,0.46,5.44,17.53,18-24,Masculino
+2025-07-27,Black Friday Teaser,Facebook Ads,Sudeste,Campinas,Mobile,Educação,Consideração,Orgânico,246.29,15712,371,48,15,4340.98,7.81,40.83,GA96467,0.66,5.13,16.42,45-54,Masculino
+2025-07-20,Promoção Verão 25,Instagram,Sudeste,Belo Horizonte,Tablet,Saúde,Remarketing,Referral,506.32,48767,1079,80,29,2924.35,3.36,30.75,LS89272,0.47,6.33,17.46,35-44,Masculino
+2025-08-05,Campanha Primavera,Facebook Ads,Centro-Oeste,Goiânia,Tablet,Saúde,Awareness,Referral,616.97,45874,1805,248,53,22045.65,3.37,41.4,MZ11511,0.34,2.49,11.64,35-44,Masculino
+2025-07-22,Campanha Primavera,Instagram,Sul,Porto Alegre,Desktop,Saúde,Awareness,Orgânico,475.52,65432,2206,319,122,33338.4,3.88,43.47,FB63211,0.22,1.49,3.9,35-44,Feminino
+2025-07-25,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Mobile,Tecnologia,Remarketing,Social,443.34,31174,1537,185,43,7835.96,5.89,38.59,AO17249,0.29,2.4,10.31,25-34,Masculino
+2025-08-02,Black Friday Teaser,Google Ads,Nordeste,Fortaleza,Mobile,Moda,Awareness,Referral,665.23,63706,1412,146,44,15901.06,5.0,34.34,SN57753,0.47,4.56,15.12,35-44,Feminino
+2025-07-18,Campanha Primavera,Instagram,Norte,Belém,Mobile,Saúde,Awareness,Orgânico,780.86,17279,834,111,25,7638.91,4.64,39.97,EF36690,0.94,7.03,31.23,45-54,Masculino
+2025-07-10,Promoção Verão 25,Instagram,Norte,Manaus,Mobile,Saúde,Consideração,Social,694.18,64106,1673,115,34,14648.76,6.16,29.26,YM45220,0.41,6.04,20.42,25-34,Masculino
+2025-07-10,Campanha Primavera,Facebook Ads,Sudeste,Campinas,Tablet,Educação,Conversão,Referral,332.62,64761,2332,118,33,11619.26,5.65,31.92,SB96207,0.14,2.82,10.08,35-44,Masculino
+2025-07-11,Black Friday Teaser,Google Ads,Norte,Manaus,Desktop,Educação,Remarketing,Social,370.84,20613,814,115,43,17657.37,6.03,43.79,HI25411,0.46,3.22,8.62,45-54,Masculino
+2025-07-15,Promoção Verão 25,Google Ads,Sul,Porto Alegre,Mobile,Educação,Consideração,Social,322.18,28488,1254,91,28,8701.85,3.16,26.13,AH93920,0.26,3.54,11.51,35-44,Feminino
+2025-07-30,Campanha Primavera,Facebook Ads,Norte,Boa Vista,Mobile,Saúde,Consideração,Social,526.34,26950,1060,89,25,6400.18,5.88,25.74,KY38539,0.5,5.91,21.05,25-34,Feminino
+2025-08-04,Campanha Inverno,LinkedIn,Sudeste,Belo Horizonte,Desktop,Saúde,Consideração,Social,575.72,38987,1554,195,56,13174.13,4.44,34.27,SC89089,0.37,2.95,10.28,35-44,Feminino
+2025-07-14,Campanha Inverno,Google Ads,Sul,Porto Alegre,Tablet,Moda,Conversão,Orgânico,621.92,49778,1195,171,41,15987.06,7.07,37.58,LT74266,0.52,3.64,15.17,25-34,Masculino
+2025-08-04,Campanha Inverno,Google Ads,Norte,Manaus,Mobile,Educação,Consideração,Social,485.44,57309,1795,178,66,15442.35,4.53,28.42,LE41061,0.27,2.73,7.36,18-24,Masculino
+2025-07-08,Black Friday Teaser,Facebook Ads,Sul,Florianópolis,Tablet,Educação,Awareness,Orgânico,510.32,63891,2250,228,75,10053.41,4.81,40.78,HW67035,0.23,2.24,6.8,25-34,Masculino
+2025-08-03,Promoção Verão 25,Instagram,Sul,Florianópolis,Desktop,Moda,Awareness,Referral,735.2,55410,2563,186,69,23371.74,3.9,42.96,BH54649,0.29,3.95,10.66,25-34,Feminino
+2025-07-22,Promoção Verão 25,Facebook Ads,Nordeste,Fortaleza,Mobile,Educação,Conversão,Social,748.29,56369,2397,212,78,8154.4,4.39,25.21,AP23837,0.31,3.53,9.59,45-54,Feminino
+2025-07-13,Campanha Primavera,Instagram,Sudeste,Campinas,Mobile,Tecnologia,Conversão,Referral,242.71,59592,2454,139,37,12103.66,7.2,42.86,ZU29781,0.1,1.75,6.56,35-44,Feminino
+2025-07-07,Campanha Inverno,Instagram,Sul,Florianópolis,Tablet,Tecnologia,Awareness,Referral,722.22,22528,968,91,32,9149.0,7.87,40.97,MA86599,0.75,7.94,22.57,45-54,Feminino
+2025-07-20,Campanha Inverno,Instagram,Sudeste,Campinas,Desktop,Saúde,Consideração,Social,530.25,54052,1195,110,30,8782.83,3.95,40.32,KI51371,0.44,4.82,17.68,45-54,Feminino
+2025-07-24,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Desktop,Tecnologia,Remarketing,Orgânico,482.52,61251,1696,167,42,13795.77,5.76,26.55,SN78541,0.28,2.89,11.49,25-34,Masculino
+2025-07-18,Campanha Inverno,Instagram,Sul,Porto Alegre,Desktop,Tecnologia,Conversão,Social,633.59,47972,1615,154,57,13453.17,7.79,41.52,QK50406,0.39,4.11,11.12,18-24,Masculino
+2025-08-05,Campanha Inverno,LinkedIn,Norte,Boa Vista,Mobile,Educação,Awareness,Orgânico,602.58,57345,2715,166,47,20608.66,4.94,40.0,AD47711,0.22,3.63,12.82,45-54,Masculino
+2025-07-20,Campanha Primavera,Instagram,Nordeste,Salvador,Mobile,Saúde,Remarketing,Referral,464.91,19187,621,90,30,6329.43,6.51,40.31,PZ94414,0.75,5.17,15.5,45-54,Masculino
+2025-07-31,Promoção Verão 25,LinkedIn,Sudeste,São Paulo,Desktop,Saúde,Awareness,Orgânico,559.13,51197,1372,156,58,8632.4,7.2,37.62,BA87542,0.41,3.58,9.64,25-34,Masculino
+2025-08-01,Campanha Primavera,LinkedIn,Sul,Porto Alegre,Tablet,Saúde,Remarketing,Orgânico,336.35,33348,1255,93,29,8849.12,7.17,37.13,AZ72909,0.27,3.62,11.6,45-54,Feminino
+2025-07-27,Campanha Primavera,Instagram,Nordeste,Salvador,Desktop,Saúde,Awareness,Referral,347.27,39802,1338,140,48,22687.0,5.62,36.54,OQ92397,0.26,2.48,7.23,18-24,Feminino
+2025-08-04,Promoção Verão 25,LinkedIn,Nordeste,Fortaleza,Tablet,Tecnologia,Conversão,Social,753.77,68009,2651,273,59,10259.62,5.37,32.06,MN11424,0.28,2.76,12.78,18-24,Feminino
+2025-07-27,Black Friday Teaser,Google Ads,Sul,Curitiba,Desktop,Educação,Conversão,Orgânico,342.72,25533,1070,134,35,10795.35,3.21,41.28,JQ64237,0.32,2.56,9.79,35-44,Masculino
+2025-07-18,Promoção Verão 25,Google Ads,Centro-Oeste,Goiânia,Mobile,Moda,Conversão,Orgânico,254.67,44766,1073,114,36,17162.49,6.06,32.65,TO28417,0.24,2.23,7.07,25-34,Feminino
+2025-08-03,Campanha Primavera,Instagram,Sul,Curitiba,Tablet,Educação,Remarketing,Social,352.27,52228,2449,242,77,27280.2,5.91,26.81,VS23977,0.14,1.46,4.57,25-34,Masculino
+2025-07-07,Promoção Verão 25,LinkedIn,Nordeste,Fortaleza,Tablet,Educação,Conversão,Referral,666.06,28241,597,41,9,1634.28,4.24,43.48,OJ14917,1.12,16.25,74.01,25-34,Masculino
+2025-07-18,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Moda,Remarketing,Pago,220.12,34765,1438,145,50,10680.63,3.02,29.52,SH72737,0.15,1.52,4.4,35-44,Feminino
+2025-07-15,Campanha Inverno,Instagram,Sudeste,Belo Horizonte,Desktop,Moda,Consideração,Orgânico,222.42,52903,1233,126,29,5670.08,6.94,43.01,CB53459,0.18,1.77,7.67,18-24,Feminino
+2025-07-11,Black Friday Teaser,Google Ads,Centro-Oeste,Goiânia,Desktop,Tecnologia,Remarketing,Social,721.95,17860,763,67,24,6121.07,4.78,44.87,MS08148,0.95,10.78,30.08,35-44,Masculino
+2025-07-23,Black Friday Teaser,Facebook Ads,Nordeste,Natal,Tablet,Tecnologia,Awareness,Pago,558.36,63603,2533,172,62,15815.66,7.91,40.93,KY69168,0.22,3.25,9.01,18-24,Feminino
+2025-07-10,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Tablet,Moda,Consideração,Referral,634.95,63114,1430,151,50,14474.52,4.97,31.77,XP08887,0.44,4.2,12.7,18-24,Feminino
+2025-07-31,Campanha Primavera,Google Ads,Norte,Boa Vista,Tablet,Tecnologia,Consideração,Orgânico,617.1,62366,1472,110,28,4488.94,6.82,31.56,EL64626,0.42,5.61,22.04,25-34,Masculino
+2025-07-28,Black Friday Teaser,Google Ads,Sul,Florianópolis,Tablet,Tecnologia,Conversão,Referral,427.04,33368,1165,159,45,7052.27,5.3,36.72,KM19080,0.37,2.69,9.49,35-44,Feminino
+2025-07-12,Black Friday Teaser,LinkedIn,Sul,Curitiba,Mobile,Educação,Awareness,Referral,234.35,65538,1459,129,31,14015.19,6.14,42.09,DD54859,0.16,1.82,7.56,25-34,Feminino
+2025-08-04,Campanha Primavera,Facebook Ads,Norte,Belém,Mobile,Tecnologia,Consideração,Pago,300.1,52909,2302,254,61,12462.65,5.17,26.39,GG46582,0.13,1.18,4.92,25-34,Feminino
+2025-07-26,Campanha Inverno,Google Ads,Norte,Boa Vista,Tablet,Saúde,Remarketing,Pago,449.63,67575,2287,272,58,26144.09,5.93,32.14,JH61676,0.2,1.65,7.75,35-44,Feminino
+2025-07-15,Promoção Verão 25,Instagram,Norte,Manaus,Mobile,Saúde,Remarketing,Social,383.56,65425,2739,369,85,14828.68,3.61,37.5,DN19687,0.14,1.04,4.51,35-44,Feminino
+2025-07-10,Campanha Inverno,Google Ads,Nordeste,Fortaleza,Mobile,Moda,Consideração,Orgânico,469.29,25812,1152,167,48,13150.45,5.86,38.34,HH48627,0.41,2.81,9.78,18-24,Masculino
+2025-07-11,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Desktop,Educação,Conversão,Orgânico,778.72,46844,1435,206,61,10758.27,6.66,41.55,VM38144,0.54,3.78,12.77,35-44,Masculino
+2025-07-07,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Mobile,Saúde,Conversão,Pago,233.0,43287,1459,96,35,7937.62,3.54,36.41,MU24527,0.16,2.43,6.66,25-34,Masculino
+2025-07-07,Black Friday Teaser,Instagram,Centro-Oeste,Goiânia,Mobile,Moda,Awareness,Social,338.11,60650,2776,213,84,31212.53,4.54,33.99,TJ41026,0.12,1.59,4.03,35-44,Masculino
+2025-07-28,Black Friday Teaser,LinkedIn,Nordeste,Recife,Tablet,Educação,Conversão,Pago,295.6,23327,909,128,46,8046.84,3.45,33.89,OJ62587,0.33,2.31,6.43,25-34,Masculino
+2025-07-24,Campanha Primavera,LinkedIn,Sudeste,São Paulo,Desktop,Saúde,Conversão,Orgânico,373.27,63051,1860,237,89,20188.59,4.05,37.57,JV25518,0.2,1.57,4.19,45-54,Feminino
+2025-07-14,Black Friday Teaser,Google Ads,Sul,Florianópolis,Tablet,Educação,Consideração,Pago,585.82,21448,648,95,29,6042.48,4.85,42.69,MG80599,0.9,6.17,20.2,35-44,Feminino
+2025-07-18,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Mobile,Educação,Consideração,Referral,497.85,43022,1298,183,52,23207.73,6.23,27.85,OC70796,0.38,2.72,9.57,45-54,Masculino
+2025-07-09,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Mobile,Educação,Conversão,Referral,626.62,45070,1523,218,85,38377.46,4.29,35.02,HK21989,0.41,2.87,7.37,25-34,Feminino
+2025-07-10,Campanha Inverno,Instagram,Sudeste,São Paulo,Mobile,Educação,Remarketing,Orgânico,358.43,54239,1137,147,31,14394.56,4.05,26.16,FD07638,0.32,2.44,11.56,25-34,Feminino
+2025-07-17,Promoção Verão 25,Google Ads,Norte,Manaus,Tablet,Saúde,Awareness,Pago,487.42,64979,1629,193,40,19432.92,3.68,30.55,AL99725,0.3,2.53,12.19,35-44,Feminino
+2025-07-26,Promoção Verão 25,Facebook Ads,Sudeste,São Paulo,Mobile,Saúde,Awareness,Referral,233.53,52275,2311,245,87,19170.02,6.59,27.38,WU63579,0.1,0.95,2.68,35-44,Masculino
+2025-07-07,Campanha Inverno,Google Ads,Nordeste,Salvador,Mobile,Tecnologia,Awareness,Referral,365.33,61614,1272,144,40,13987.3,6.45,27.03,OC20626,0.29,2.54,9.13,25-34,Feminino
+2025-07-18,Black Friday Teaser,Instagram,Sudeste,São Paulo,Mobile,Tecnologia,Consideração,Referral,240.81,63406,1363,147,52,17846.73,4.07,32.26,NR27348,0.18,1.64,4.63,25-34,Feminino
+2025-07-13,Campanha Inverno,Facebook Ads,Nordeste,Fortaleza,Desktop,Educação,Remarketing,Pago,360.07,61411,2145,210,58,23085.54,4.11,33.21,FG14725,0.17,1.71,6.21,25-34,Feminino
+2025-07-17,Black Friday Teaser,Google Ads,Nordeste,Recife,Desktop,Saúde,Conversão,Social,302.95,52541,2594,160,56,13737.99,7.49,34.62,OT11453,0.12,1.89,5.41,35-44,Feminino
+2025-07-12,Campanha Inverno,LinkedIn,Sul,Curitiba,Tablet,Educação,Conversão,Referral,248.77,68233,1927,100,35,11230.52,6.92,35.94,RZ40658,0.13,2.49,7.11,45-54,Masculino
+2025-08-05,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Desktop,Moda,Remarketing,Orgânico,334.37,38277,1854,144,55,15232.49,6.11,28.48,AP75723,0.18,2.32,6.08,18-24,Feminino
+2025-07-09,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Desktop,Saúde,Awareness,Referral,456.52,54137,2604,278,95,43128.09,7.1,25.31,IY49385,0.18,1.64,4.81,35-44,Masculino
+2025-07-19,Campanha Primavera,Facebook Ads,Nordeste,Recife,Mobile,Saúde,Conversão,Pago,431.95,21964,894,128,43,6712.67,4.38,30.71,TI06628,0.48,3.37,10.05,35-44,Feminino
+2025-07-29,Campanha Primavera,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Tecnologia,Remarketing,Social,443.63,68132,3341,170,53,17039.31,4.2,27.63,VK78160,0.13,2.61,8.37,35-44,Masculino
+2025-07-10,Campanha Primavera,Google Ads,Sul,Florianópolis,Tablet,Tecnologia,Consideração,Referral,665.06,22793,946,93,22,2718.59,4.4,31.2,ZF49430,0.7,7.15,30.23,18-24,Masculino
+2025-07-12,Campanha Primavera,Google Ads,Nordeste,Recife,Tablet,Moda,Remarketing,Pago,671.37,59586,2505,156,34,13978.4,5.92,44.67,HA52483,0.27,4.3,19.75,25-34,Masculino
+2025-07-14,Promoção Verão 25,Instagram,Nordeste,Natal,Mobile,Moda,Conversão,Pago,635.58,66114,1349,175,61,14879.48,5.41,41.91,OI79426,0.47,3.63,10.42,45-54,Feminino
+2025-07-21,Campanha Primavera,LinkedIn,Sul,Curitiba,Desktop,Educação,Conversão,Social,766.35,56680,1200,118,33,4287.79,4.89,38.46,HV60658,0.64,6.49,23.22,25-34,Masculino
+2025-07-29,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Tablet,Tecnologia,Remarketing,Referral,545.43,24703,508,71,16,7659.23,6.05,36.19,II88118,1.07,7.68,34.09,18-24,Feminino
+2025-07-26,Promoção Verão 25,Facebook Ads,Norte,Belém,Mobile,Tecnologia,Consideração,Orgânico,491.06,58246,1647,93,26,6072.46,4.47,36.97,BM79060,0.3,5.28,18.89,35-44,Masculino
+2025-07-23,Promoção Verão 25,Instagram,Sul,Porto Alegre,Mobile,Saúde,Consideração,Pago,758.94,15282,467,30,8,3441.02,3.14,40.01,FT12482,1.63,25.3,94.87,45-54,Masculino
+2025-07-19,Campanha Inverno,Instagram,Centro-Oeste,Brasília,Mobile,Educação,Conversão,Orgânico,443.97,16681,640,74,28,7408.9,5.59,39.05,JX16506,0.69,6.0,15.86,18-24,Feminino
+2025-07-11,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Tablet,Educação,Conversão,Referral,750.46,17716,726,69,18,4116.29,3.08,39.58,OC16180,1.03,10.88,41.69,45-54,Masculino
+2025-07-07,Campanha Primavera,Facebook Ads,Nordeste,Recife,Desktop,Tecnologia,Awareness,Pago,463.31,34802,1136,159,33,13948.08,7.71,32.82,EC97879,0.41,2.91,14.04,18-24,Masculino
+2025-07-29,Promoção Verão 25,Instagram,Centro-Oeste,Cuiabá,Desktop,Moda,Consideração,Referral,417.3,36401,1114,163,32,7937.88,6.52,38.53,EZ10991,0.37,2.56,13.04,18-24,Feminino
+2025-07-31,Campanha Primavera,Facebook Ads,Nordeste,Fortaleza,Tablet,Saúde,Awareness,Orgânico,284.2,46452,1928,174,51,16647.02,6.42,30.12,CO33337,0.15,1.63,5.57,18-24,Masculino
+2025-07-15,Black Friday Teaser,Google Ads,Centro-Oeste,Cuiabá,Tablet,Moda,Consideração,Pago,373.71,57411,1346,145,43,8222.01,5.41,28.21,ZH56825,0.28,2.58,8.69,18-24,Masculino
+2025-07-21,Campanha Inverno,Facebook Ads,Sudeste,Belo Horizonte,Desktop,Saúde,Remarketing,Referral,579.71,32031,1157,77,20,6827.99,5.58,29.47,FW70290,0.5,7.53,28.99,45-54,Masculino
+2025-08-05,Promoção Verão 25,Google Ads,Sul,Curitiba,Tablet,Saúde,Remarketing,Pago,312.07,62577,2618,136,28,4679.21,3.95,39.96,GV93731,0.12,2.29,11.15,18-24,Masculino
+2025-07-26,Campanha Primavera,LinkedIn,Norte,Manaus,Tablet,Saúde,Consideração,Pago,528.33,41751,1006,50,19,7795.54,4.65,26.07,TY72865,0.53,10.57,27.81,45-54,Feminino
+2025-08-02,Black Friday Teaser,Facebook Ads,Sudeste,Campinas,Mobile,Educação,Awareness,Pago,489.48,21787,480,38,9,3382.31,5.87,38.94,IY03866,1.02,12.88,54.39,25-34,Masculino
+2025-07-07,Campanha Primavera,Google Ads,Sul,Porto Alegre,Desktop,Educação,Conversão,Social,323.33,21160,1035,58,19,7040.84,5.68,35.51,OV17166,0.31,5.57,17.02,35-44,Feminino
+2025-07-18,Campanha Inverno,Google Ads,Nordeste,Salvador,Desktop,Moda,Consideração,Social,581.47,45336,1892,130,32,8155.9,4.92,35.31,AW77449,0.31,4.47,18.17,45-54,Masculino
+2025-07-27,Black Friday Teaser,LinkedIn,Norte,Boa Vista,Tablet,Tecnologia,Consideração,Pago,212.79,56624,1750,121,36,10821.7,5.1,38.16,TP04138,0.12,1.76,5.91,25-34,Masculino
+2025-07-21,Campanha Primavera,Google Ads,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Conversão,Social,410.74,36037,976,99,39,7423.99,7.41,31.71,GL29773,0.42,4.15,10.53,35-44,Feminino
+2025-07-23,Campanha Primavera,Google Ads,Centro-Oeste,Brasília,Desktop,Moda,Conversão,Orgânico,789.78,15511,368,23,4,598.67,6.29,30.1,DM80308,2.15,34.34,197.44,35-44,Feminino
+2025-07-07,Black Friday Teaser,LinkedIn,Norte,Manaus,Tablet,Tecnologia,Conversão,Pago,249.99,69635,2107,111,32,9143.17,7.28,32.09,KJ25380,0.12,2.25,7.81,35-44,Masculino
+2025-07-25,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Tablet,Moda,Conversão,Orgânico,562.0,51462,2426,350,138,32655.69,3.45,28.23,CE00893,0.23,1.61,4.07,45-54,Feminino
+2025-07-23,Promoção Verão 25,Facebook Ads,Nordeste,Salvador,Desktop,Educação,Conversão,Pago,429.05,61427,3060,215,68,16746.12,3.53,35.63,JW84108,0.14,2.0,6.31,25-34,Masculino
+2025-07-18,Campanha Primavera,LinkedIn,Nordeste,Natal,Mobile,Saúde,Consideração,Social,320.79,49905,2266,291,106,30158.2,3.75,31.1,VG28685,0.14,1.1,3.03,18-24,Masculino
+2025-07-16,Promoção Verão 25,Instagram,Sudeste,Belo Horizonte,Desktop,Moda,Awareness,Social,219.31,15512,705,59,16,3640.33,5.93,41.71,TO29709,0.31,3.72,13.71,25-34,Masculino
+2025-07-15,Black Friday Teaser,LinkedIn,Sul,Porto Alegre,Desktop,Moda,Conversão,Referral,306.61,59999,1546,225,58,24291.71,3.29,35.06,CR06776,0.2,1.36,5.29,18-24,Feminino
+2025-07-18,Campanha Primavera,Instagram,Sul,Porto Alegre,Mobile,Educação,Awareness,Referral,568.88,65062,2511,316,97,17268.99,3.85,38.04,YO00835,0.23,1.8,5.86,25-34,Masculino
+2025-07-20,Campanha Primavera,Google Ads,Norte,Belém,Desktop,Educação,Conversão,Referral,638.38,49707,2232,261,88,14275.88,4.45,31.21,JK93136,0.29,2.45,7.25,35-44,Feminino
+2025-07-15,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Tecnologia,Consideração,Referral,215.07,64185,2902,172,65,14589.85,4.94,35.03,IP95426,0.07,1.25,3.31,25-34,Feminino
+2025-07-13,Campanha Primavera,Google Ads,Sudeste,Rio de Janeiro,Tablet,Tecnologia,Consideração,Referral,689.91,15824,519,58,19,8584.36,6.08,28.33,UQ89978,1.33,11.89,36.31,25-34,Feminino
+2025-07-16,Promoção Verão 25,Facebook Ads,Nordeste,Natal,Tablet,Tecnologia,Consideração,Referral,418.45,26635,725,48,12,4627.01,5.49,35.5,NA25544,0.58,8.72,34.87,25-34,Masculino
+2025-07-31,Promoção Verão 25,Instagram,Sudeste,Rio de Janeiro,Mobile,Tecnologia,Consideração,Social,720.86,51050,1546,151,59,29135.38,5.46,28.94,GJ75066,0.47,4.77,12.22,35-44,Feminino
+2025-07-26,Campanha Primavera,Google Ads,Centro-Oeste,Goiânia,Mobile,Saúde,Remarketing,Pago,514.48,47216,1783,207,45,9387.71,5.04,25.12,TL54665,0.29,2.49,11.43,35-44,Masculino
+2025-07-22,Campanha Primavera,LinkedIn,Nordeste,Salvador,Mobile,Saúde,Awareness,Referral,248.3,50260,1695,206,46,12385.91,5.68,30.47,LE38396,0.15,1.21,5.4,45-54,Feminino
+2025-07-16,Promoção Verão 25,Instagram,Centro-Oeste,Goiânia,Mobile,Tecnologia,Conversão,Orgânico,622.54,61463,1965,184,72,24939.95,4.74,32.31,SH36861,0.32,3.38,8.65,25-34,Masculino
+2025-07-28,Campanha Inverno,Instagram,Nordeste,Natal,Tablet,Moda,Conversão,Referral,286.75,39988,1556,198,55,19319.18,3.99,25.58,BK77658,0.18,1.45,5.21,25-34,Feminino
+2025-07-26,Campanha Primavera,Google Ads,Centro-Oeste,Cuiabá,Tablet,Educação,Remarketing,Pago,200.03,69323,3389,399,89,29888.88,4.99,26.45,TT10685,0.06,0.5,2.25,25-34,Masculino
+2025-07-15,Promoção Verão 25,Facebook Ads,Norte,Belém,Tablet,Moda,Conversão,Referral,618.98,17746,799,68,18,8052.78,7.13,35.41,OB61667,0.77,9.1,34.39,45-54,Feminino
+2025-07-10,Campanha Primavera,Google Ads,Sul,Curitiba,Desktop,Saúde,Awareness,Referral,298.32,19789,594,78,21,2490.92,4.37,37.67,FI56810,0.5,3.82,14.21,35-44,Masculino
+2025-07-19,Campanha Primavera,Google Ads,Sudeste,Belo Horizonte,Desktop,Moda,Remarketing,Social,525.02,50481,1826,238,81,18217.04,5.84,28.92,KB72641,0.29,2.21,6.48,45-54,Masculino
+2025-07-17,Black Friday Teaser,Facebook Ads,Norte,Belém,Tablet,Moda,Consideração,Referral,302.59,32164,963,72,21,7397.36,6.71,29.84,CX37773,0.31,4.2,14.41,18-24,Feminino
+2025-07-07,Campanha Primavera,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Saúde,Awareness,Social,432.34,22827,804,62,17,2047.81,6.02,31.21,SR56255,0.54,6.97,25.43,35-44,Feminino
+2025-07-16,Campanha Primavera,LinkedIn,Nordeste,Salvador,Desktop,Tecnologia,Remarketing,Orgânico,484.77,43898,1198,134,33,13899.99,6.35,44.55,QK61365,0.4,3.62,14.69,45-54,Feminino
+2025-07-14,Campanha Primavera,Instagram,Sul,Porto Alegre,Tablet,Tecnologia,Consideração,Orgânico,304.7,39694,1324,176,69,23529.85,6.85,33.43,BN00171,0.23,1.73,4.42,35-44,Feminino
+2025-07-12,Black Friday Teaser,Google Ads,Centro-Oeste,Brasília,Tablet,Educação,Remarketing,Referral,754.26,54289,1649,175,40,15539.06,7.86,31.03,VO73208,0.46,4.31,18.86,45-54,Masculino
+2025-07-17,Campanha Inverno,Instagram,Nordeste,Salvador,Mobile,Tecnologia,Remarketing,Orgânico,618.88,54126,1600,129,36,11496.8,4.3,26.88,AQ96251,0.39,4.8,17.19,18-24,Feminino
+2025-08-03,Promoção Verão 25,Instagram,Sul,Porto Alegre,Tablet,Moda,Consideração,Referral,254.95,27868,972,139,34,3924.26,5.38,43.93,BZ13541,0.26,1.83,7.5,25-34,Masculino
+2025-07-21,Campanha Primavera,Facebook Ads,Sudeste,Belo Horizonte,Tablet,Saúde,Consideração,Social,356.83,22630,696,64,24,11932.51,5.51,42.86,MW19644,0.51,5.58,14.87,45-54,Feminino
+2025-07-08,Promoção Verão 25,Facebook Ads,Norte,Belém,Mobile,Educação,Remarketing,Social,773.37,32378,1153,159,46,18068.6,5.79,29.34,AK43238,0.67,4.86,16.81,35-44,Masculino
+2025-08-01,Campanha Inverno,Instagram,Sul,Florianópolis,Tablet,Educação,Remarketing,Social,336.13,31924,1092,150,34,6705.34,4.71,36.37,DR17012,0.31,2.24,9.89,35-44,Masculino
+2025-07-16,Campanha Inverno,Facebook Ads,Sudeste,Campinas,Desktop,Educação,Remarketing,Referral,462.96,45503,947,95,33,14365.28,5.36,39.52,LO23221,0.49,4.87,14.03,35-44,Masculino
+2025-07-25,Black Friday Teaser,Google Ads,Sudeste,São Paulo,Tablet,Saúde,Conversão,Pago,313.49,58375,2469,184,38,17104.24,6.17,35.59,KL61077,0.13,1.7,8.25,25-34,Masculino
+2025-07-12,Campanha Inverno,Instagram,Norte,Manaus,Tablet,Tecnologia,Consideração,Referral,317.24,35561,881,77,24,3032.36,4.45,37.94,EX16751,0.36,4.12,13.22,45-54,Feminino
+2025-07-31,Promoção Verão 25,Instagram,Sul,Porto Alegre,Desktop,Moda,Consideração,Social,571.08,50787,1546,140,53,17109.87,5.62,44.24,ZY30258,0.37,4.08,10.78,45-54,Feminino
+2025-07-15,Black Friday Teaser,Facebook Ads,Sudeste,Belo Horizonte,Desktop,Saúde,Remarketing,Orgânico,327.27,27296,838,117,39,13065.15,5.65,39.46,FM08424,0.39,2.8,8.39,18-24,Feminino
+2025-07-07,Promoção Verão 25,Google Ads,Sul,Porto Alegre,Mobile,Moda,Conversão,Orgânico,622.7,47571,1184,86,17,4676.48,6.77,25.71,FS93414,0.53,7.24,36.63,45-54,Masculino
+2025-08-02,Promoção Verão 25,Google Ads,Sul,Curitiba,Tablet,Saúde,Remarketing,Pago,591.23,43188,1729,219,70,27460.12,5.39,28.11,TY55983,0.34,2.7,8.45,25-34,Feminino
+2025-07-26,Promoção Verão 25,Instagram,Norte,Belém,Tablet,Moda,Remarketing,Referral,481.95,50189,1340,97,23,5590.75,3.78,39.49,TN64965,0.36,4.97,20.95,25-34,Masculino
+2025-07-28,Black Friday Teaser,Instagram,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Consideração,Social,543.66,44544,2044,260,84,13067.02,5.07,44.55,BS30398,0.27,2.09,6.47,18-24,Masculino
+2025-07-23,Promoção Verão 25,LinkedIn,Sul,Porto Alegre,Mobile,Moda,Consideração,Referral,787.34,25412,586,57,20,6571.23,5.04,41.3,ZE66814,1.34,13.81,39.37,45-54,Masculino
+2025-07-12,Campanha Inverno,Instagram,Centro-Oeste,Brasília,Mobile,Tecnologia,Consideração,Referral,259.18,28534,702,71,20,9449.95,6.9,44.05,CV74345,0.37,3.65,12.96,25-34,Feminino
+2025-08-02,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Mobile,Moda,Conversão,Orgânico,513.75,57162,1534,83,27,7628.04,6.99,42.32,PA56339,0.33,6.19,19.03,35-44,Masculino
+2025-07-19,Campanha Inverno,Facebook Ads,Nordeste,Fortaleza,Desktop,Educação,Conversão,Social,618.71,59668,2915,298,109,43649.52,7.41,37.2,KQ38589,0.21,2.08,5.68,35-44,Feminino
+2025-07-07,Campanha Primavera,Google Ads,Sudeste,São Paulo,Mobile,Tecnologia,Remarketing,Referral,693.79,62294,2744,400,83,34213.57,6.54,31.79,SM75718,0.25,1.73,8.36,35-44,Masculino
+2025-07-21,Campanha Primavera,LinkedIn,Nordeste,Recife,Mobile,Moda,Remarketing,Referral,427.72,57237,2632,263,94,40577.62,7.85,30.3,AE85042,0.16,1.63,4.55,35-44,Masculino
+2025-07-29,Promoção Verão 25,Google Ads,Nordeste,Salvador,Desktop,Moda,Awareness,Orgânico,517.13,25068,839,59,19,8401.95,7.44,29.56,EZ23229,0.62,8.76,27.22,18-24,Masculino
+2025-07-26,Promoção Verão 25,LinkedIn,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Conversão,Pago,201.98,28166,606,82,16,3398.62,4.93,29.65,ZW70461,0.33,2.46,12.62,18-24,Masculino
+2025-07-13,Black Friday Teaser,Google Ads,Sudeste,Rio de Janeiro,Mobile,Tecnologia,Conversão,Referral,731.17,22932,804,40,13,5882.66,7.14,42.06,AV91866,0.91,18.28,56.24,18-24,Feminino
+2025-07-13,Promoção Verão 25,LinkedIn,Centro-Oeste,Goiânia,Mobile,Educação,Consideração,Orgânico,453.75,22836,505,61,14,1905.95,4.21,30.04,NK20469,0.9,7.44,32.41,18-24,Masculino
+2025-08-03,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Tablet,Tecnologia,Remarketing,Social,398.2,65961,1879,220,53,9930.15,7.96,28.72,IA18707,0.21,1.81,7.51,25-34,Masculino
+2025-07-12,Promoção Verão 25,Google Ads,Sul,Florianópolis,Desktop,Tecnologia,Awareness,Pago,787.24,61899,2944,172,51,21879.92,7.68,44.76,HR62933,0.27,4.58,15.44,18-24,Feminino
+2025-07-20,Promoção Verão 25,Instagram,Sul,Porto Alegre,Mobile,Tecnologia,Consideração,Orgânico,642.38,40225,991,113,33,16388.64,3.89,36.66,CN17368,0.65,5.68,19.47,25-34,Masculino
+2025-07-14,Promoção Verão 25,LinkedIn,Norte,Boa Vista,Desktop,Educação,Consideração,Social,616.46,31994,849,95,24,3113.56,7.81,41.54,FF07907,0.73,6.49,25.69,18-24,Feminino
+2025-07-23,Black Friday Teaser,Facebook Ads,Sul,Curitiba,Desktop,Saúde,Conversão,Referral,538.14,42245,1366,183,59,5937.45,7.52,36.96,FH64793,0.39,2.94,9.12,45-54,Masculino
+2025-07-13,Promoção Verão 25,Instagram,Norte,Belém,Mobile,Moda,Consideração,Social,434.83,31520,961,136,43,21134.64,5.75,33.16,RB94005,0.45,3.2,10.11,25-34,Feminino
+2025-08-05,Campanha Primavera,Facebook Ads,Sudeste,São Paulo,Tablet,Moda,Awareness,Pago,382.84,34183,971,85,29,9122.07,7.37,37.41,SB24785,0.39,4.5,13.2,35-44,Feminino
+2025-07-24,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Desktop,Moda,Consideração,Referral,677.68,17193,602,55,15,6342.93,7.42,42.75,XC26343,1.13,12.32,45.18,18-24,Feminino
+2025-07-23,Campanha Inverno,Instagram,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Awareness,Social,744.77,59355,2694,207,50,11794.62,5.57,40.7,ZD27611,0.28,3.6,14.9,18-24,Masculino
+2025-07-16,Campanha Primavera,Instagram,Sul,Florianópolis,Tablet,Moda,Conversão,Orgânico,576.71,54825,1530,121,44,17330.44,7.58,38.46,RQ55967,0.38,4.77,13.11,18-24,Masculino
+2025-08-05,Black Friday Teaser,Instagram,Sudeste,Rio de Janeiro,Tablet,Tecnologia,Awareness,Pago,557.49,69826,2498,179,46,18169.71,3.32,42.03,JZ97741,0.22,3.11,12.12,25-34,Feminino
+2025-07-12,Black Friday Teaser,Google Ads,Sudeste,Rio de Janeiro,Desktop,Moda,Conversão,Social,303.92,31816,1154,147,38,8216.69,5.46,40.21,CG93911,0.26,2.07,8.0,35-44,Feminino
+2025-07-28,Promoção Verão 25,LinkedIn,Sudeste,São Paulo,Mobile,Moda,Awareness,Social,656.83,47094,1255,151,55,23503.69,3.19,26.88,ZY58749,0.52,4.35,11.94,25-34,Feminino
+2025-07-09,Campanha Primavera,Facebook Ads,Centro-Oeste,Brasília,Desktop,Saúde,Consideração,Orgânico,348.46,19002,883,70,15,4724.34,6.89,29.93,BS20272,0.39,4.98,23.23,35-44,Feminino
+2025-07-11,Campanha Primavera,Google Ads,Sudeste,Rio de Janeiro,Tablet,Educação,Awareness,Referral,410.75,37329,1458,119,26,3543.57,4.71,40.84,DL12892,0.28,3.45,15.8,25-34,Masculino
+2025-07-26,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Mobile,Saúde,Remarketing,Pago,798.94,68897,2654,165,60,21414.43,7.28,26.37,GP99169,0.3,4.84,13.32,25-34,Masculino
+2025-07-10,Campanha Inverno,Instagram,Sul,Curitiba,Tablet,Educação,Awareness,Orgânico,556.88,35831,1001,141,44,12794.62,7.34,44.51,HI24616,0.56,3.95,12.66,45-54,Feminino
+2025-07-11,Promoção Verão 25,LinkedIn,Centro-Oeste,Brasília,Tablet,Moda,Conversão,Orgânico,603.99,38244,936,125,47,14853.78,3.9,30.25,BD01176,0.65,4.83,12.85,25-34,Feminino
+2025-08-03,Campanha Primavera,Facebook Ads,Sudeste,Belo Horizonte,Desktop,Moda,Awareness,Orgânico,474.47,56780,1187,124,43,20464.59,4.73,43.41,RO77734,0.4,3.83,11.03,25-34,Masculino
+2025-07-07,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Desktop,Moda,Conversão,Social,301.8,53339,1479,157,37,13346.74,5.57,26.45,YS42269,0.2,1.92,8.16,45-54,Feminino
+2025-08-01,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Desktop,Educação,Conversão,Orgânico,605.94,32328,909,59,15,7379.17,6.41,35.09,EY80240,0.67,10.27,40.4,45-54,Masculino
+2025-08-05,Campanha Inverno,LinkedIn,Sudeste,Belo Horizonte,Mobile,Tecnologia,Consideração,Orgânico,220.54,55143,1171,121,31,14071.1,3.74,31.66,TQ82334,0.19,1.82,7.11,35-44,Masculino
+2025-08-05,Black Friday Teaser,LinkedIn,Sul,Florianópolis,Mobile,Tecnologia,Consideração,Referral,617.49,60623,1286,67,25,4435.88,6.42,34.6,HF68195,0.48,9.22,24.7,45-54,Feminino
+2025-07-26,Campanha Inverno,Instagram,Sudeste,Rio de Janeiro,Desktop,Educação,Remarketing,Referral,386.68,22099,604,89,27,3187.6,5.95,34.75,XG26817,0.64,4.34,14.32,25-34,Masculino
+2025-07-25,Black Friday Teaser,Instagram,Sul,Florianópolis,Tablet,Educação,Awareness,Referral,208.25,54415,2158,140,32,7429.24,7.8,36.53,NK56016,0.1,1.49,6.51,25-34,Feminino
+2025-07-11,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Desktop,Saúde,Awareness,Referral,248.49,44188,1967,244,52,22141.16,7.91,28.25,QP48323,0.13,1.02,4.78,45-54,Feminino
+2025-07-28,Black Friday Teaser,Google Ads,Norte,Belém,Tablet,Educação,Conversão,Orgânico,344.97,31060,843,46,14,6980.81,4.44,29.45,VX01227,0.41,7.5,24.64,45-54,Feminino
+2025-07-15,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Desktop,Educação,Conversão,Pago,509.98,40530,1045,109,37,9948.75,6.68,34.24,UZ24679,0.49,4.68,13.78,35-44,Masculino
+2025-08-05,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Mobile,Saúde,Consideração,Pago,388.72,15075,402,58,15,2328.45,5.24,43.47,GK04181,0.97,6.7,25.91,18-24,Masculino
+2025-07-11,Black Friday Teaser,LinkedIn,Sudeste,Campinas,Tablet,Educação,Awareness,Referral,528.19,56515,2412,283,71,9045.9,4.13,30.47,SW84593,0.22,1.87,7.44,35-44,Feminino
+2025-07-27,Campanha Primavera,LinkedIn,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Consideração,Referral,605.6,37344,966,52,15,4663.47,7.24,44.56,FZ83503,0.63,11.65,40.37,25-34,Masculino
+2025-07-24,Promoção Verão 25,Facebook Ads,Centro-Oeste,Brasília,Tablet,Moda,Remarketing,Social,265.93,25033,621,65,20,2829.72,4.49,25.9,ZX39920,0.43,4.09,13.3,18-24,Masculino
+2025-07-26,Promoção Verão 25,LinkedIn,Sul,Porto Alegre,Desktop,Educação,Consideração,Pago,350.42,22707,464,48,16,5175.67,7.48,31.07,DN24485,0.76,7.3,21.9,35-44,Masculino
+2025-07-30,Promoção Verão 25,Facebook Ads,Norte,Manaus,Mobile,Tecnologia,Consideração,Referral,436.82,23650,903,108,38,17326.84,7.72,43.18,AH52915,0.48,4.04,11.5,35-44,Masculino
+2025-07-22,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Tablet,Saúde,Remarketing,Social,218.88,62061,1380,84,20,8383.13,7.54,41.6,VT66846,0.16,2.61,10.94,35-44,Masculino
+2025-07-10,Campanha Inverno,Facebook Ads,Nordeste,Salvador,Tablet,Moda,Remarketing,Referral,571.53,38969,1313,176,65,6773.4,3.21,35.63,VM74476,0.44,3.25,8.79,45-54,Masculino
+2025-07-26,Black Friday Teaser,Facebook Ads,Nordeste,Fortaleza,Mobile,Moda,Conversão,Referral,785.18,20628,504,33,12,4221.81,4.82,38.27,OC26394,1.56,23.79,65.43,45-54,Feminino
+2025-07-10,Black Friday Teaser,Facebook Ads,Sul,Porto Alegre,Desktop,Saúde,Conversão,Social,357.03,38849,1477,127,27,10447.76,3.34,29.5,PR75193,0.24,2.81,13.22,45-54,Masculino
+2025-08-03,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Tablet,Tecnologia,Remarketing,Pago,650.94,56649,1376,203,48,17243.75,3.42,32.67,NZ97784,0.47,3.21,13.56,25-34,Feminino
+2025-07-15,Campanha Primavera,Instagram,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Conversão,Orgânico,632.95,19940,925,46,18,5770.28,7.78,38.56,XE91524,0.68,13.76,35.16,35-44,Masculino
+2025-07-17,Black Friday Teaser,Instagram,Norte,Boa Vista,Desktop,Saúde,Awareness,Social,261.18,58472,1889,239,51,14570.33,7.39,29.58,OC22283,0.14,1.09,5.12,45-54,Masculino
+2025-08-05,Promoção Verão 25,Facebook Ads,Sul,Porto Alegre,Mobile,Tecnologia,Consideração,Pago,306.33,15194,563,69,24,3812.97,4.93,44.07,DL02858,0.54,4.44,12.76,45-54,Feminino
+2025-07-16,Campanha Primavera,Google Ads,Nordeste,Recife,Mobile,Tecnologia,Consideração,Social,723.37,19547,486,42,10,2517.94,5.35,32.09,EP09527,1.49,17.22,72.34,18-24,Feminino
+2025-07-18,Campanha Primavera,Instagram,Nordeste,Natal,Tablet,Educação,Awareness,Social,747.01,49564,2314,149,49,10917.53,6.97,39.51,TT76507,0.32,5.01,15.25,35-44,Masculino
+2025-07-17,Black Friday Teaser,Instagram,Sudeste,Rio de Janeiro,Mobile,Educação,Consideração,Social,538.96,59122,2653,348,120,36596.65,4.16,44.26,DN02045,0.2,1.55,4.49,25-34,Feminino
+2025-08-04,Campanha Primavera,Instagram,Centro-Oeste,Cuiabá,Tablet,Educação,Consideração,Referral,795.06,37336,1704,231,55,26459.12,3.41,40.2,KJ73440,0.47,3.44,14.46,18-24,Masculino
+2025-07-14,Black Friday Teaser,Instagram,Sul,Florianópolis,Tablet,Tecnologia,Consideração,Referral,261.6,22715,480,71,27,7952.76,4.6,33.8,EW57956,0.55,3.68,9.69,45-54,Feminino
+2025-07-09,Black Friday Teaser,Google Ads,Norte,Manaus,Tablet,Tecnologia,Conversão,Social,484.77,43281,985,115,23,4801.35,7.99,42.31,NC69440,0.49,4.22,21.08,18-24,Feminino
+2025-07-20,Campanha Inverno,Instagram,Sul,Florianópolis,Tablet,Saúde,Conversão,Referral,399.46,17250,461,56,21,9172.12,6.24,28.14,TB44085,0.87,7.13,19.02,25-34,Masculino
+2025-07-11,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Desktop,Moda,Awareness,Orgânico,729.7,43282,1240,126,42,15861.49,4.97,43.4,EE65589,0.59,5.79,17.37,35-44,Masculino
+2025-07-14,Promoção Verão 25,Instagram,Nordeste,Salvador,Tablet,Moda,Conversão,Pago,723.06,41052,1917,201,76,19741.83,7.3,36.75,RZ67461,0.38,3.6,9.51,25-34,Masculino
+2025-07-11,Campanha Primavera,Instagram,Norte,Manaus,Desktop,Moda,Conversão,Pago,581.93,53336,1786,243,57,14002.38,6.38,36.78,KR66866,0.33,2.39,10.21,35-44,Feminino
+2025-07-24,Campanha Primavera,LinkedIn,Centro-Oeste,Brasília,Mobile,Saúde,Awareness,Social,585.35,47175,2238,206,68,28376.75,3.38,38.24,NG13095,0.26,2.84,8.61,35-44,Masculino
+2025-07-09,Campanha Inverno,Google Ads,Sul,Curitiba,Tablet,Moda,Consideração,Pago,400.8,24166,1103,92,21,5646.56,5.5,26.23,BS56838,0.36,4.36,19.09,25-34,Masculino
+2025-07-11,Campanha Inverno,Google Ads,Sul,Florianópolis,Mobile,Tecnologia,Consideração,Pago,248.31,36776,1128,74,15,5690.28,4.36,26.53,BY49409,0.22,3.36,16.55,45-54,Masculino
+2025-08-03,Black Friday Teaser,Google Ads,Centro-Oeste,Goiânia,Desktop,Educação,Consideração,Social,622.71,28319,1005,106,38,17440.27,4.29,43.12,OF99484,0.62,5.87,16.39,45-54,Masculino
+2025-07-19,Campanha Primavera,Instagram,Nordeste,Fortaleza,Tablet,Moda,Consideração,Pago,606.39,37034,1031,136,51,8070.85,4.56,40.99,XH25681,0.59,4.46,11.89,25-34,Feminino
+2025-07-26,Black Friday Teaser,LinkedIn,Norte,Boa Vista,Desktop,Moda,Conversão,Social,536.48,31760,1079,115,36,14469.44,6.14,33.94,VG00817,0.5,4.67,14.9,35-44,Masculino
+2025-07-07,Campanha Primavera,Facebook Ads,Sudeste,Belo Horizonte,Mobile,Moda,Conversão,Pago,330.65,36645,797,43,10,4101.51,5.72,42.91,EF58060,0.41,7.69,33.06,18-24,Feminino
+2025-07-10,Campanha Inverno,Google Ads,Centro-Oeste,Goiânia,Desktop,Moda,Awareness,Orgânico,681.56,60825,1555,107,33,10594.02,4.91,26.83,RP71694,0.44,6.37,20.65,45-54,Masculino
+2025-07-11,Promoção Verão 25,Google Ads,Centro-Oeste,Goiânia,Mobile,Moda,Conversão,Referral,203.26,23218,1121,82,27,4629.71,7.04,38.63,WY77309,0.18,2.48,7.53,18-24,Feminino
+2025-07-26,Black Friday Teaser,Facebook Ads,Norte,Boa Vista,Desktop,Tecnologia,Conversão,Referral,338.22,62123,2602,164,53,26363.18,3.03,28.97,NO75232,0.13,2.06,6.38,45-54,Masculino
+2025-07-14,Black Friday Teaser,Google Ads,Sul,Florianópolis,Desktop,Moda,Conversão,Social,360.83,30382,1133,71,19,4549.72,5.8,27.72,IY64825,0.32,5.08,18.99,45-54,Masculino
+2025-07-27,Black Friday Teaser,Google Ads,Centro-Oeste,Brasília,Tablet,Tecnologia,Consideração,Social,280.67,17924,728,93,22,9139.63,4.53,28.64,TM60969,0.39,3.02,12.76,18-24,Feminino
+2025-07-28,Campanha Primavera,LinkedIn,Norte,Manaus,Desktop,Moda,Consideração,Orgânico,502.18,34052,703,52,15,1637.05,4.04,36.61,XZ57190,0.71,9.66,33.48,18-24,Feminino
+2025-07-23,Campanha Primavera,Instagram,Nordeste,Natal,Mobile,Saúde,Awareness,Orgânico,402.98,63009,2813,396,105,46101.13,4.62,31.2,VX70643,0.14,1.02,3.84,25-34,Feminino
+2025-07-21,Campanha Primavera,LinkedIn,Sudeste,São Paulo,Desktop,Tecnologia,Consideração,Orgânico,319.26,51065,1595,125,25,9574.61,4.31,37.83,IK09503,0.2,2.55,12.77,45-54,Masculino
+2025-07-27,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Mobile,Educação,Consideração,Referral,228.87,16619,658,56,14,5001.54,4.5,25.53,IC18654,0.35,4.09,16.35,35-44,Masculino
+2025-08-01,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Tablet,Saúde,Conversão,Pago,428.42,59923,2340,200,48,10055.06,6.53,30.06,HJ90212,0.18,2.14,8.93,35-44,Masculino
+2025-07-24,Campanha Primavera,LinkedIn,Centro-Oeste,Cuiabá,Desktop,Educação,Remarketing,Social,241.51,47292,2326,192,58,24434.87,3.43,44.45,QC54645,0.1,1.26,4.16,18-24,Feminino
+2025-08-05,Promoção Verão 25,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Awareness,Referral,591.47,23685,1099,160,43,17750.06,7.52,44.31,MH06317,0.54,3.7,13.76,18-24,Masculino
+2025-07-31,Promoção Verão 25,Instagram,Norte,Boa Vista,Mobile,Moda,Consideração,Orgânico,201.14,35488,994,50,12,1851.03,3.46,37.83,AT91342,0.2,4.02,16.76,18-24,Masculino
+2025-07-16,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Mobile,Saúde,Awareness,Orgânico,784.67,15694,544,59,22,7497.37,4.87,44.45,ZN20355,1.44,13.3,35.67,45-54,Feminino
+2025-08-05,Promoção Verão 25,Google Ads,Centro-Oeste,Goiânia,Desktop,Educação,Awareness,Pago,767.01,29871,1196,128,42,18803.08,3.63,43.32,FI65897,0.64,5.99,18.26,18-24,Feminino
+2025-07-22,Campanha Primavera,Google Ads,Sudeste,Belo Horizonte,Desktop,Educação,Remarketing,Referral,642.66,51175,2396,346,116,24582.22,7.24,38.41,ZW10135,0.27,1.86,5.54,35-44,Masculino
+2025-07-25,Promoção Verão 25,LinkedIn,Centro-Oeste,Cuiabá,Mobile,Saúde,Remarketing,Social,617.37,39060,1684,150,32,11142.11,4.98,33.81,HY00087,0.37,4.12,19.29,45-54,Masculino
+2025-07-18,Promoção Verão 25,Google Ads,Centro-Oeste,Cuiabá,Desktop,Educação,Remarketing,Pago,483.19,24439,808,95,24,8845.9,3.38,34.77,RY89948,0.6,5.09,20.13,25-34,Masculino
+2025-07-23,Campanha Inverno,Google Ads,Sudeste,Belo Horizonte,Tablet,Educação,Conversão,Pago,215.01,37854,1842,237,92,14251.87,7.25,37.32,YZ95127,0.12,0.91,2.34,45-54,Masculino
+2025-08-03,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Desktop,Educação,Remarketing,Pago,652.66,63271,2604,168,58,21529.55,3.03,32.29,CT08980,0.25,3.88,11.25,25-34,Masculino
+2025-07-24,Campanha Primavera,LinkedIn,Nordeste,Salvador,Mobile,Moda,Remarketing,Referral,619.18,19829,965,71,14,3189.86,6.03,39.02,DZ48901,0.64,8.72,44.23,25-34,Masculino
+2025-07-18,Campanha Inverno,LinkedIn,Nordeste,Salvador,Tablet,Moda,Awareness,Pago,217.25,44403,2117,229,63,10287.6,7.13,25.64,RY02951,0.1,0.95,3.45,35-44,Masculino
+2025-07-08,Campanha Primavera,Instagram,Nordeste,Fortaleza,Mobile,Educação,Remarketing,Social,681.83,27407,1225,140,39,10031.86,5.09,32.73,JK34062,0.56,4.87,17.48,25-34,Feminino
+2025-07-30,Campanha Inverno,Google Ads,Centro-Oeste,Brasília,Tablet,Saúde,Conversão,Pago,553.9,34985,1721,213,64,7521.83,4.33,33.77,HW00625,0.32,2.6,8.65,45-54,Feminino
+2025-07-25,Promoção Verão 25,LinkedIn,Sul,Curitiba,Mobile,Saúde,Consideração,Orgânico,531.29,39443,1503,174,53,21799.09,3.91,39.23,PI96527,0.35,3.05,10.02,35-44,Feminino
+2025-07-09,Campanha Inverno,Instagram,Norte,Manaus,Desktop,Educação,Consideração,Pago,549.86,53221,2091,275,106,24569.57,6.05,27.65,YU17853,0.26,2.0,5.19,18-24,Masculino
+2025-07-09,Campanha Primavera,Instagram,Sul,Porto Alegre,Desktop,Educação,Awareness,Pago,367.22,15648,426,56,15,2323.14,4.04,38.5,EJ57741,0.86,6.56,24.48,45-54,Masculino
+2025-07-25,Promoção Verão 25,LinkedIn,Centro-Oeste,Goiânia,Tablet,Saúde,Consideração,Referral,717.74,54166,2043,133,46,17159.98,7.26,26.12,WG12026,0.35,5.4,15.6,18-24,Feminino
+2025-08-01,Promoção Verão 25,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Saúde,Conversão,Pago,696.15,30228,1088,123,43,18740.77,7.49,41.11,JO28151,0.64,5.66,16.19,25-34,Feminino
+2025-07-20,Campanha Inverno,LinkedIn,Sudeste,Rio de Janeiro,Mobile,Educação,Remarketing,Pago,442.73,66294,1486,92,27,10017.81,7.91,44.99,BX19785,0.3,4.81,16.4,18-24,Feminino
+2025-07-30,Black Friday Teaser,LinkedIn,Sudeste,São Paulo,Mobile,Moda,Awareness,Pago,704.23,69073,3218,241,71,20583.39,3.41,25.37,TJ87802,0.22,2.92,9.92,35-44,Masculino
+2025-07-24,Campanha Primavera,Instagram,Centro-Oeste,Goiânia,Desktop,Tecnologia,Consideração,Social,794.82,53447,2247,217,56,6563.26,7.56,36.63,YT63745,0.35,3.66,14.19,35-44,Masculino
+2025-07-16,Black Friday Teaser,Facebook Ads,Sudeste,Campinas,Mobile,Saúde,Remarketing,Pago,321.75,62610,2790,301,76,10073.18,7.19,38.12,AJ56936,0.12,1.07,4.23,35-44,Feminino
+2025-07-29,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Tecnologia,Remarketing,Referral,516.24,38751,1050,152,49,23131.14,3.61,43.42,WB82633,0.49,3.4,10.54,45-54,Masculino
+2025-07-28,Black Friday Teaser,LinkedIn,Norte,Manaus,Mobile,Educação,Remarketing,Pago,688.51,33223,832,59,13,3190.71,3.75,36.46,ZV86662,0.83,11.67,52.96,45-54,Masculino
+2025-07-23,Black Friday Teaser,Facebook Ads,Nordeste,Fortaleza,Desktop,Tecnologia,Conversão,Social,485.47,56781,1847,165,61,10310.18,7.2,40.09,PS18320,0.26,2.94,7.96,35-44,Masculino
+2025-07-23,Promoção Verão 25,Facebook Ads,Sudeste,Rio de Janeiro,Tablet,Saúde,Awareness,Pago,296.9,17373,387,41,15,3850.79,7.79,30.61,TN36320,0.77,7.24,19.79,35-44,Masculino
+2025-07-28,Campanha Inverno,Facebook Ads,Sudeste,São Paulo,Mobile,Educação,Remarketing,Referral,396.22,18211,558,31,7,897.88,5.07,29.14,TY92918,0.71,12.78,56.6,35-44,Masculino
+2025-07-14,Campanha Primavera,Instagram,Sul,Curitiba,Desktop,Moda,Remarketing,Orgânico,674.05,54828,1628,178,40,9541.57,7.65,44.29,JT84843,0.41,3.79,16.85,35-44,Masculino
+2025-08-04,Campanha Inverno,LinkedIn,Sul,Porto Alegre,Tablet,Tecnologia,Remarketing,Pago,529.7,21720,916,64,14,4184.45,4.08,41.99,FV32099,0.58,8.28,37.84,45-54,Masculino
+2025-07-23,Campanha Inverno,Instagram,Sul,Curitiba,Tablet,Educação,Awareness,Social,435.12,46561,2026,144,44,17742.86,6.73,43.27,YE21526,0.21,3.02,9.89,35-44,Masculino
+2025-07-10,Campanha Inverno,LinkedIn,Sul,Florianópolis,Desktop,Moda,Awareness,Orgânico,251.59,40285,927,116,41,12020.55,5.33,33.5,SW51118,0.27,2.17,6.14,35-44,Masculino
+2025-08-02,Campanha Primavera,Google Ads,Sul,Curitiba,Tablet,Saúde,Awareness,Social,519.8,32274,1366,160,62,12747.69,4.97,42.33,NJ12720,0.38,3.25,8.38,35-44,Masculino
+2025-07-24,Black Friday Teaser,Instagram,Nordeste,Fortaleza,Desktop,Tecnologia,Awareness,Social,786.24,65288,2562,170,66,28765.98,4.91,40.37,RN60262,0.31,4.62,11.91,35-44,Feminino
+2025-07-10,Black Friday Teaser,Google Ads,Nordeste,Recife,Mobile,Educação,Conversão,Social,786.81,60051,1692,195,51,22919.71,3.09,43.74,VH45880,0.47,4.03,15.43,45-54,Feminino
+2025-07-15,Campanha Primavera,Instagram,Norte,Manaus,Desktop,Educação,Awareness,Orgânico,514.91,44120,1745,135,28,7876.97,3.79,36.31,IP35091,0.3,3.81,18.39,25-34,Masculino
+2025-07-16,Promoção Verão 25,Instagram,Nordeste,Natal,Mobile,Educação,Conversão,Social,495.67,25730,868,75,28,3628.84,3.3,26.53,SQ00733,0.57,6.61,17.7,18-24,Feminino
+2025-07-23,Campanha Primavera,LinkedIn,Sudeste,Campinas,Desktop,Moda,Awareness,Referral,678.46,54338,1303,128,38,15993.27,4.14,33.3,JF74650,0.52,5.3,17.85,35-44,Masculino
+2025-07-19,Campanha Inverno,Google Ads,Nordeste,Fortaleza,Desktop,Moda,Consideração,Orgânico,656.94,16495,774,48,17,6167.49,6.51,32.4,ON20587,0.85,13.69,38.64,45-54,Feminino
+2025-07-29,Promoção Verão 25,Instagram,Norte,Manaus,Mobile,Saúde,Conversão,Orgânico,462.8,16857,667,78,27,8512.47,6.7,31.6,HJ77994,0.69,5.93,17.14,35-44,Masculino
+2025-07-07,Campanha Inverno,Google Ads,Centro-Oeste,Cuiabá,Tablet,Moda,Awareness,Referral,691.6,17945,560,72,27,3647.56,5.82,28.93,YM09133,1.24,9.61,25.61,25-34,Masculino
+2025-08-04,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Mobile,Saúde,Awareness,Pago,372.19,55258,2030,184,64,10722.96,6.95,35.56,PK01745,0.18,2.02,5.82,25-34,Feminino
+2025-07-08,Campanha Inverno,Google Ads,Sul,Curitiba,Mobile,Saúde,Awareness,Referral,588.99,53873,2410,212,83,11663.86,5.8,38.35,VH97689,0.24,2.78,7.1,18-24,Masculino
+2025-07-16,Promoção Verão 25,Google Ads,Sudeste,Campinas,Tablet,Educação,Remarketing,Orgânico,314.13,62597,2855,195,69,28254.65,6.54,44.86,GI37814,0.11,1.61,4.55,35-44,Masculino
+2025-07-28,Black Friday Teaser,Facebook Ads,Sudeste,Campinas,Desktop,Moda,Remarketing,Referral,219.35,38256,1341,164,58,13759.25,6.08,38.85,QZ65964,0.16,1.34,3.78,18-24,Masculino
+2025-07-20,Campanha Primavera,LinkedIn,Sudeste,Rio de Janeiro,Mobile,Educação,Remarketing,Social,525.86,40210,1476,183,69,31100.51,7.86,36.15,YE92383,0.36,2.87,7.62,25-34,Masculino
+2025-07-26,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Tecnologia,Conversão,Social,644.68,20867,765,88,21,3767.14,4.6,27.63,IS16318,0.84,7.33,30.7,35-44,Masculino
+2025-07-27,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Tablet,Moda,Awareness,Pago,781.74,45216,1825,130,37,4306.13,5.51,28.51,EE70676,0.43,6.01,21.13,25-34,Feminino
+2025-07-11,Promoção Verão 25,Instagram,Nordeste,Salvador,Mobile,Educação,Awareness,Pago,325.98,28908,916,114,30,13371.72,4.81,27.35,QX08833,0.36,2.86,10.87,35-44,Masculino
+2025-08-04,Campanha Primavera,Google Ads,Norte,Manaus,Mobile,Saúde,Conversão,Pago,776.79,15292,387,42,12,5933.68,3.11,36.42,TJ68919,2.01,18.49,64.73,18-24,Masculino
+2025-07-19,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Moda,Conversão,Orgânico,247.93,40770,1202,60,14,3359.64,5.02,38.24,MO09520,0.21,4.13,17.71,45-54,Masculino
+2025-07-23,Promoção Verão 25,Google Ads,Sudeste,Campinas,Mobile,Tecnologia,Consideração,Orgânico,655.44,45875,1511,208,75,19530.36,3.72,35.34,AD33706,0.43,3.15,8.74,18-24,Masculino
+2025-08-01,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Desktop,Moda,Remarketing,Orgânico,442.0,26237,828,102,29,6825.72,3.63,29.98,BH38362,0.53,4.33,15.24,18-24,Masculino
+2025-07-20,Campanha Primavera,Facebook Ads,Sul,Porto Alegre,Mobile,Tecnologia,Remarketing,Social,242.44,21194,668,35,13,5197.47,6.48,33.47,KC26446,0.36,6.93,18.65,35-44,Feminino
+2025-07-16,Black Friday Teaser,LinkedIn,Sudeste,Belo Horizonte,Desktop,Educação,Remarketing,Orgânico,365.05,68883,2809,265,87,34059.7,3.05,28.02,HZ24971,0.13,1.38,4.2,25-34,Masculino
+2025-07-24,Black Friday Teaser,Instagram,Sudeste,Rio de Janeiro,Desktop,Educação,Conversão,Social,761.91,17779,358,37,13,3188.26,7.41,36.47,OK50855,2.13,20.59,58.61,35-44,Feminino
+2025-08-01,Black Friday Teaser,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Saúde,Consideração,Referral,790.19,56554,1903,144,36,17695.91,3.28,39.61,XF95092,0.42,5.49,21.95,45-54,Masculino
+2025-07-20,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Tablet,Saúde,Remarketing,Pago,754.97,21650,448,30,6,2287.66,4.49,29.69,RF02260,1.69,25.17,125.83,45-54,Feminino
+2025-07-09,Campanha Inverno,Google Ads,Norte,Belém,Mobile,Moda,Remarketing,Referral,570.81,31175,991,91,26,11079.92,5.94,39.8,QZ44664,0.58,6.27,21.95,45-54,Masculino
+2025-07-18,Black Friday Teaser,Facebook Ads,Norte,Boa Vista,Mobile,Saúde,Remarketing,Referral,654.56,57495,1318,194,53,16740.22,3.8,37.52,DX11894,0.5,3.37,12.35,35-44,Feminino
+2025-07-30,Campanha Primavera,Instagram,Centro-Oeste,Cuiabá,Mobile,Moda,Conversão,Referral,240.82,49412,1576,139,31,7080.75,3.44,25.05,FJ80531,0.15,1.73,7.77,25-34,Masculino
+2025-07-20,Promoção Verão 25,LinkedIn,Sul,Curitiba,Mobile,Educação,Awareness,Social,483.83,52963,1671,145,56,24052.63,7.7,36.95,XA86738,0.29,3.34,8.64,45-54,Feminino
+2025-08-04,Campanha Inverno,Instagram,Sul,Porto Alegre,Desktop,Saúde,Remarketing,Referral,507.05,40096,1014,109,36,10461.73,3.91,27.88,MI84603,0.5,4.65,14.08,45-54,Feminino
+2025-07-24,Black Friday Teaser,Facebook Ads,Norte,Manaus,Tablet,Moda,Consideração,Social,490.13,36498,1468,122,37,11269.43,3.98,27.43,EP91743,0.33,4.02,13.25,45-54,Masculino
+2025-07-13,Black Friday Teaser,Instagram,Norte,Manaus,Tablet,Moda,Consideração,Pago,754.3,45788,1408,192,42,20124.75,3.62,30.58,IM01047,0.54,3.93,17.96,18-24,Masculino
+2025-08-02,Campanha Inverno,Google Ads,Sul,Porto Alegre,Desktop,Saúde,Remarketing,Social,359.62,22115,899,54,17,5296.05,6.97,42.46,VS03268,0.4,6.66,21.15,45-54,Feminino
+2025-07-22,Promoção Verão 25,Google Ads,Centro-Oeste,Goiânia,Mobile,Moda,Remarketing,Social,706.44,51195,1369,111,23,4436.57,7.63,36.15,XE39642,0.52,6.36,30.71,18-24,Feminino
+2025-07-21,Campanha Inverno,Google Ads,Norte,Boa Vista,Mobile,Educação,Remarketing,Pago,754.37,34163,1187,63,14,3657.01,7.4,43.37,JD86393,0.64,11.97,53.88,25-34,Feminino
+2025-07-31,Promoção Verão 25,Facebook Ads,Norte,Boa Vista,Mobile,Saúde,Conversão,Social,457.42,35439,1387,121,42,9259.06,6.54,29.03,LJ37937,0.33,3.78,10.89,18-24,Feminino
+2025-07-24,Promoção Verão 25,LinkedIn,Norte,Belém,Tablet,Saúde,Conversão,Pago,336.89,47084,1117,56,13,4753.78,4.94,31.5,LC96971,0.3,6.02,25.91,35-44,Feminino
+2025-08-01,Black Friday Teaser,Instagram,Centro-Oeste,Goiânia,Mobile,Saúde,Consideração,Referral,513.41,67286,3270,312,71,9631.47,7.35,40.67,ET04362,0.16,1.65,7.23,45-54,Masculino
+2025-07-26,Campanha Inverno,Facebook Ads,Norte,Boa Vista,Mobile,Saúde,Consideração,Orgânico,491.13,30851,923,118,39,15126.72,5.33,38.35,IQ72573,0.53,4.16,12.59,25-34,Masculino
+2025-07-28,Campanha Primavera,Google Ads,Nordeste,Fortaleza,Tablet,Saúde,Conversão,Social,556.66,60382,2567,318,97,24571.64,3.48,39.5,NJ29341,0.22,1.75,5.74,25-34,Feminino
+2025-07-27,Promoção Verão 25,LinkedIn,Norte,Boa Vista,Mobile,Moda,Conversão,Pago,759.6,16313,495,32,9,1484.13,4.94,35.94,JY86975,1.53,23.74,84.4,45-54,Feminino
+2025-07-20,Campanha Primavera,Facebook Ads,Centro-Oeste,Brasília,Desktop,Moda,Remarketing,Pago,686.83,49446,2129,308,90,30888.0,3.98,31.44,WN58767,0.32,2.23,7.63,35-44,Masculino
+2025-07-28,Promoção Verão 25,Facebook Ads,Nordeste,Recife,Mobile,Educação,Conversão,Orgânico,576.76,25562,911,109,25,9594.64,6.12,29.52,MW48492,0.63,5.29,23.07,45-54,Masculino
+2025-07-26,Black Friday Teaser,Instagram,Sul,Curitiba,Tablet,Tecnologia,Awareness,Orgânico,495.7,53799,1866,163,40,13139.77,7.9,25.37,MF84514,0.27,3.04,12.39,35-44,Masculino
+2025-07-14,Promoção Verão 25,Google Ads,Nordeste,Fortaleza,Desktop,Tecnologia,Conversão,Referral,676.73,64086,2162,168,65,26723.6,7.3,32.77,RT73847,0.31,4.03,10.41,35-44,Feminino
+2025-07-20,Black Friday Teaser,Facebook Ads,Nordeste,Salvador,Mobile,Educação,Awareness,Orgânico,507.2,34546,1632,98,26,10601.81,3.68,28.23,GW24696,0.31,5.18,19.51,25-34,Feminino
+2025-07-12,Promoção Verão 25,Google Ads,Centro-Oeste,Cuiabá,Desktop,Moda,Remarketing,Referral,225.91,22334,704,94,32,12585.1,7.56,34.83,MP91165,0.32,2.4,7.06,45-54,Masculino
+2025-07-14,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Educação,Awareness,Orgânico,558.34,37852,920,110,28,8418.99,6.39,43.52,LV67415,0.61,5.08,19.94,35-44,Feminino
+2025-07-31,Black Friday Teaser,Instagram,Sul,Porto Alegre,Desktop,Educação,Conversão,Pago,620.18,23585,1087,63,14,4907.06,7.03,30.76,KZ43591,0.57,9.84,44.3,18-24,Feminino
+2025-07-31,Promoção Verão 25,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Tecnologia,Conversão,Pago,790.28,30272,1278,169,49,11826.34,3.91,26.53,SK46214,0.62,4.68,16.13,35-44,Masculino
+2025-08-02,Black Friday Teaser,Instagram,Norte,Belém,Mobile,Saúde,Consideração,Pago,771.36,15089,418,34,10,3799.26,5.27,43.03,UQ72663,1.85,22.69,77.14,25-34,Feminino
+2025-07-09,Black Friday Teaser,Instagram,Norte,Boa Vista,Desktop,Saúde,Remarketing,Social,529.27,69739,2978,175,67,25667.16,4.75,35.1,OB53965,0.18,3.02,7.9,25-34,Masculino
+2025-07-11,Black Friday Teaser,Instagram,Norte,Boa Vista,Tablet,Tecnologia,Conversão,Pago,786.44,67019,3294,227,76,28849.46,5.29,43.71,VM66553,0.24,3.46,10.35,18-24,Masculino
+2025-07-17,Campanha Primavera,LinkedIn,Nordeste,Fortaleza,Desktop,Saúde,Consideração,Referral,682.25,15116,721,51,14,1516.27,6.7,39.92,PH68272,0.95,13.38,48.73,35-44,Feminino
+2025-08-04,Campanha Inverno,Instagram,Sul,Porto Alegre,Mobile,Moda,Conversão,Referral,463.74,67770,3133,215,49,13401.16,6.71,33.08,DQ57973,0.15,2.16,9.46,25-34,Feminino
+2025-08-01,Black Friday Teaser,Instagram,Nordeste,Salvador,Tablet,Moda,Remarketing,Pago,598.11,67029,1927,144,50,15881.86,4.37,25.7,RJ81865,0.31,4.15,11.96,18-24,Feminino
+2025-08-02,Campanha Inverno,Google Ads,Centro-Oeste,Brasília,Mobile,Saúde,Remarketing,Referral,261.5,54291,1594,236,49,12301.51,3.32,27.35,KQ96625,0.16,1.11,5.34,18-24,Masculino
+2025-07-08,Campanha Primavera,Instagram,Sudeste,Campinas,Mobile,Educação,Remarketing,Social,707.89,54069,2643,333,131,34324.01,7.2,33.35,JH43871,0.27,2.13,5.4,35-44,Masculino
+2025-07-21,Campanha Primavera,Instagram,Sul,Curitiba,Mobile,Educação,Remarketing,Social,589.45,29498,850,104,30,7099.45,4.32,29.84,SU69090,0.69,5.67,19.65,45-54,Masculino
+2025-07-30,Promoção Verão 25,Google Ads,Norte,Belém,Tablet,Saúde,Awareness,Social,271.66,65219,1448,154,47,19503.19,7.98,35.26,GM87360,0.19,1.76,5.78,25-34,Feminino
+2025-07-11,Campanha Primavera,Google Ads,Nordeste,Fortaleza,Desktop,Moda,Remarketing,Pago,280.43,49756,1981,295,101,29045.64,6.49,35.44,SC65273,0.14,0.95,2.78,25-34,Masculino
+2025-07-13,Promoção Verão 25,Facebook Ads,Nordeste,Natal,Mobile,Moda,Remarketing,Orgânico,441.69,49362,1035,123,47,21224.51,4.43,35.91,BU77408,0.43,3.59,9.4,35-44,Masculino
+2025-07-10,Campanha Primavera,Google Ads,Nordeste,Salvador,Tablet,Tecnologia,Awareness,Pago,399.67,49722,1589,219,61,28983.23,7.24,44.67,QC70632,0.25,1.82,6.55,25-34,Masculino
+2025-07-10,Campanha Inverno,LinkedIn,Norte,Manaus,Tablet,Saúde,Awareness,Orgânico,793.67,65365,3214,221,78,34257.0,5.8,41.72,XP43195,0.25,3.59,10.18,45-54,Feminino
+2025-07-09,Campanha Primavera,Instagram,Sudeste,Campinas,Desktop,Educação,Remarketing,Pago,790.05,19002,827,92,23,3683.13,6.06,34.37,VX23614,0.96,8.59,34.35,45-54,Feminino
+2025-07-08,Campanha Primavera,Google Ads,Norte,Belém,Mobile,Tecnologia,Remarketing,Orgânico,591.25,67988,1389,108,23,9643.47,3.28,33.62,VP28665,0.43,5.47,25.71,35-44,Masculino
+2025-07-27,Campanha Inverno,Google Ads,Centro-Oeste,Brasília,Tablet,Moda,Conversão,Social,470.26,48963,1455,104,29,6007.47,5.36,34.39,GW87851,0.32,4.52,16.22,35-44,Masculino
+2025-07-08,Campanha Inverno,Facebook Ads,Sudeste,Rio de Janeiro,Tablet,Educação,Conversão,Referral,550.83,41437,1716,235,50,16530.78,7.27,26.16,GL92436,0.32,2.34,11.02,35-44,Masculino
+2025-07-18,Black Friday Teaser,Instagram,Sul,Curitiba,Desktop,Tecnologia,Remarketing,Referral,573.12,67867,2613,147,45,6474.4,4.4,38.6,RJ80559,0.22,3.9,12.74,25-34,Masculino
+2025-07-30,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Mobile,Moda,Consideração,Referral,271.96,22754,610,56,22,10897.91,4.99,35.39,HL45866,0.45,4.86,12.36,18-24,Masculino
+2025-07-24,Campanha Inverno,Instagram,Centro-Oeste,Brasília,Mobile,Educação,Remarketing,Social,353.02,43665,1058,142,30,9313.84,6.94,42.29,NG66552,0.33,2.49,11.77,18-24,Masculino
+2025-08-03,Campanha Inverno,LinkedIn,Norte,Belém,Desktop,Tecnologia,Remarketing,Pago,663.02,49177,1805,103,25,3082.58,3.24,30.48,ZI38474,0.37,6.44,26.52,18-24,Feminino
+2025-07-26,Black Friday Teaser,Instagram,Norte,Manaus,Desktop,Tecnologia,Remarketing,Social,512.15,65887,1732,122,40,12849.38,7.37,35.34,WX88844,0.3,4.2,12.8,18-24,Feminino
+2025-07-13,Campanha Primavera,LinkedIn,Sul,Florianópolis,Tablet,Tecnologia,Remarketing,Social,267.58,21305,625,36,7,2541.65,6.94,34.25,BL12671,0.43,7.43,38.23,25-34,Masculino
+2025-07-27,Black Friday Teaser,Facebook Ads,Nordeste,Fortaleza,Tablet,Tecnologia,Remarketing,Orgânico,338.84,28000,736,59,13,3884.41,4.7,26.32,ZC77803,0.46,5.74,26.06,25-34,Feminino
+2025-07-31,Campanha Primavera,LinkedIn,Sul,Porto Alegre,Desktop,Saúde,Awareness,Pago,431.89,48752,1682,228,55,10804.17,3.05,37.14,FU32826,0.26,1.89,7.85,45-54,Masculino
+2025-08-01,Promoção Verão 25,LinkedIn,Nordeste,Fortaleza,Mobile,Tecnologia,Conversão,Pago,384.34,31702,1057,115,45,18662.58,5.9,41.42,GK12178,0.36,3.34,8.54,35-44,Feminino
+2025-07-17,Promoção Verão 25,LinkedIn,Centro-Oeste,Cuiabá,Mobile,Saúde,Awareness,Referral,398.56,24974,1193,110,30,10045.53,3.36,41.26,ZL51137,0.33,3.62,13.29,18-24,Masculino
+2025-07-30,Campanha Inverno,Facebook Ads,Norte,Boa Vista,Mobile,Tecnologia,Conversão,Referral,371.7,57635,1776,248,73,20676.91,5.2,32.27,QY18403,0.21,1.5,5.09,35-44,Masculino
+2025-07-12,Campanha Inverno,Instagram,Centro-Oeste,Brasília,Mobile,Saúde,Awareness,Pago,204.61,55992,1349,89,24,10126.73,7.54,26.81,RC06125,0.15,2.3,8.53,25-34,Feminino
+2025-07-21,Campanha Inverno,Google Ads,Sul,Porto Alegre,Mobile,Moda,Conversão,Referral,693.73,46659,1146,153,54,23973.6,7.28,29.99,LI64478,0.61,4.53,12.85,25-34,Feminino
+2025-07-09,Black Friday Teaser,Facebook Ads,Nordeste,Natal,Tablet,Moda,Awareness,Referral,730.64,18614,876,55,16,2872.99,7.33,41.0,MG27508,0.83,13.28,45.66,45-54,Feminino
+2025-07-27,Promoção Verão 25,Google Ads,Centro-Oeste,Brasília,Mobile,Educação,Consideração,Orgânico,703.6,55504,2695,181,63,25402.55,7.54,33.16,XN15054,0.26,3.89,11.17,45-54,Feminino
+2025-08-04,Black Friday Teaser,Facebook Ads,Nordeste,Fortaleza,Mobile,Saúde,Awareness,Referral,776.44,16700,449,39,9,1277.38,6.1,30.23,KE70504,1.73,19.91,86.27,18-24,Masculino
+2025-07-28,Promoção Verão 25,Instagram,Norte,Belém,Mobile,Saúde,Conversão,Referral,410.48,40994,1098,161,46,16554.83,4.94,30.03,NH01862,0.37,2.55,8.92,25-34,Feminino
+2025-07-24,Promoção Verão 25,Instagram,Nordeste,Recife,Mobile,Tecnologia,Remarketing,Pago,471.08,29224,701,56,17,3633.7,4.48,25.99,YH29595,0.67,8.41,27.71,18-24,Feminino
+2025-07-07,Campanha Primavera,Facebook Ads,Sudeste,São Paulo,Mobile,Tecnologia,Awareness,Referral,679.55,28070,1052,91,23,8817.77,4.43,26.22,HH19041,0.65,7.47,29.55,45-54,Feminino
+2025-07-27,Campanha Inverno,Facebook Ads,Nordeste,Natal,Tablet,Moda,Awareness,Orgânico,383.27,17610,800,80,27,13004.66,6.86,26.28,RK61981,0.48,4.79,14.2,45-54,Feminino
+2025-07-12,Black Friday Teaser,LinkedIn,Sul,Curitiba,Desktop,Saúde,Remarketing,Pago,442.4,60364,2228,158,51,24764.57,6.7,43.58,ED00582,0.2,2.8,8.67,25-34,Masculino
+2025-08-01,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Tablet,Educação,Remarketing,Referral,792.48,27168,615,73,18,2573.4,7.58,30.42,BT51134,1.29,10.86,44.03,45-54,Masculino
+2025-07-20,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Tablet,Saúde,Awareness,Orgânico,202.23,34886,698,84,29,11475.66,3.67,44.47,UW66165,0.29,2.41,6.97,45-54,Feminino
+2025-08-04,Campanha Primavera,Instagram,Norte,Manaus,Tablet,Tecnologia,Remarketing,Referral,698.77,42493,1178,124,41,10551.95,7.26,27.71,YH90057,0.59,5.64,17.04,45-54,Feminino
+2025-08-04,Promoção Verão 25,LinkedIn,Sul,Florianópolis,Desktop,Moda,Remarketing,Referral,440.12,23242,1148,115,38,17048.22,3.49,40.9,HF87573,0.38,3.83,11.58,35-44,Masculino
+2025-07-25,Campanha Inverno,Instagram,Sudeste,Campinas,Tablet,Educação,Remarketing,Social,281.45,56655,2206,261,87,35697.07,6.34,26.42,YR63914,0.13,1.08,3.24,45-54,Feminino
+2025-08-02,Black Friday Teaser,Instagram,Sudeste,Rio de Janeiro,Mobile,Saúde,Consideração,Social,528.07,40385,1236,83,25,8665.22,6.85,39.07,FS04691,0.43,6.36,21.12,45-54,Masculino
+2025-07-18,Promoção Verão 25,Instagram,Norte,Belém,Tablet,Saúde,Remarketing,Social,422.81,51892,1053,112,23,3180.45,7.26,42.13,WH04333,0.4,3.78,18.38,18-24,Feminino
+2025-07-29,Campanha Inverno,Instagram,Nordeste,Fortaleza,Tablet,Educação,Conversão,Pago,775.97,60547,2039,171,63,26272.42,4.57,38.27,SS39272,0.38,4.54,12.32,35-44,Feminino
+2025-07-13,Campanha Primavera,LinkedIn,Nordeste,Recife,Desktop,Educação,Awareness,Social,553.03,58478,1411,189,75,17072.09,4.51,29.0,OD05493,0.39,2.93,7.37,18-24,Feminino
+2025-07-26,Campanha Inverno,Google Ads,Sul,Porto Alegre,Tablet,Educação,Consideração,Orgânico,689.33,24653,1047,133,33,9084.41,4.06,42.15,JU31449,0.66,5.18,20.89,35-44,Masculino
+2025-07-19,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Desktop,Educação,Awareness,Referral,434.06,26014,584,81,23,4522.71,7.77,35.41,UT75354,0.74,5.36,18.87,35-44,Masculino
+2025-07-28,Campanha Inverno,LinkedIn,Nordeste,Natal,Mobile,Saúde,Consideração,Orgânico,521.71,69692,2122,225,66,12913.3,5.03,28.6,HZ74028,0.25,2.32,7.9,18-24,Feminino
+2025-08-04,Black Friday Teaser,Instagram,Sul,Curitiba,Desktop,Saúde,Conversão,Referral,475.81,24692,1019,98,23,4267.95,4.19,26.5,FZ30696,0.47,4.86,20.69,18-24,Masculino
+2025-07-12,Campanha Primavera,Facebook Ads,Sul,Curitiba,Desktop,Tecnologia,Consideração,Referral,358.38,42506,1132,120,24,10396.03,5.58,40.85,KO63214,0.32,2.99,14.93,18-24,Masculino
+2025-07-10,Campanha Primavera,Instagram,Nordeste,Salvador,Mobile,Educação,Consideração,Orgânico,564.35,65995,3200,287,82,22672.73,4.97,34.95,DF39564,0.18,1.97,6.88,18-24,Masculino
+2025-07-22,Promoção Verão 25,LinkedIn,Sul,Curitiba,Desktop,Saúde,Consideração,Pago,706.28,62726,2256,296,72,19673.71,4.76,27.32,NH56625,0.31,2.39,9.81,25-34,Masculino
+2025-08-03,Black Friday Teaser,LinkedIn,Sudeste,São Paulo,Mobile,Educação,Remarketing,Pago,239.24,44079,2000,245,58,7231.3,6.08,43.96,YH42696,0.12,0.98,4.12,45-54,Masculino
+2025-07-08,Campanha Inverno,Facebook Ads,Sul,Porto Alegre,Mobile,Moda,Awareness,Pago,236.33,45121,1225,86,30,8623.35,4.8,36.51,UC17473,0.19,2.75,7.88,35-44,Masculino
+2025-07-21,Black Friday Teaser,LinkedIn,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Conversão,Social,591.48,55745,1441,201,57,11747.97,3.62,39.25,AU29966,0.41,2.94,10.38,25-34,Masculino
+2025-08-04,Campanha Inverno,Google Ads,Sul,Curitiba,Tablet,Tecnologia,Conversão,Referral,355.87,20678,560,60,21,10255.31,6.98,43.69,XJ57473,0.64,5.93,16.95,45-54,Feminino
+2025-07-22,Campanha Primavera,Google Ads,Nordeste,Recife,Mobile,Saúde,Awareness,Social,547.89,34494,726,59,14,4776.36,7.59,28.85,XL27178,0.75,9.29,39.13,18-24,Feminino
+2025-07-26,Promoção Verão 25,Instagram,Norte,Belém,Mobile,Educação,Remarketing,Orgânico,545.86,15712,518,68,20,6733.1,4.62,40.42,FD89119,1.05,8.03,27.29,45-54,Masculino
+2025-07-23,Promoção Verão 25,LinkedIn,Sudeste,Belo Horizonte,Mobile,Tecnologia,Remarketing,Referral,400.3,27266,1218,159,55,21836.57,6.83,28.71,YJ30933,0.33,2.52,7.28,35-44,Feminino
+2025-07-15,Promoção Verão 25,Google Ads,Norte,Boa Vista,Tablet,Tecnologia,Awareness,Pago,419.57,19838,458,52,18,3992.91,5.74,40.48,SP44372,0.92,8.07,23.31,45-54,Feminino
+2025-07-31,Campanha Inverno,Instagram,Nordeste,Salvador,Desktop,Saúde,Consideração,Pago,248.46,21525,969,119,31,7990.58,7.62,34.0,TD69429,0.26,2.09,8.01,18-24,Masculino
+2025-08-02,Campanha Primavera,LinkedIn,Norte,Belém,Tablet,Saúde,Consideração,Orgânico,671.54,62318,2844,298,94,25519.39,7.05,26.74,DB46181,0.24,2.25,7.14,35-44,Masculino
+2025-07-14,Campanha Inverno,Facebook Ads,Sul,Curitiba,Desktop,Moda,Consideração,Pago,358.77,43177,1589,143,42,13402.44,5.57,37.74,FA15044,0.23,2.51,8.54,18-24,Feminino
+2025-07-25,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Desktop,Educação,Awareness,Pago,247.44,41396,1935,256,98,23285.21,5.98,35.96,GE13980,0.13,0.97,2.52,18-24,Feminino
+2025-07-30,Promoção Verão 25,LinkedIn,Sudeste,Rio de Janeiro,Tablet,Tecnologia,Remarketing,Pago,505.13,58950,1611,137,34,6243.56,3.2,38.68,CB06804,0.31,3.69,14.86,25-34,Feminino
+2025-07-22,Campanha Primavera,Instagram,Sul,Florianópolis,Tablet,Moda,Remarketing,Orgânico,556.61,66089,1909,160,51,16568.67,6.74,35.97,EE54928,0.29,3.48,10.91,25-34,Masculino
+2025-07-19,Promoção Verão 25,Google Ads,Centro-Oeste,Goiânia,Mobile,Moda,Conversão,Orgânico,580.24,56241,1891,188,72,34702.14,3.14,28.62,WW79046,0.31,3.09,8.06,18-24,Feminino
+2025-07-07,Promoção Verão 25,LinkedIn,Sul,Florianópolis,Tablet,Saúde,Awareness,Referral,358.86,63375,1710,123,37,14282.27,5.57,37.72,SS77924,0.21,2.92,9.7,18-24,Masculino
+2025-08-05,Campanha Primavera,Google Ads,Nordeste,Natal,Mobile,Tecnologia,Conversão,Pago,541.64,53542,1720,125,41,19253.47,6.62,39.01,FF03070,0.31,4.33,13.21,35-44,Feminino
+2025-07-07,Promoção Verão 25,Facebook Ads,Nordeste,Recife,Desktop,Moda,Awareness,Pago,391.33,42345,1532,213,66,31652.66,4.51,42.07,TF02096,0.26,1.84,5.93,45-54,Feminino
+2025-08-05,Black Friday Teaser,LinkedIn,Sul,Porto Alegre,Mobile,Moda,Consideração,Orgânico,792.71,24260,523,36,11,1442.27,6.17,25.51,BA01646,1.52,22.02,72.06,18-24,Feminino
+2025-07-19,Promoção Verão 25,Google Ads,Norte,Belém,Tablet,Tecnologia,Conversão,Social,616.83,68084,3228,433,151,37348.46,6.7,43.03,OT75405,0.19,1.42,4.08,18-24,Feminino
+2025-07-11,Black Friday Teaser,LinkedIn,Nordeste,Natal,Mobile,Saúde,Conversão,Referral,733.0,33393,1522,119,30,9559.02,4.28,34.91,TM53130,0.48,6.16,24.43,45-54,Masculino
+2025-08-05,Promoção Verão 25,Facebook Ads,Nordeste,Recife,Desktop,Moda,Conversão,Pago,716.07,26913,560,59,11,5295.02,3.57,36.11,UO08236,1.28,12.14,65.1,35-44,Feminino
+2025-07-30,Campanha Primavera,Instagram,Nordeste,Recife,Tablet,Moda,Remarketing,Referral,675.63,50194,1978,213,64,14958.6,5.6,34.78,LK44121,0.34,3.17,10.56,45-54,Masculino
+2025-07-19,Promoção Verão 25,LinkedIn,Norte,Belém,Tablet,Tecnologia,Remarketing,Pago,434.27,31919,755,102,22,6526.41,6.59,41.9,TR76227,0.58,4.26,19.74,18-24,Masculino
+2025-07-26,Campanha Primavera,Facebook Ads,Nordeste,Natal,Tablet,Tecnologia,Remarketing,Referral,784.34,28656,1151,171,49,24130.71,6.2,30.67,TC73133,0.68,4.59,16.01,25-34,Masculino
+2025-07-08,Black Friday Teaser,LinkedIn,Centro-Oeste,Brasília,Desktop,Educação,Awareness,Orgânico,656.58,66996,2707,161,60,12648.06,5.59,36.76,VN09268,0.24,4.08,10.94,25-34,Feminino
+2025-07-10,Black Friday Teaser,LinkedIn,Nordeste,Natal,Tablet,Moda,Awareness,Pago,598.89,65446,2110,119,37,5786.62,7.21,41.11,BI91772,0.28,5.03,16.19,45-54,Masculino
+2025-08-03,Black Friday Teaser,LinkedIn,Norte,Manaus,Tablet,Moda,Awareness,Social,600.5,38219,1353,195,74,32384.44,7.12,30.57,PC09818,0.44,3.08,8.11,18-24,Feminino
+2025-08-02,Promoção Verão 25,Facebook Ads,Sudeste,Rio de Janeiro,Mobile,Tecnologia,Remarketing,Referral,438.2,46876,2280,248,99,18599.65,7.97,44.26,DY78142,0.19,1.77,4.43,45-54,Feminino
+2025-07-19,Black Friday Teaser,Instagram,Sul,Porto Alegre,Desktop,Moda,Conversão,Pago,292.23,43026,1265,116,24,9525.37,7.48,36.65,TB48682,0.23,2.52,12.18,18-24,Masculino
+2025-07-20,Campanha Inverno,LinkedIn,Centro-Oeste,Goiânia,Mobile,Educação,Remarketing,Pago,375.78,64221,2516,246,74,22764.08,4.67,26.0,YM30267,0.15,1.53,5.08,25-34,Feminino
+2025-07-24,Campanha Inverno,Instagram,Sul,Florianópolis,Desktop,Saúde,Consideração,Orgânico,358.1,16836,352,51,11,5424.72,6.94,26.9,RH67463,1.02,7.02,32.55,18-24,Masculino
+2025-07-21,Promoção Verão 25,Instagram,Norte,Boa Vista,Tablet,Moda,Conversão,Orgânico,244.96,47204,1383,207,49,9805.03,3.16,39.78,TF90183,0.18,1.18,5.0,45-54,Feminino
+2025-07-25,Black Friday Teaser,Facebook Ads,Norte,Manaus,Desktop,Educação,Consideração,Orgânico,254.2,30919,879,76,18,8326.54,6.42,42.36,XA46247,0.29,3.34,14.12,35-44,Masculino
+2025-07-26,Promoção Verão 25,Instagram,Sudeste,São Paulo,Desktop,Saúde,Remarketing,Referral,514.69,32518,1058,158,34,13584.51,6.27,43.66,TS97171,0.49,3.26,15.14,18-24,Feminino
+2025-07-10,Black Friday Teaser,Instagram,Sudeste,Belo Horizonte,Tablet,Tecnologia,Awareness,Orgânico,590.66,26794,915,102,37,4460.18,4.25,42.69,UK14823,0.65,5.79,15.96,45-54,Masculino
+2025-07-17,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Desktop,Tecnologia,Remarketing,Social,538.96,26764,1012,142,43,7740.57,3.53,30.04,EC74408,0.53,3.8,12.53,35-44,Masculino
+2025-07-23,Promoção Verão 25,Google Ads,Sul,Porto Alegre,Tablet,Educação,Consideração,Orgânico,243.26,30592,1164,124,33,5050.07,6.18,27.55,AG79919,0.21,1.96,7.37,35-44,Masculino
+2025-07-19,Campanha Inverno,LinkedIn,Nordeste,Recife,Tablet,Educação,Conversão,Orgânico,636.86,65092,2846,358,131,45463.59,3.76,29.32,EN78557,0.22,1.78,4.86,35-44,Masculino
+2025-08-02,Campanha Inverno,Facebook Ads,Norte,Boa Vista,Tablet,Moda,Remarketing,Social,648.81,65091,1386,76,25,6856.97,4.65,30.77,WG30370,0.47,8.54,25.95,45-54,Masculino
+2025-07-26,Campanha Inverno,Google Ads,Norte,Boa Vista,Desktop,Saúde,Consideração,Social,712.8,39606,1206,174,51,19661.23,7.26,33.43,ZE77799,0.59,4.1,13.98,18-24,Feminino
+2025-07-23,Campanha Inverno,Google Ads,Centro-Oeste,Cuiabá,Mobile,Moda,Remarketing,Social,758.19,46571,1320,150,41,14282.71,7.31,32.19,NH67981,0.57,5.05,18.49,18-24,Feminino
+2025-07-31,Promoção Verão 25,Instagram,Sudeste,Belo Horizonte,Mobile,Moda,Awareness,Social,444.9,31781,1316,81,16,3919.09,6.44,25.71,JK89483,0.34,5.49,27.81,18-24,Feminino
+2025-08-04,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Mobile,Tecnologia,Remarketing,Pago,273.35,61078,2805,270,69,11709.75,3.19,39.93,DU22700,0.1,1.01,3.96,35-44,Masculino
+2025-07-19,Black Friday Teaser,Google Ads,Sul,Florianópolis,Tablet,Moda,Remarketing,Social,426.92,61640,1480,162,52,12116.33,6.81,44.05,HU52093,0.29,2.64,8.21,25-34,Feminino
+2025-07-26,Campanha Primavera,LinkedIn,Centro-Oeste,Goiânia,Mobile,Educação,Conversão,Pago,437.77,63911,2198,172,56,10393.38,7.58,40.03,IN76722,0.2,2.55,7.82,45-54,Masculino
+2025-07-24,Campanha Primavera,Instagram,Nordeste,Salvador,Desktop,Educação,Remarketing,Referral,530.68,48578,2367,147,54,9089.57,4.11,40.02,EE09889,0.22,3.61,9.83,18-24,Masculino
+2025-08-01,Black Friday Teaser,LinkedIn,Nordeste,Salvador,Desktop,Saúde,Consideração,Social,514.79,58696,2404,184,71,21904.52,7.93,30.59,SJ45056,0.21,2.8,7.25,18-24,Masculino
+2025-08-05,Campanha Primavera,Facebook Ads,Sul,Florianópolis,Desktop,Tecnologia,Remarketing,Referral,213.64,45289,1885,258,63,13276.24,7.39,35.74,AS34350,0.11,0.83,3.39,18-24,Feminino
+2025-07-20,Campanha Primavera,LinkedIn,Sul,Florianópolis,Tablet,Educação,Conversão,Pago,210.44,15594,662,84,19,8270.1,5.94,25.58,XJ52464,0.32,2.51,11.08,35-44,Masculino
+2025-07-12,Campanha Inverno,Instagram,Norte,Boa Vista,Mobile,Moda,Remarketing,Pago,364.59,51857,1613,158,60,23736.89,6.96,27.94,TW91021,0.23,2.31,6.08,25-34,Masculino
+2025-07-21,Campanha Primavera,Google Ads,Sul,Florianópolis,Mobile,Educação,Remarketing,Pago,334.29,67079,2862,366,94,35291.32,5.56,28.73,XA71655,0.12,0.91,3.56,18-24,Masculino
+2025-07-09,Campanha Inverno,Instagram,Nordeste,Natal,Mobile,Moda,Conversão,Pago,336.19,55549,1263,121,32,3441.59,4.79,30.55,LY57762,0.27,2.78,10.51,45-54,Feminino
+2025-07-17,Campanha Inverno,Instagram,Nordeste,Fortaleza,Tablet,Moda,Awareness,Referral,305.95,59683,1853,277,91,37590.31,6.93,41.06,XD70504,0.17,1.1,3.36,35-44,Masculino
+2025-07-07,Campanha Inverno,Google Ads,Norte,Boa Vista,Tablet,Saúde,Conversão,Orgânico,382.46,53892,1474,75,28,8131.14,3.02,38.83,HY82413,0.26,5.1,13.66,35-44,Feminino
+2025-07-14,Campanha Primavera,Google Ads,Sudeste,Campinas,Tablet,Educação,Consideração,Orgânico,222.89,32576,1410,164,65,13220.66,4.04,31.93,OY26286,0.16,1.36,3.43,45-54,Masculino
+2025-08-04,Promoção Verão 25,Google Ads,Centro-Oeste,Brasília,Tablet,Educação,Conversão,Pago,236.88,31774,1523,105,25,3153.04,3.25,26.96,NQ54593,0.16,2.26,9.48,45-54,Masculino
+2025-07-25,Campanha Inverno,Instagram,Nordeste,Recife,Mobile,Moda,Consideração,Orgânico,778.48,59289,1602,151,48,22568.7,7.39,36.61,JJ45390,0.49,5.16,16.22,35-44,Feminino
+2025-07-23,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Tablet,Tecnologia,Conversão,Referral,428.6,45998,1332,198,48,11606.31,7.65,42.13,LE31714,0.32,2.16,8.93,18-24,Feminino
+2025-08-04,Campanha Inverno,Facebook Ads,Sudeste,Campinas,Mobile,Tecnologia,Consideração,Pago,519.82,43018,1706,105,35,4398.45,3.96,34.9,ZB00463,0.3,4.95,14.85,45-54,Feminino
+2025-07-13,Campanha Primavera,Facebook Ads,Nordeste,Salvador,Tablet,Moda,Remarketing,Referral,684.23,23909,516,43,9,1111.72,4.89,43.3,BT28277,1.33,15.91,76.03,18-24,Masculino
+2025-08-02,Campanha Primavera,Instagram,Centro-Oeste,Cuiabá,Tablet,Tecnologia,Remarketing,Referral,211.52,25191,1145,110,23,3847.2,4.49,34.96,XT37418,0.18,1.92,9.2,25-34,Feminino
+2025-07-13,Campanha Inverno,Instagram,Sudeste,Belo Horizonte,Tablet,Educação,Remarketing,Referral,725.3,46070,936,66,16,6818.45,3.04,40.29,YI46428,0.77,10.99,45.33,45-54,Feminino
+2025-08-01,Campanha Inverno,Google Ads,Norte,Belém,Tablet,Saúde,Consideração,Orgânico,563.03,15685,748,106,23,5137.74,5.26,26.4,KN86481,0.75,5.31,24.48,18-24,Feminino
+2025-07-15,Campanha Inverno,Facebook Ads,Norte,Manaus,Mobile,Tecnologia,Conversão,Orgânico,474.6,34112,815,96,21,7749.31,6.46,40.23,BT66635,0.58,4.94,22.6,25-34,Feminino
+2025-07-26,Black Friday Teaser,Facebook Ads,Norte,Belém,Desktop,Saúde,Remarketing,Orgânico,468.83,38841,1213,176,46,6843.56,3.16,37.74,OY92404,0.39,2.66,10.19,45-54,Masculino
+2025-07-21,Black Friday Teaser,Google Ads,Centro-Oeste,Goiânia,Mobile,Saúde,Consideração,Social,705.89,66028,2230,295,72,12653.27,6.69,33.47,MZ00866,0.32,2.39,9.8,18-24,Masculino
+2025-07-24,Campanha Primavera,Google Ads,Sudeste,Campinas,Desktop,Saúde,Awareness,Pago,428.42,20325,849,75,26,9414.44,4.01,40.55,UV07200,0.5,5.71,16.48,18-24,Feminino
+2025-07-18,Campanha Inverno,Google Ads,Norte,Manaus,Mobile,Moda,Awareness,Social,682.77,69472,1834,236,47,18081.6,6.64,44.41,PS16953,0.37,2.89,14.53,25-34,Feminino
+2025-07-14,Campanha Primavera,LinkedIn,Sul,Curitiba,Mobile,Tecnologia,Conversão,Pago,326.42,66589,1549,88,25,5314.24,7.55,38.2,ES39545,0.21,3.71,13.06,18-24,Feminino
+2025-07-22,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Tablet,Moda,Consideração,Pago,756.77,69524,2911,253,87,40749.79,7.93,33.23,XA26785,0.26,2.99,8.7,45-54,Feminino
+2025-07-20,Promoção Verão 25,Google Ads,Centro-Oeste,Brasília,Mobile,Educação,Consideração,Pago,606.75,64448,1547,185,45,12567.47,4.12,30.78,AB58674,0.39,3.28,13.48,25-34,Feminino
+2025-07-28,Black Friday Teaser,Google Ads,Nordeste,Recife,Mobile,Tecnologia,Conversão,Orgânico,415.34,56570,2101,312,116,17893.52,6.32,36.98,VX72758,0.2,1.33,3.58,45-54,Feminino
+2025-07-23,Campanha Inverno,Google Ads,Sudeste,São Paulo,Mobile,Moda,Remarketing,Referral,674.74,46161,1864,272,85,36600.45,7.55,37.29,MG00060,0.36,2.48,7.94,18-24,Feminino
+2025-07-30,Black Friday Teaser,Instagram,Nordeste,Natal,Tablet,Educação,Conversão,Referral,324.28,47723,1989,289,67,30816.7,4.38,27.26,SU54818,0.16,1.12,4.84,45-54,Masculino
+2025-08-02,Promoção Verão 25,Instagram,Sudeste,São Paulo,Tablet,Educação,Consideração,Referral,460.85,32443,892,111,41,7733.4,6.7,43.98,MF46082,0.52,4.15,11.24,35-44,Masculino
+2025-07-14,Promoção Verão 25,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Moda,Consideração,Referral,325.01,17267,729,88,34,12466.86,5.97,31.92,VC14313,0.45,3.69,9.56,25-34,Masculino
+2025-07-30,Campanha Inverno,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Tecnologia,Remarketing,Pago,584.29,21575,635,42,9,2599.06,3.24,37.14,SK94844,0.92,13.91,64.92,45-54,Masculino
+2025-07-31,Black Friday Teaser,Instagram,Sul,Curitiba,Mobile,Educação,Consideração,Social,582.09,25134,673,51,15,7249.36,4.23,31.42,QH12698,0.86,11.41,38.81,45-54,Masculino
+2025-07-13,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Desktop,Educação,Awareness,Orgânico,707.41,37198,1741,207,74,29065.42,5.79,32.48,CO92646,0.41,3.42,9.56,35-44,Masculino
+2025-07-29,Campanha Inverno,Instagram,Nordeste,Natal,Tablet,Moda,Conversão,Pago,677.53,53561,2446,161,39,10008.66,7.47,26.79,BE27372,0.28,4.21,17.37,35-44,Masculino
+2025-07-30,Campanha Primavera,Instagram,Centro-Oeste,Cuiabá,Tablet,Educação,Remarketing,Referral,524.59,16295,331,40,9,1908.43,6.01,31.02,CO82099,1.58,13.11,58.29,25-34,Feminino
+2025-07-15,Campanha Inverno,Facebook Ads,Norte,Belém,Tablet,Tecnologia,Remarketing,Pago,329.93,59614,1407,156,32,15882.12,6.87,41.43,JR76353,0.23,2.11,10.31,45-54,Feminino
+2025-07-27,Black Friday Teaser,Google Ads,Norte,Belém,Desktop,Educação,Consideração,Social,531.01,32156,1075,140,39,15352.71,7.22,25.12,QA59585,0.49,3.79,13.62,25-34,Masculino
+2025-07-18,Black Friday Teaser,Google Ads,Sul,Florianópolis,Mobile,Educação,Consideração,Pago,236.58,30307,973,68,21,7826.97,3.9,29.72,UO48695,0.24,3.48,11.27,35-44,Masculino
+2025-07-15,Campanha Inverno,LinkedIn,Nordeste,Fortaleza,Desktop,Educação,Consideração,Referral,453.16,44358,1711,187,42,18560.84,7.14,33.98,PU84138,0.26,2.42,10.79,35-44,Masculino
+2025-08-01,Campanha Primavera,Instagram,Sul,Curitiba,Tablet,Moda,Remarketing,Referral,694.61,35524,835,63,24,3800.36,7.47,42.39,YO49607,0.83,11.03,28.94,18-24,Masculino
+2025-07-13,Campanha Inverno,Google Ads,Centro-Oeste,Goiânia,Tablet,Moda,Remarketing,Orgânico,348.39,18449,725,95,25,3153.75,4.87,33.73,JT71970,0.48,3.67,13.94,35-44,Feminino
+2025-08-04,Campanha Primavera,LinkedIn,Centro-Oeste,Brasília,Tablet,Moda,Conversão,Social,786.1,61914,2656,140,55,25667.53,6.48,40.18,TK68324,0.3,5.62,14.29,25-34,Feminino
+2025-07-18,Campanha Primavera,Facebook Ads,Norte,Belém,Tablet,Moda,Remarketing,Referral,571.97,26575,1108,78,28,9851.82,7.16,29.01,MF39996,0.52,7.33,20.43,25-34,Feminino
+2025-08-01,Black Friday Teaser,LinkedIn,Sudeste,São Paulo,Tablet,Educação,Awareness,Referral,513.4,64840,1843,103,38,15890.92,5.79,37.43,XD02611,0.28,4.98,13.51,35-44,Feminino
+2025-08-03,Campanha Primavera,LinkedIn,Sul,Florianópolis,Mobile,Educação,Awareness,Pago,733.13,56697,2477,266,86,20615.8,4.19,39.7,WK37294,0.3,2.76,8.52,35-44,Feminino
+2025-07-29,Campanha Primavera,Instagram,Nordeste,Natal,Tablet,Tecnologia,Awareness,Social,413.18,22290,1059,111,23,7550.14,5.7,25.88,UI91860,0.39,3.72,17.96,35-44,Feminino
+2025-08-01,Campanha Primavera,LinkedIn,Norte,Manaus,Mobile,Educação,Conversão,Social,283.83,32870,1250,126,34,3941.54,6.57,42.56,ML32360,0.23,2.25,8.35,25-34,Masculino
+2025-07-30,Black Friday Teaser,LinkedIn,Sul,Curitiba,Mobile,Tecnologia,Conversão,Social,239.85,23686,522,34,9,1113.16,3.15,37.76,JW07575,0.46,7.05,26.65,18-24,Feminino
+2025-08-05,Campanha Primavera,Google Ads,Centro-Oeste,Goiânia,Mobile,Moda,Conversão,Social,548.13,63513,2910,326,112,37495.63,4.72,42.41,PT71408,0.19,1.68,4.89,45-54,Feminino
+2025-08-04,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Desktop,Saúde,Consideração,Pago,678.22,45967,2173,279,79,33424.08,7.34,26.07,QD36068,0.31,2.43,8.59,45-54,Masculino
+2025-07-07,Campanha Primavera,LinkedIn,Sul,Curitiba,Tablet,Saúde,Remarketing,Pago,702.68,43081,1097,118,40,5781.91,6.47,28.1,ZN29900,0.64,5.95,17.57,45-54,Masculino
+2025-07-17,Campanha Inverno,Facebook Ads,Nordeste,Salvador,Desktop,Saúde,Consideração,Orgânico,656.46,33773,808,59,17,5812.97,4.16,37.63,CH34178,0.81,11.13,38.62,45-54,Feminino
+2025-07-07,Campanha Inverno,LinkedIn,Sudeste,Belo Horizonte,Mobile,Saúde,Consideração,Social,433.95,25904,1087,106,29,9606.77,7.63,25.19,CC57372,0.4,4.09,14.96,18-24,Feminino
+2025-07-23,Promoção Verão 25,Google Ads,Sul,Florianópolis,Desktop,Moda,Remarketing,Pago,234.4,37490,1402,101,38,16151.29,3.14,33.58,DX19520,0.17,2.32,6.17,45-54,Feminino
+2025-07-15,Promoção Verão 25,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Moda,Consideração,Referral,750.27,25050,1237,83,29,10286.84,6.33,44.78,SB71506,0.61,9.04,25.87,25-34,Feminino
+2025-07-24,Campanha Inverno,Google Ads,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Awareness,Social,690.34,63872,2423,236,80,26939.42,7.78,28.49,QI61146,0.28,2.93,8.63,25-34,Masculino
+2025-07-20,Black Friday Teaser,Google Ads,Norte,Boa Vista,Tablet,Tecnologia,Remarketing,Pago,501.85,21285,887,117,27,10444.47,5.82,36.71,BT93145,0.57,4.29,18.59,25-34,Masculino
+2025-07-10,Promoção Verão 25,Instagram,Sul,Porto Alegre,Mobile,Educação,Remarketing,Referral,731.85,42237,1965,99,24,4731.28,6.44,28.47,ME61400,0.37,7.39,30.49,35-44,Feminino
+2025-07-23,Promoção Verão 25,Google Ads,Sul,Porto Alegre,Tablet,Moda,Conversão,Orgânico,644.84,68206,2988,365,124,23365.63,7.87,28.56,OA84546,0.22,1.77,5.2,35-44,Masculino
+2025-07-19,Black Friday Teaser,Facebook Ads,Sudeste,Campinas,Mobile,Moda,Consideração,Social,525.36,37963,1118,154,58,28608.67,3.86,35.21,JT39688,0.47,3.41,9.06,45-54,Masculino
+2025-07-15,Black Friday Teaser,Instagram,Sul,Porto Alegre,Desktop,Saúde,Conversão,Social,370.86,26344,1208,111,34,8066.34,7.35,36.93,VQ06615,0.31,3.34,10.91,45-54,Masculino
+2025-07-08,Black Friday Teaser,LinkedIn,Nordeste,Recife,Desktop,Educação,Conversão,Pago,503.93,65156,2015,116,35,9443.99,3.71,26.71,YQ01523,0.25,4.34,14.4,18-24,Masculino
+2025-07-20,Promoção Verão 25,Instagram,Sul,Florianópolis,Mobile,Saúde,Remarketing,Social,657.8,28892,686,74,24,4779.57,4.14,30.73,CD64664,0.96,8.89,27.41,18-24,Masculino
+2025-07-20,Black Friday Teaser,Google Ads,Centro-Oeste,Brasília,Tablet,Saúde,Awareness,Pago,430.24,42864,1273,167,33,13283.69,5.73,30.78,GC90790,0.34,2.58,13.04,45-54,Feminino
+2025-07-17,Campanha Primavera,Google Ads,Norte,Boa Vista,Tablet,Educação,Conversão,Social,245.02,35479,1056,119,32,8993.11,5.13,33.01,NK23721,0.23,2.06,7.66,18-24,Feminino
+2025-07-16,Campanha Inverno,Google Ads,Centro-Oeste,Brasília,Desktop,Tecnologia,Consideração,Social,799.75,56594,1602,199,60,8159.23,3.42,43.52,HV21559,0.5,4.02,13.33,25-34,Feminino
+2025-07-17,Black Friday Teaser,LinkedIn,Centro-Oeste,Brasília,Tablet,Saúde,Awareness,Referral,637.09,45611,1648,187,44,5616.17,5.71,33.09,TZ37857,0.39,3.41,14.48,45-54,Masculino
+2025-07-29,Campanha Primavera,Instagram,Sudeste,Rio de Janeiro,Desktop,Educação,Remarketing,Orgânico,772.96,63735,2987,225,55,14489.56,7.3,40.46,JK52863,0.26,3.44,14.05,45-54,Masculino
+2025-07-24,Black Friday Teaser,Facebook Ads,Sudeste,São Paulo,Tablet,Moda,Conversão,Social,518.05,50324,1806,115,39,16620.13,3.02,27.52,SL79033,0.29,4.5,13.28,25-34,Masculino
+2025-07-11,Black Friday Teaser,Instagram,Norte,Boa Vista,Desktop,Educação,Conversão,Pago,554.4,20623,814,66,24,8140.68,5.85,30.79,JI22602,0.68,8.4,23.1,35-44,Masculino
+2025-07-19,Campanha Inverno,Google Ads,Centro-Oeste,Cuiabá,Mobile,Moda,Consideração,Pago,706.47,20797,894,49,13,3940.73,5.42,42.79,MD39362,0.79,14.42,54.34,18-24,Masculino
+2025-08-04,Campanha Primavera,LinkedIn,Sul,Florianópolis,Mobile,Saúde,Remarketing,Orgânico,503.63,62920,1770,180,63,26585.36,7.32,43.76,HC15164,0.28,2.8,7.99,18-24,Masculino
+2025-07-24,Campanha Primavera,LinkedIn,Norte,Belém,Tablet,Saúde,Conversão,Orgânico,359.36,47201,1925,126,31,4214.96,4.12,37.16,SN18146,0.19,2.85,11.59,35-44,Feminino
+2025-07-09,Campanha Primavera,LinkedIn,Norte,Manaus,Desktop,Educação,Consideração,Social,668.08,33990,955,138,40,9452.48,6.58,37.66,MZ08420,0.7,4.84,16.7,18-24,Masculino
+2025-07-27,Promoção Verão 25,Instagram,Norte,Manaus,Tablet,Saúde,Conversão,Orgânico,675.8,34585,1196,127,42,13337.38,7.65,37.92,QZ12646,0.57,5.32,16.09,45-54,Feminino
+2025-07-25,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Mobile,Moda,Remarketing,Referral,498.46,58132,1206,103,22,3092.28,4.41,37.6,UZ49540,0.41,4.84,22.66,18-24,Masculino
+2025-07-26,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Mobile,Educação,Conversão,Pago,664.06,47332,2112,220,78,23271.04,4.59,30.73,YQ24815,0.31,3.02,8.51,18-24,Masculino
+2025-07-20,Black Friday Teaser,LinkedIn,Sudeste,Belo Horizonte,Mobile,Moda,Awareness,Referral,471.17,34258,1197,103,28,6119.56,6.84,26.85,UA39555,0.39,4.57,16.83,45-54,Feminino
+2025-07-07,Promoção Verão 25,LinkedIn,Centro-Oeste,Brasília,Mobile,Saúde,Consideração,Social,706.99,16658,446,28,10,4076.22,7.53,25.46,DQ78824,1.59,25.25,70.7,18-24,Masculino
+2025-07-19,Promoção Verão 25,LinkedIn,Sudeste,São Paulo,Mobile,Saúde,Remarketing,Pago,299.89,39071,1247,142,43,5495.31,6.17,38.79,RU75202,0.24,2.11,6.97,25-34,Masculino
+2025-07-07,Campanha Inverno,Instagram,Sudeste,Campinas,Desktop,Tecnologia,Conversão,Pago,387.81,15557,585,77,21,8924.19,7.58,36.81,IU60893,0.66,5.04,18.47,25-34,Masculino
+2025-08-01,Promoção Verão 25,Facebook Ads,Centro-Oeste,Brasília,Tablet,Tecnologia,Awareness,Referral,577.78,22421,588,56,21,4765.02,4.77,30.07,VA44135,0.98,10.32,27.51,45-54,Masculino
+2025-07-24,Black Friday Teaser,Google Ads,Norte,Boa Vista,Mobile,Saúde,Consideração,Referral,412.65,19781,751,110,33,7226.77,6.0,35.45,BD28147,0.55,3.75,12.5,25-34,Masculino
+2025-07-23,Campanha Primavera,LinkedIn,Centro-Oeste,Cuiabá,Tablet,Tecnologia,Conversão,Social,280.16,18918,930,48,17,7683.36,5.85,33.68,TX41079,0.3,5.84,16.48,35-44,Feminino
+2025-07-17,Campanha Inverno,Google Ads,Sul,Florianópolis,Tablet,Educação,Remarketing,Orgânico,689.44,45775,976,59,17,6535.87,3.74,27.13,CM25736,0.71,11.69,40.56,35-44,Masculino
+2025-07-26,Campanha Inverno,Facebook Ads,Sudeste,São Paulo,Mobile,Moda,Consideração,Social,624.12,31994,762,81,24,8984.48,7.55,44.37,JT66082,0.82,7.71,26.0,18-24,Feminino
+2025-07-12,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Mobile,Educação,Awareness,Referral,497.83,32757,1556,211,81,17108.51,6.77,43.61,LA47670,0.32,2.36,6.15,18-24,Masculino
+2025-07-28,Campanha Primavera,Instagram,Centro-Oeste,Goiânia,Mobile,Moda,Consideração,Referral,208.95,45160,1663,240,50,16974.0,5.33,27.24,CB01183,0.13,0.87,4.18,45-54,Masculino
+2025-08-03,Promoção Verão 25,LinkedIn,Centro-Oeste,Goiânia,Mobile,Moda,Conversão,Orgânico,768.77,38326,1292,105,40,7584.82,4.99,41.55,JU97877,0.6,7.32,19.22,18-24,Masculino
+2025-07-20,Campanha Primavera,Google Ads,Sul,Curitiba,Desktop,Tecnologia,Consideração,Referral,644.36,61016,2847,245,53,24959.96,4.64,44.01,RE83029,0.23,2.63,12.16,45-54,Masculino
+2025-07-13,Campanha Primavera,Facebook Ads,Sul,Porto Alegre,Tablet,Educação,Conversão,Social,408.96,49701,1824,96,37,12426.83,4.57,26.73,WF13327,0.22,4.26,11.05,18-24,Feminino
+2025-08-05,Campanha Primavera,Google Ads,Centro-Oeste,Cuiabá,Mobile,Educação,Remarketing,Orgânico,336.52,44465,2080,250,80,8183.33,6.01,36.96,CS64227,0.16,1.35,4.21,45-54,Feminino
+2025-07-15,Promoção Verão 25,LinkedIn,Sudeste,São Paulo,Desktop,Tecnologia,Remarketing,Orgânico,421.14,52244,1999,220,52,14165.33,4.89,34.67,TB84257,0.21,1.91,8.1,45-54,Feminino
+2025-07-17,Promoção Verão 25,Google Ads,Nordeste,Salvador,Mobile,Saúde,Conversão,Social,713.86,36417,1212,137,36,11064.03,7.24,38.02,WZ85484,0.59,5.21,19.83,25-34,Feminino
+2025-07-07,Black Friday Teaser,LinkedIn,Sul,Curitiba,Desktop,Moda,Conversão,Pago,340.49,69785,2816,410,142,52550.5,6.36,37.48,LG86031,0.12,0.83,2.4,45-54,Masculino
+2025-07-30,Campanha Inverno,Instagram,Sudeste,Rio de Janeiro,Desktop,Tecnologia,Remarketing,Referral,526.94,35627,1684,112,23,5207.9,3.1,38.01,BD99610,0.31,4.7,22.91,45-54,Feminino
+2025-07-31,Campanha Primavera,Facebook Ads,Norte,Boa Vista,Desktop,Educação,Consideração,Social,652.39,38295,1340,115,27,3445.89,5.77,39.17,RS57545,0.49,5.67,24.16,45-54,Feminino
+2025-07-16,Campanha Inverno,LinkedIn,Sul,Florianópolis,Tablet,Saúde,Consideração,Referral,239.08,54054,2387,275,104,36325.2,3.3,30.88,DR80230,0.1,0.87,2.3,18-24,Masculino
+2025-07-13,Black Friday Teaser,Google Ads,Centro-Oeste,Goiânia,Desktop,Moda,Remarketing,Social,441.14,52291,1319,103,23,7330.36,4.12,37.49,DA25688,0.33,4.28,19.18,45-54,Masculino
+2025-07-13,Black Friday Teaser,Instagram,Norte,Boa Vista,Mobile,Educação,Remarketing,Pago,709.65,37563,1387,129,47,9573.0,7.44,37.84,WH04742,0.51,5.5,15.1,25-34,Feminino
+2025-07-20,Promoção Verão 25,Facebook Ads,Norte,Manaus,Desktop,Tecnologia,Consideração,Referral,344.09,23872,1192,177,62,11478.2,5.62,27.37,GG82342,0.29,1.94,5.55,18-24,Masculino
+2025-07-07,Black Friday Teaser,LinkedIn,Norte,Manaus,Tablet,Tecnologia,Consideração,Referral,759.03,69647,3354,205,62,29381.57,3.84,25.22,ZW59262,0.23,3.7,12.24,45-54,Masculino
+2025-07-07,Promoção Verão 25,Facebook Ads,Nordeste,Recife,Desktop,Educação,Remarketing,Social,439.76,26970,760,70,25,4909.52,4.14,43.93,GV11575,0.58,6.28,17.59,35-44,Masculino
+2025-07-23,Black Friday Teaser,Google Ads,Nordeste,Natal,Mobile,Saúde,Remarketing,Social,427.03,54779,2208,232,86,26787.49,4.72,42.5,BP47128,0.19,1.84,4.97,35-44,Masculino
+2025-07-11,Campanha Primavera,LinkedIn,Sul,Porto Alegre,Tablet,Saúde,Consideração,Social,462.25,31779,702,38,14,2282.7,6.35,37.07,PU90211,0.66,12.16,33.02,35-44,Masculino
+2025-07-11,Promoção Verão 25,Instagram,Centro-Oeste,Goiânia,Tablet,Saúde,Consideração,Pago,488.07,15827,766,113,31,6367.95,4.89,26.43,ZO14420,0.64,4.32,15.74,45-54,Feminino
+2025-08-04,Campanha Primavera,Facebook Ads,Nordeste,Salvador,Desktop,Saúde,Consideração,Social,350.07,57863,1289,169,55,11582.19,7.92,43.11,SA40154,0.27,2.07,6.36,45-54,Masculino
+2025-07-31,Promoção Verão 25,Facebook Ads,Centro-Oeste,Goiânia,Tablet,Saúde,Conversão,Orgânico,574.04,68876,3210,220,70,30726.58,4.34,28.22,ZA02129,0.18,2.61,8.2,18-24,Masculino
+2025-07-18,Campanha Primavera,Google Ads,Centro-Oeste,Brasília,Tablet,Moda,Remarketing,Referral,215.5,35357,1164,109,21,4828.96,7.47,33.72,TW18672,0.19,1.98,10.26,18-24,Masculino
+2025-07-09,Black Friday Teaser,Instagram,Sudeste,São Paulo,Tablet,Moda,Remarketing,Pago,551.27,44774,938,101,31,5376.17,7.12,43.2,ES52784,0.59,5.46,17.78,35-44,Masculino
+2025-07-08,Promoção Verão 25,Facebook Ads,Nordeste,Natal,Desktop,Saúde,Remarketing,Pago,658.41,61751,2444,292,112,40463.81,4.55,34.82,XU76137,0.27,2.25,5.88,35-44,Feminino
+2025-07-09,Campanha Inverno,Facebook Ads,Sul,Porto Alegre,Mobile,Moda,Remarketing,Social,381.74,52699,2632,195,41,18399.09,3.63,43.39,TK58023,0.15,1.96,9.31,45-54,Feminino
+2025-07-13,Campanha Primavera,LinkedIn,Nordeste,Natal,Tablet,Educação,Consideração,Social,415.15,33589,694,82,21,3830.88,4.73,25.81,RF00057,0.6,5.06,19.77,35-44,Masculino
+2025-07-26,Black Friday Teaser,Facebook Ads,Nordeste,Salvador,Mobile,Educação,Awareness,Pago,577.05,16732,388,37,14,4788.02,5.34,33.9,ZI55578,1.49,15.6,41.22,45-54,Masculino
+2025-08-05,Black Friday Teaser,Instagram,Sudeste,São Paulo,Tablet,Moda,Consideração,Referral,590.74,39350,951,94,34,14687.71,3.22,41.61,SG63864,0.62,6.28,17.37,18-24,Masculino
+2025-07-23,Campanha Primavera,Facebook Ads,Centro-Oeste,Goiânia,Tablet,Moda,Awareness,Pago,573.25,28038,1046,85,17,4839.91,4.0,28.32,QB24614,0.55,6.74,33.72,45-54,Masculino
+2025-07-21,Black Friday Teaser,Instagram,Sul,Curitiba,Desktop,Moda,Remarketing,Pago,689.44,54090,2266,118,31,11361.04,3.55,44.5,JF56173,0.3,5.84,22.24,25-34,Masculino
+2025-07-15,Promoção Verão 25,Google Ads,Norte,Manaus,Desktop,Educação,Consideração,Orgânico,248.34,56606,2675,215,52,14815.83,3.87,25.31,QT98667,0.09,1.16,4.78,18-24,Feminino
+2025-07-16,Promoção Verão 25,Facebook Ads,Sul,Porto Alegre,Tablet,Moda,Awareness,Referral,685.1,63557,1828,198,43,14918.19,3.0,31.29,HU76891,0.37,3.46,15.93,25-34,Masculino
+2025-07-26,Campanha Primavera,Google Ads,Norte,Belém,Desktop,Moda,Conversão,Orgânico,492.4,28601,724,85,24,10598.28,6.07,39.81,UD12010,0.68,5.79,20.52,45-54,Feminino
+2025-07-10,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Desktop,Tecnologia,Remarketing,Social,505.64,39577,1890,233,92,18454.74,6.49,37.24,XN02203,0.27,2.17,5.5,25-34,Masculino
+2025-08-05,Promoção Verão 25,LinkedIn,Sudeste,Rio de Janeiro,Desktop,Educação,Remarketing,Social,247.44,48644,2345,158,54,14841.62,7.32,33.36,TW81708,0.11,1.57,4.58,45-54,Masculino
+2025-07-21,Promoção Verão 25,Google Ads,Sul,Curitiba,Tablet,Moda,Consideração,Pago,492.78,52996,2268,190,68,19249.74,7.5,28.63,VQ97920,0.22,2.59,7.25,25-34,Masculino
+2025-07-15,Campanha Inverno,LinkedIn,Norte,Belém,Desktop,Moda,Consideração,Orgânico,443.33,67673,1636,106,24,11058.43,7.54,38.14,RV97169,0.27,4.18,18.47,45-54,Feminino
+2025-07-10,Black Friday Teaser,LinkedIn,Norte,Boa Vista,Tablet,Tecnologia,Conversão,Social,703.32,34493,745,52,13,4506.98,5.39,33.7,MP70290,0.94,13.53,54.1,45-54,Masculino
+2025-07-16,Campanha Inverno,LinkedIn,Centro-Oeste,Goiânia,Desktop,Saúde,Remarketing,Referral,304.64,52586,2550,199,53,16517.21,5.52,40.2,VL84610,0.12,1.53,5.75,25-34,Masculino
+2025-07-28,Promoção Verão 25,Instagram,Centro-Oeste,Cuiabá,Desktop,Moda,Consideração,Pago,221.61,44943,1706,234,55,15625.23,3.93,28.7,VX13230,0.13,0.95,4.03,35-44,Masculino
+2025-08-01,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Moda,Conversão,Social,489.14,46456,1803,105,29,11465.8,6.7,27.89,QQ74684,0.27,4.66,16.87,45-54,Feminino
+2025-07-28,Promoção Verão 25,Facebook Ads,Centro-Oeste,Goiânia,Tablet,Educação,Awareness,Social,779.19,66566,1598,178,67,33329.35,6.29,25.96,MI86385,0.49,4.38,11.63,25-34,Feminino
+2025-07-31,Black Friday Teaser,Facebook Ads,Sudeste,Campinas,Mobile,Saúde,Consideração,Pago,771.95,15009,729,49,12,2730.74,7.78,30.43,DQ69426,1.06,15.75,64.33,18-24,Feminino
+2025-07-27,Promoção Verão 25,LinkedIn,Nordeste,Fortaleza,Tablet,Tecnologia,Consideração,Social,405.39,53954,2116,252,53,5424.64,3.98,36.45,CV02355,0.19,1.61,7.65,18-24,Feminino
+2025-07-30,Promoção Verão 25,Google Ads,Centro-Oeste,Goiânia,Tablet,Saúde,Consideração,Social,488.05,23988,1090,115,31,8288.43,6.6,36.26,GQ81265,0.45,4.24,15.74,35-44,Feminino
+2025-07-17,Campanha Primavera,Facebook Ads,Centro-Oeste,Brasília,Mobile,Moda,Conversão,Social,346.18,17836,667,89,20,5482.49,5.58,41.57,SO97011,0.52,3.89,17.31,45-54,Masculino
+2025-07-18,Promoção Verão 25,Google Ads,Norte,Boa Vista,Desktop,Educação,Consideração,Referral,619.36,48714,1778,105,21,7007.41,3.68,35.12,OO45466,0.35,5.9,29.49,45-54,Feminino
+2025-07-30,Campanha Inverno,Instagram,Sul,Florianópolis,Mobile,Educação,Consideração,Referral,595.71,50842,1388,129,51,18867.29,3.83,41.76,FF91541,0.43,4.62,11.68,18-24,Feminino
+2025-07-20,Promoção Verão 25,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Saúde,Remarketing,Orgânico,557.16,54226,1175,106,29,8012.33,5.94,37.59,SW96452,0.47,5.26,19.21,25-34,Masculino
+2025-07-31,Campanha Primavera,Instagram,Sul,Curitiba,Tablet,Tecnologia,Awareness,Orgânico,650.2,49554,2325,232,64,8037.03,3.55,41.57,BU74690,0.28,2.8,10.16,25-34,Masculino
+2025-08-05,Black Friday Teaser,Google Ads,Centro-Oeste,Cuiabá,Desktop,Saúde,Conversão,Pago,788.74,42337,1283,188,60,6364.1,3.91,42.66,GR92908,0.61,4.2,13.15,25-34,Feminino
+2025-07-29,Campanha Primavera,LinkedIn,Centro-Oeste,Brasília,Desktop,Saúde,Remarketing,Social,581.48,25740,766,64,16,2754.46,3.63,44.93,GQ57503,0.76,9.09,36.34,45-54,Feminino
+2025-08-04,Black Friday Teaser,LinkedIn,Nordeste,Salvador,Mobile,Tecnologia,Conversão,Pago,509.86,47125,1074,122,40,13573.71,7.75,35.44,HZ10850,0.47,4.18,12.75,35-44,Masculino
+2025-07-22,Campanha Primavera,Facebook Ads,Nordeste,Fortaleza,Tablet,Educação,Consideração,Referral,790.32,15269,452,41,9,3820.25,4.76,26.82,BK42617,1.75,19.28,87.81,45-54,Feminino
+2025-07-25,Black Friday Teaser,Instagram,Centro-Oeste,Goiânia,Tablet,Educação,Remarketing,Social,590.07,55586,1243,170,62,7674.45,6.52,43.46,YP84842,0.47,3.47,9.52,18-24,Feminino
+2025-07-28,Promoção Verão 25,Google Ads,Sudeste,Belo Horizonte,Mobile,Moda,Awareness,Referral,611.01,69737,1861,153,40,11920.36,6.51,25.06,WR09853,0.33,3.99,15.28,18-24,Feminino
+2025-07-19,Campanha Primavera,Google Ads,Centro-Oeste,Brasília,Mobile,Saúde,Remarketing,Social,792.09,39719,1686,235,57,20856.38,4.07,25.28,FY24250,0.47,3.37,13.9,25-34,Feminino
+2025-07-25,Campanha Inverno,Facebook Ads,Sudeste,Belo Horizonte,Desktop,Tecnologia,Consideração,Orgânico,564.3,52936,1422,180,66,22727.39,7.16,40.29,IA26525,0.4,3.13,8.55,35-44,Masculino
+2025-07-07,Campanha Inverno,Facebook Ads,Norte,Manaus,Desktop,Moda,Conversão,Orgânico,291.17,31860,941,47,17,2953.33,4.28,34.53,GR19292,0.31,6.2,17.13,18-24,Masculino
+2025-07-10,Campanha Inverno,Instagram,Sul,Porto Alegre,Desktop,Moda,Conversão,Orgânico,774.09,28144,891,76,25,6654.7,4.63,39.47,CG36160,0.87,10.19,30.96,18-24,Feminino
+2025-07-16,Promoção Verão 25,LinkedIn,Norte,Boa Vista,Desktop,Saúde,Awareness,Pago,494.78,61873,1680,118,30,5289.22,5.93,28.6,NN35493,0.29,4.19,16.49,45-54,Masculino
+2025-08-01,Promoção Verão 25,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Educação,Consideração,Pago,420.44,64237,1954,153,38,11810.6,3.94,35.29,ZJ37141,0.22,2.75,11.06,25-34,Feminino
+2025-07-26,Promoção Verão 25,Instagram,Norte,Belém,Mobile,Saúde,Conversão,Social,317.72,35302,969,113,41,13764.26,5.45,38.03,GG25962,0.33,2.81,7.75,18-24,Feminino
+2025-07-20,Campanha Primavera,Facebook Ads,Norte,Boa Vista,Mobile,Saúde,Awareness,Social,796.35,18169,727,101,21,6577.75,5.03,25.81,SA30765,1.1,7.88,37.92,35-44,Feminino
+2025-07-26,Promoção Verão 25,LinkedIn,Norte,Manaus,Tablet,Moda,Consideração,Social,284.08,65206,1559,163,64,28144.47,6.07,36.47,XA43445,0.18,1.74,4.44,25-34,Feminino
+2025-07-18,Black Friday Teaser,Instagram,Nordeste,Fortaleza,Mobile,Educação,Conversão,Social,773.11,55839,1700,131,35,10663.88,4.36,34.63,BQ31567,0.45,5.9,22.09,25-34,Masculino
+2025-07-07,Black Friday Teaser,LinkedIn,Norte,Belém,Desktop,Moda,Awareness,Referral,625.15,19388,687,62,21,6491.98,4.59,38.43,JD96504,0.91,10.08,29.77,45-54,Masculino
+2025-07-21,Black Friday Teaser,Google Ads,Norte,Manaus,Tablet,Tecnologia,Consideração,Social,242.16,69993,2919,308,74,20243.09,4.77,38.81,MD22127,0.08,0.79,3.27,25-34,Feminino
+2025-07-10,Black Friday Teaser,Facebook Ads,Norte,Belém,Desktop,Tecnologia,Awareness,Orgânico,727.73,19094,706,78,24,6108.45,4.33,29.42,VU21659,1.03,9.33,30.32,35-44,Feminino
+2025-08-05,Campanha Primavera,Instagram,Nordeste,Natal,Mobile,Saúde,Awareness,Referral,786.69,46805,2193,238,90,28555.37,3.01,40.18,EA91073,0.36,3.31,8.74,35-44,Masculino
+2025-07-29,Black Friday Teaser,LinkedIn,Norte,Boa Vista,Mobile,Educação,Awareness,Referral,244.96,43222,1775,221,76,16897.15,6.11,39.73,ZO46960,0.14,1.11,3.22,18-24,Masculino
+2025-08-01,Black Friday Teaser,LinkedIn,Nordeste,Fortaleza,Desktop,Tecnologia,Conversão,Orgânico,263.89,24123,816,116,39,17918.99,7.06,27.83,OT82130,0.32,2.27,6.77,35-44,Feminino
+2025-07-30,Black Friday Teaser,Google Ads,Norte,Manaus,Desktop,Educação,Conversão,Pago,260.71,48269,2282,274,73,12704.86,5.96,29.15,BJ44520,0.11,0.95,3.57,35-44,Feminino
+2025-07-24,Promoção Verão 25,Instagram,Centro-Oeste,Goiânia,Tablet,Saúde,Awareness,Pago,293.99,55743,1871,196,46,20654.07,3.85,40.67,VZ18482,0.16,1.5,6.39,35-44,Masculino
+2025-07-14,Campanha Inverno,Google Ads,Nordeste,Salvador,Desktop,Saúde,Remarketing,Social,773.0,42539,1151,156,55,18147.26,4.51,35.96,GJ59349,0.67,4.96,14.05,18-24,Masculino
+2025-07-08,Black Friday Teaser,Facebook Ads,Sudeste,São Paulo,Desktop,Saúde,Consideração,Orgânico,336.6,47440,2109,280,82,25592.41,7.39,33.16,CN87895,0.16,1.2,4.1,18-24,Masculino
+2025-07-13,Black Friday Teaser,Facebook Ads,Sudeste,Rio de Janeiro,Mobile,Saúde,Remarketing,Pago,792.19,35565,900,101,31,12151.14,5.08,43.97,LR24410,0.88,7.84,25.55,45-54,Feminino
+2025-07-11,Promoção Verão 25,Instagram,Nordeste,Fortaleza,Mobile,Tecnologia,Consideração,Social,752.72,39950,1724,254,68,28311.57,7.8,26.76,UL86578,0.44,2.96,11.07,25-34,Feminino
+2025-08-03,Campanha Primavera,Facebook Ads,Sul,Florianópolis,Desktop,Moda,Remarketing,Social,693.06,46257,2076,292,113,29553.11,6.46,37.54,HT28701,0.33,2.37,6.13,25-34,Masculino
+2025-08-05,Campanha Inverno,Instagram,Norte,Manaus,Desktop,Moda,Conversão,Pago,201.87,54563,2585,161,33,7907.37,6.37,42.93,DC37642,0.08,1.25,6.12,25-34,Feminino
+2025-07-28,Promoção Verão 25,Google Ads,Sudeste,Campinas,Tablet,Moda,Awareness,Social,794.75,38937,1341,133,44,18824.82,3.99,43.96,JL14452,0.59,5.98,18.06,25-34,Masculino
+2025-07-14,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Mobile,Moda,Awareness,Referral,620.47,19454,632,52,12,5129.08,5.47,37.81,KH61243,0.98,11.93,51.71,25-34,Masculino
+2025-07-18,Campanha Primavera,Facebook Ads,Sudeste,Campinas,Tablet,Educação,Consideração,Social,563.4,40517,1163,68,16,2462.04,5.64,29.17,PY32717,0.48,8.29,35.21,25-34,Feminino
+2025-07-20,Promoção Verão 25,LinkedIn,Nordeste,Salvador,Mobile,Saúde,Remarketing,Pago,412.15,50341,2482,291,67,32427.39,4.79,29.04,QK44413,0.17,1.42,6.15,25-34,Masculino
+2025-07-14,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Educação,Awareness,Social,586.14,68720,2393,266,55,16725.02,3.91,37.69,WP61129,0.24,2.2,10.66,35-44,Feminino
+2025-07-24,Campanha Primavera,Instagram,Norte,Boa Vista,Tablet,Saúde,Awareness,Pago,740.05,40044,987,95,26,12240.82,7.29,34.6,DR57314,0.75,7.79,28.46,45-54,Feminino
+2025-07-24,Campanha Primavera,LinkedIn,Norte,Boa Vista,Mobile,Saúde,Consideração,Referral,588.49,63768,1367,77,30,10597.02,3.75,37.82,AF29311,0.43,7.64,19.62,45-54,Feminino
+2025-07-24,Black Friday Teaser,Google Ads,Sul,Curitiba,Tablet,Educação,Conversão,Referral,752.73,24333,639,46,9,2953.57,3.89,43.73,ES04852,1.18,16.36,83.64,18-24,Feminino
+2025-07-27,Campanha Inverno,Facebook Ads,Norte,Belém,Tablet,Educação,Remarketing,Social,403.63,24479,1159,125,27,8161.96,3.3,39.52,KT65098,0.35,3.23,14.95,45-54,Feminino
+2025-07-11,Campanha Inverno,Facebook Ads,Sudeste,Belo Horizonte,Tablet,Moda,Consideração,Social,355.06,27634,886,60,21,5050.25,4.84,38.84,EP61803,0.4,5.92,16.91,18-24,Masculino
+2025-08-05,Black Friday Teaser,Facebook Ads,Sul,Curitiba,Desktop,Educação,Conversão,Social,585.01,21852,613,64,18,2868.21,6.65,37.35,FI66531,0.95,9.14,32.5,25-34,Masculino
+2025-07-27,Promoção Verão 25,Google Ads,Norte,Belém,Desktop,Saúde,Consideração,Social,329.82,22867,481,38,11,5054.43,3.08,25.07,SZ87858,0.69,8.68,29.98,45-54,Masculino
+2025-07-07,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Saúde,Remarketing,Pago,551.76,29457,1347,187,72,9327.72,6.78,36.74,SP81494,0.41,2.95,7.66,35-44,Masculino
+2025-07-29,Campanha Inverno,LinkedIn,Sul,Florianópolis,Tablet,Saúde,Remarketing,Orgânico,432.32,34010,1669,220,69,24799.44,6.8,40.31,JB14615,0.26,1.97,6.27,45-54,Feminino
+2025-07-25,Promoção Verão 25,LinkedIn,Sul,Porto Alegre,Desktop,Saúde,Consideração,Pago,445.48,53735,1751,150,49,22915.11,3.03,44.35,BQ84867,0.25,2.97,9.09,18-24,Masculino
+2025-08-02,Campanha Primavera,LinkedIn,Sudeste,Rio de Janeiro,Mobile,Educação,Consideração,Referral,507.6,36781,1444,176,49,20361.02,6.96,28.79,IJ55343,0.35,2.88,10.36,18-24,Masculino
+2025-07-11,Campanha Primavera,Instagram,Sul,Porto Alegre,Desktop,Saúde,Conversão,Referral,481.76,43355,894,116,29,9585.97,4.84,32.22,XU61883,0.54,4.15,16.61,35-44,Masculino
+2025-08-04,Campanha Inverno,Facebook Ads,Sul,Florianópolis,Mobile,Educação,Remarketing,Social,722.77,58924,1720,150,46,21164.8,5.94,28.14,IZ87303,0.42,4.82,15.71,35-44,Feminino
+2025-07-30,Campanha Inverno,Google Ads,Centro-Oeste,Brasília,Desktop,Educação,Conversão,Referral,561.29,56077,1976,174,69,33394.32,7.68,31.88,QB77130,0.28,3.23,8.13,25-34,Masculino
+2025-07-28,Campanha Primavera,LinkedIn,Sudeste,Belo Horizonte,Mobile,Tecnologia,Awareness,Social,711.45,47469,2330,333,103,11676.86,5.22,32.59,NW81426,0.31,2.14,6.91,18-24,Masculino
+2025-07-20,Campanha Inverno,Google Ads,Nordeste,Salvador,Mobile,Educação,Remarketing,Referral,775.4,27536,635,77,16,7927.08,5.05,40.88,VQ41180,1.22,10.07,48.46,45-54,Masculino
+2025-07-29,Campanha Primavera,Google Ads,Nordeste,Recife,Tablet,Educação,Awareness,Social,440.34,63753,2784,263,80,18327.61,7.61,34.19,BK91850,0.16,1.67,5.5,18-24,Feminino
+2025-07-22,Campanha Inverno,Facebook Ads,Norte,Manaus,Mobile,Tecnologia,Remarketing,Orgânico,310.64,25387,889,47,16,1776.9,3.94,28.63,RZ06027,0.35,6.61,19.41,18-24,Feminino
+2025-07-10,Campanha Primavera,Facebook Ads,Sudeste,São Paulo,Mobile,Moda,Consideração,Referral,305.37,46976,1229,78,25,4285.52,5.39,27.58,DQ07427,0.25,3.92,12.21,18-24,Feminino
+2025-07-30,Campanha Inverno,LinkedIn,Centro-Oeste,Goiânia,Tablet,Saúde,Consideração,Pago,394.76,68061,2189,160,57,24140.28,6.32,26.96,CL78834,0.18,2.47,6.93,45-54,Feminino
+2025-07-11,Campanha Primavera,Google Ads,Sudeste,Belo Horizonte,Desktop,Moda,Awareness,Social,412.05,17977,623,73,25,8761.21,4.18,28.07,FX20232,0.66,5.64,16.48,18-24,Feminino
+2025-07-18,Campanha Inverno,Google Ads,Norte,Boa Vista,Desktop,Moda,Consideração,Social,482.85,15976,789,92,27,7668.46,5.03,44.03,LQ67182,0.61,5.25,17.88,35-44,Masculino
+2025-07-08,Black Friday Teaser,LinkedIn,Sudeste,Campinas,Tablet,Saúde,Consideração,Referral,326.86,46440,1959,153,52,10689.8,5.94,36.11,CJ53523,0.17,2.14,6.29,45-54,Masculino
+2025-07-25,Campanha Inverno,Google Ads,Centro-Oeste,Goiânia,Tablet,Moda,Remarketing,Orgânico,639.01,17515,543,28,9,2201.58,4.83,30.23,YB66539,1.18,22.82,71.0,35-44,Masculino
+2025-07-13,Promoção Verão 25,LinkedIn,Nordeste,Natal,Mobile,Educação,Conversão,Pago,287.13,23788,621,45,15,4271.6,7.03,41.33,IT62131,0.46,6.38,19.14,18-24,Masculino
+2025-07-12,Black Friday Teaser,Facebook Ads,Sudeste,São Paulo,Tablet,Moda,Consideração,Referral,704.05,42844,1369,106,26,10926.93,4.33,41.7,WC96691,0.51,6.64,27.08,35-44,Masculino
+2025-07-12,Black Friday Teaser,Google Ads,Sudeste,São Paulo,Mobile,Moda,Conversão,Orgânico,573.43,59836,1400,82,19,8769.05,7.12,38.54,YW38841,0.41,6.99,30.18,18-24,Feminino
+2025-07-09,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Awareness,Orgânico,440.32,68238,1440,85,22,9316.21,5.1,36.74,RW86615,0.31,5.18,20.01,25-34,Feminino
+2025-07-30,Promoção Verão 25,Facebook Ads,Sul,Florianópolis,Tablet,Educação,Consideração,Social,703.45,52261,2184,205,52,14206.27,8.0,31.91,EM69203,0.32,3.43,13.53,45-54,Feminino
+2025-07-29,Black Friday Teaser,Google Ads,Nordeste,Recife,Mobile,Saúde,Awareness,Social,524.53,48904,1927,184,40,10757.11,4.3,41.53,LA48013,0.27,2.85,13.11,25-34,Masculino
+2025-07-18,Black Friday Teaser,Google Ads,Sul,Florianópolis,Mobile,Educação,Remarketing,Referral,399.69,18467,604,68,14,5436.95,6.5,33.41,BM12038,0.66,5.88,28.55,18-24,Feminino
+2025-07-24,Black Friday Teaser,LinkedIn,Sudeste,Rio de Janeiro,Mobile,Moda,Awareness,Referral,348.48,51619,1321,73,23,3022.99,4.32,35.67,ZN27460,0.26,4.77,15.15,35-44,Masculino
+2025-07-21,Campanha Primavera,Instagram,Sul,Curitiba,Tablet,Educação,Consideração,Pago,477.34,56910,2263,201,77,28058.2,3.79,40.84,CH57431,0.21,2.37,6.2,35-44,Feminino
+2025-07-23,Black Friday Teaser,Google Ads,Centro-Oeste,Cuiabá,Tablet,Educação,Remarketing,Social,333.45,52488,1276,171,49,6698.35,6.25,32.15,GN58786,0.26,1.95,6.81,35-44,Feminino
+2025-07-25,Campanha Inverno,Instagram,Sudeste,São Paulo,Tablet,Tecnologia,Conversão,Social,397.54,17536,641,50,15,1705.89,5.7,43.68,XH80431,0.62,7.95,26.5,35-44,Masculino
+2025-07-13,Black Friday Teaser,Google Ads,Sul,Curitiba,Mobile,Saúde,Remarketing,Pago,297.88,34660,1686,229,88,37031.82,5.98,37.29,UU45227,0.18,1.3,3.38,35-44,Feminino
+2025-08-03,Promoção Verão 25,Google Ads,Sul,Curitiba,Desktop,Saúde,Awareness,Pago,739.76,26583,1233,81,24,8896.28,7.79,34.92,AP61001,0.6,9.13,30.82,18-24,Masculino
+2025-07-18,Black Friday Teaser,Instagram,Nordeste,Natal,Tablet,Saúde,Awareness,Referral,591.07,56822,1604,112,27,4024.3,6.12,44.69,TQ80353,0.37,5.28,21.89,25-34,Masculino
+2025-07-19,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Desktop,Moda,Conversão,Social,779.11,40763,1044,128,44,20062.94,4.91,31.68,ZV44308,0.75,6.09,17.71,25-34,Masculino
+2025-07-10,Campanha Inverno,Instagram,Sul,Florianópolis,Mobile,Educação,Consideração,Orgânico,339.94,22782,688,69,26,8856.56,6.38,30.34,XM25690,0.49,4.93,13.07,25-34,Masculino
+2025-07-15,Campanha Inverno,LinkedIn,Centro-Oeste,Goiânia,Mobile,Educação,Consideração,Referral,757.88,51180,2198,251,57,6926.51,7.3,33.55,YO21055,0.34,3.02,13.3,18-24,Masculino
+2025-07-27,Black Friday Teaser,Google Ads,Sul,Curitiba,Mobile,Saúde,Consideração,Orgânico,767.94,53022,2078,137,29,11327.09,6.36,29.36,NV70785,0.37,5.61,26.48,25-34,Feminino
+2025-07-09,Campanha Inverno,LinkedIn,Sudeste,Campinas,Mobile,Moda,Remarketing,Orgânico,443.66,40030,865,74,20,7058.55,7.08,39.61,FT45449,0.51,6.0,22.18,35-44,Masculino
+2025-07-23,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Tablet,Tecnologia,Remarketing,Pago,540.17,41915,1966,152,39,15837.99,6.27,44.82,PH38621,0.27,3.55,13.85,25-34,Masculino
+2025-07-24,Black Friday Teaser,Google Ads,Nordeste,Natal,Desktop,Moda,Consideração,Orgânico,293.83,57629,1929,103,39,4823.83,6.79,27.71,FB51670,0.15,2.85,7.53,45-54,Masculino
+2025-07-12,Campanha Inverno,Facebook Ads,Sudeste,São Paulo,Tablet,Moda,Consideração,Pago,633.58,40254,1779,123,45,9356.07,6.56,44.01,JN30481,0.36,5.15,14.08,45-54,Feminino
+2025-07-30,Black Friday Teaser,LinkedIn,Sul,Florianópolis,Desktop,Educação,Consideração,Pago,302.12,22766,911,61,15,7330.78,6.19,36.52,AK75075,0.33,4.95,20.14,25-34,Masculino
+2025-07-28,Promoção Verão 25,Google Ads,Nordeste,Salvador,Desktop,Tecnologia,Consideração,Pago,665.81,49053,1479,118,36,16567.44,3.07,32.55,GR20887,0.45,5.64,18.49,35-44,Masculino
+2025-07-25,Promoção Verão 25,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Saúde,Conversão,Orgânico,464.23,26317,981,129,28,12836.16,4.95,42.77,GG94226,0.47,3.6,16.58,45-54,Feminino
+2025-07-25,Campanha Inverno,Facebook Ads,Norte,Belém,Mobile,Educação,Consideração,Social,766.87,52785,1332,193,43,10037.4,3.83,38.89,TL59660,0.58,3.97,17.83,18-24,Feminino
+2025-08-03,Promoção Verão 25,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Conversão,Orgânico,265.27,47132,1378,162,36,9758.8,6.61,26.04,ZB50292,0.19,1.64,7.37,25-34,Masculino
+2025-08-04,Black Friday Teaser,Google Ads,Norte,Belém,Desktop,Tecnologia,Remarketing,Social,625.83,58631,1348,76,29,13827.54,7.67,44.11,MV09991,0.46,8.23,21.58,45-54,Masculino
+2025-07-16,Promoção Verão 25,Facebook Ads,Norte,Manaus,Mobile,Educação,Consideração,Pago,231.76,69408,2886,371,145,40655.4,5.3,43.14,DX24732,0.08,0.62,1.6,45-54,Feminino
+2025-07-31,Campanha Primavera,Instagram,Nordeste,Natal,Tablet,Tecnologia,Remarketing,Pago,567.18,32340,902,82,21,3614.66,3.77,35.84,HS85261,0.63,6.92,27.01,45-54,Masculino
+2025-07-11,Black Friday Teaser,Google Ads,Centro-Oeste,Goiânia,Desktop,Tecnologia,Awareness,Referral,238.04,69665,2136,200,79,13027.81,3.23,34.87,SE43125,0.11,1.19,3.01,45-54,Masculino
+2025-07-09,Campanha Primavera,LinkedIn,Norte,Manaus,Tablet,Moda,Awareness,Pago,303.98,26665,664,89,27,7047.79,7.68,34.33,YZ52598,0.46,3.42,11.26,35-44,Feminino
+2025-07-15,Black Friday Teaser,Google Ads,Nordeste,Fortaleza,Tablet,Tecnologia,Conversão,Orgânico,695.26,47283,1371,181,54,22052.99,3.98,31.76,OX33914,0.51,3.84,12.88,18-24,Feminino
+2025-07-10,Promoção Verão 25,Google Ads,Sul,Porto Alegre,Mobile,Educação,Awareness,Social,228.27,23310,471,46,16,3812.17,4.1,38.76,UG11702,0.48,4.96,14.27,35-44,Feminino
+2025-07-11,Black Friday Teaser,Facebook Ads,Nordeste,Salvador,Tablet,Saúde,Conversão,Orgânico,704.99,42337,1012,68,21,5804.76,7.12,42.35,WL63697,0.7,10.37,33.57,35-44,Masculino
+2025-07-17,Campanha Inverno,Facebook Ads,Sul,Florianópolis,Tablet,Moda,Consideração,Referral,583.21,17365,353,34,7,2424.15,3.15,44.86,IR05148,1.65,17.15,83.32,35-44,Feminino
+2025-07-24,Campanha Inverno,Instagram,Sul,Florianópolis,Tablet,Moda,Remarketing,Referral,656.89,49740,1229,160,45,22224.56,4.37,43.03,SU23545,0.53,4.11,14.6,45-54,Masculino
+2025-07-17,Black Friday Teaser,LinkedIn,Nordeste,Natal,Tablet,Saúde,Remarketing,Pago,783.69,50763,1549,121,43,9799.61,5.28,30.62,SE24755,0.51,6.48,18.23,35-44,Masculino
+2025-08-01,Black Friday Teaser,Google Ads,Centro-Oeste,Goiânia,Tablet,Saúde,Remarketing,Social,598.41,57221,2518,267,104,13792.04,4.67,39.77,MT01221,0.24,2.24,5.75,18-24,Feminino
+2025-07-13,Campanha Primavera,LinkedIn,Sudeste,São Paulo,Desktop,Moda,Conversão,Orgânico,787.49,35964,1533,76,16,7505.8,5.86,32.37,QW63745,0.51,10.36,49.22,35-44,Masculino
+2025-07-12,Promoção Verão 25,Facebook Ads,Centro-Oeste,Cuiabá,Tablet,Saúde,Conversão,Social,524.4,61230,1369,140,29,3780.63,7.87,26.63,QM26772,0.38,3.75,18.08,45-54,Feminino
+2025-07-25,Campanha Inverno,LinkedIn,Sudeste,Belo Horizonte,Tablet,Tecnologia,Awareness,Pago,378.41,46451,2286,195,41,14907.85,7.36,30.45,YD48268,0.17,1.94,9.23,45-54,Masculino
+2025-07-07,Campanha Inverno,Instagram,Nordeste,Natal,Tablet,Saúde,Conversão,Referral,248.34,46590,1212,168,45,14031.37,7.32,25.85,EX26662,0.2,1.48,5.52,45-54,Masculino
+2025-07-12,Campanha Primavera,Google Ads,Centro-Oeste,Cuiabá,Mobile,Moda,Conversão,Referral,765.6,59875,2422,306,62,16682.46,3.03,28.33,TJ98990,0.32,2.5,12.35,25-34,Feminino
+2025-07-14,Campanha Inverno,Facebook Ads,Nordeste,Recife,Mobile,Moda,Consideração,Orgânico,732.71,40616,1614,95,19,9256.43,4.71,25.81,DO42746,0.45,7.71,38.56,45-54,Feminino
+2025-08-04,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Moda,Conversão,Orgânico,743.62,59357,2145,236,77,7739.71,7.55,33.34,HB47749,0.35,3.15,9.66,35-44,Feminino
+2025-07-10,Black Friday Teaser,Instagram,Norte,Boa Vista,Mobile,Moda,Conversão,Orgânico,393.97,19358,957,97,36,8385.6,7.4,41.95,MB82916,0.41,4.06,10.94,35-44,Feminino
+2025-07-29,Promoção Verão 25,Facebook Ads,Norte,Belém,Desktop,Tecnologia,Conversão,Social,421.64,59470,1598,238,73,8133.99,4.4,25.44,YP03143,0.26,1.77,5.78,18-24,Feminino
+2025-07-29,Black Friday Teaser,Instagram,Norte,Boa Vista,Mobile,Moda,Remarketing,Orgânico,421.43,54462,1568,210,57,22437.7,3.48,27.75,OC41495,0.27,2.01,7.39,35-44,Masculino
+2025-08-01,Promoção Verão 25,Facebook Ads,Nordeste,Natal,Mobile,Educação,Consideração,Pago,625.66,51858,1254,109,37,14010.96,3.04,32.48,TB76264,0.5,5.74,16.91,18-24,Masculino
+2025-08-05,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Mobile,Moda,Awareness,Social,474.06,67513,2399,172,64,7499.17,6.35,31.44,PU33077,0.2,2.76,7.41,35-44,Feminino
+2025-07-16,Promoção Verão 25,Google Ads,Sul,Florianópolis,Tablet,Moda,Conversão,Orgânico,766.7,32414,956,134,30,13347.62,5.61,28.86,FM32290,0.8,5.72,25.56,18-24,Masculino
+2025-07-08,Promoção Verão 25,LinkedIn,Nordeste,Recife,Desktop,Tecnologia,Remarketing,Referral,416.57,56668,1864,178,52,20303.39,6.93,35.49,AN64313,0.22,2.34,8.01,25-34,Feminino
+2025-07-17,Campanha Primavera,Instagram,Sul,Florianópolis,Mobile,Moda,Awareness,Referral,789.11,25347,991,50,16,4662.75,5.65,34.13,ID46781,0.8,15.78,49.32,35-44,Masculino
+2025-07-17,Campanha Primavera,Instagram,Norte,Manaus,Desktop,Educação,Conversão,Social,713.94,45728,1295,105,35,3857.4,6.91,26.81,FY57765,0.55,6.8,20.4,35-44,Masculino
+2025-07-16,Promoção Verão 25,Instagram,Nordeste,Salvador,Mobile,Educação,Awareness,Referral,757.54,16902,364,22,8,1516.19,6.66,39.5,BV79058,2.08,34.43,94.69,18-24,Feminino
+2025-07-29,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Tablet,Tecnologia,Conversão,Pago,613.38,20168,978,123,37,18186.2,6.88,43.75,CY39893,0.63,4.99,16.58,25-34,Feminino
+2025-07-14,Black Friday Teaser,Google Ads,Sul,Florianópolis,Desktop,Saúde,Consideração,Referral,383.06,63917,2799,147,32,6325.06,4.62,43.78,VM98467,0.14,2.61,11.97,25-34,Feminino
+2025-07-09,Campanha Primavera,Google Ads,Norte,Belém,Tablet,Saúde,Conversão,Social,262.98,36971,1381,167,59,27828.87,7.57,35.28,KY75899,0.19,1.57,4.46,25-34,Masculino
+2025-08-01,Campanha Primavera,LinkedIn,Nordeste,Salvador,Tablet,Saúde,Remarketing,Social,623.77,29126,736,41,13,1728.53,6.22,36.51,WF84175,0.85,15.21,47.98,45-54,Masculino
+2025-07-28,Campanha Inverno,Instagram,Sudeste,Campinas,Tablet,Saúde,Awareness,Orgânico,634.49,32607,1441,109,33,14819.78,3.41,31.18,QR76652,0.44,5.82,19.23,45-54,Feminino
+2025-07-30,Promoção Verão 25,Facebook Ads,Centro-Oeste,Brasília,Tablet,Educação,Conversão,Orgânico,502.52,61799,2328,157,43,11802.5,4.87,36.24,PJ19687,0.22,3.2,11.69,18-24,Feminino
+2025-08-02,Black Friday Teaser,Google Ads,Norte,Belém,Desktop,Tecnologia,Remarketing,Orgânico,758.96,46692,1016,119,35,4053.46,4.52,44.43,CV65933,0.75,6.38,21.68,25-34,Feminino
+2025-07-08,Campanha Inverno,Facebook Ads,Sul,Curitiba,Mobile,Educação,Consideração,Social,483.97,23114,615,32,10,2416.15,4.01,43.67,NA14569,0.79,15.12,48.4,45-54,Feminino
+2025-07-23,Black Friday Teaser,Instagram,Norte,Manaus,Mobile,Saúde,Remarketing,Referral,674.52,55763,1237,84,29,4384.09,7.49,41.59,AY87916,0.55,8.03,23.26,18-24,Feminino
+2025-08-03,Promoção Verão 25,LinkedIn,Norte,Manaus,Tablet,Moda,Awareness,Pago,347.09,26778,1211,91,30,5404.5,7.9,33.44,BC20133,0.29,3.81,11.57,35-44,Masculino
+2025-07-31,Promoção Verão 25,Instagram,Sul,Florianópolis,Desktop,Tecnologia,Consideração,Social,437.29,48505,1102,144,57,11247.71,7.34,37.01,NG79171,0.4,3.04,7.67,25-34,Masculino
+2025-08-02,Campanha Primavera,Facebook Ads,Sul,Porto Alegre,Mobile,Educação,Remarketing,Pago,409.87,45973,1081,123,30,11673.27,7.63,29.31,FD72783,0.38,3.33,13.66,25-34,Masculino
+2025-07-12,Campanha Inverno,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Saúde,Consideração,Social,468.68,54565,1178,92,22,7886.57,6.1,25.62,AW43366,0.4,5.09,21.3,35-44,Masculino
+2025-07-20,Campanha Inverno,Facebook Ads,Nordeste,Recife,Desktop,Educação,Consideração,Referral,732.35,54702,2268,117,25,8439.08,3.53,34.0,GZ69362,0.32,6.26,29.29,18-24,Masculino
+2025-08-02,Campanha Inverno,Google Ads,Sudeste,Rio de Janeiro,Desktop,Tecnologia,Awareness,Social,244.38,30131,1477,132,44,9773.81,5.53,40.28,TT40624,0.17,1.85,5.55,35-44,Masculino
+2025-07-09,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Tablet,Educação,Awareness,Social,310.07,57857,2656,280,75,9862.6,6.99,30.17,XC18540,0.12,1.11,4.13,18-24,Feminino
+2025-08-03,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Mobile,Educação,Awareness,Orgânico,602.8,19779,715,62,24,2738.2,7.87,33.2,WM63659,0.84,9.72,25.12,45-54,Feminino
+2025-07-21,Promoção Verão 25,Instagram,Centro-Oeste,Cuiabá,Tablet,Saúde,Conversão,Pago,247.38,30864,1371,187,56,22549.53,3.38,34.48,PH36878,0.18,1.32,4.42,25-34,Feminino
+2025-07-22,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Tablet,Tecnologia,Awareness,Orgânico,393.21,39279,1464,88,25,11665.86,5.96,30.44,QA34273,0.27,4.47,15.73,45-54,Masculino
+2025-07-07,Campanha Inverno,Facebook Ads,Norte,Manaus,Mobile,Tecnologia,Remarketing,Pago,371.11,52388,1259,144,37,5140.65,6.03,32.28,JB34686,0.29,2.58,10.03,45-54,Feminino
+2025-08-01,Campanha Inverno,Google Ads,Sul,Florianópolis,Desktop,Educação,Awareness,Referral,228.35,56029,2162,319,122,24974.42,5.96,35.24,OQ90462,0.11,0.72,1.87,18-24,Feminino
+2025-07-28,Black Friday Teaser,Google Ads,Sul,Florianópolis,Tablet,Moda,Awareness,Pago,573.96,56853,2611,259,93,33388.44,3.69,32.44,CS03125,0.22,2.22,6.17,35-44,Masculino
+2025-08-02,Promoção Verão 25,LinkedIn,Sudeste,Rio de Janeiro,Desktop,Moda,Awareness,Pago,221.48,65001,2565,188,54,17068.95,4.62,26.07,NE91818,0.09,1.18,4.1,45-54,Feminino
+2025-08-03,Black Friday Teaser,Facebook Ads,Norte,Belém,Desktop,Educação,Conversão,Pago,270.42,23958,1063,78,30,14406.77,7.3,42.76,UR98379,0.25,3.47,9.01,35-44,Feminino
+2025-07-08,Campanha Inverno,Facebook Ads,Centro-Oeste,Brasília,Tablet,Saúde,Consideração,Pago,708.82,47832,1884,200,42,9205.27,5.91,34.11,QJ08100,0.38,3.54,16.88,25-34,Masculino
+2025-08-01,Campanha Inverno,Facebook Ads,Sudeste,São Paulo,Tablet,Saúde,Conversão,Pago,737.67,36460,1360,84,29,9683.34,3.24,44.5,OX80873,0.54,8.78,25.44,25-34,Masculino
+2025-07-14,Campanha Primavera,Google Ads,Nordeste,Fortaleza,Mobile,Tecnologia,Awareness,Pago,301.96,64353,1769,254,95,23880.95,7.13,33.36,JT14787,0.17,1.19,3.18,45-54,Feminino
+2025-08-05,Campanha Primavera,Facebook Ads,Centro-Oeste,Brasília,Tablet,Saúde,Consideração,Social,747.79,58345,2298,275,69,32609.02,4.16,42.1,TM77649,0.33,2.72,10.84,45-54,Feminino
+2025-07-23,Promoção Verão 25,Instagram,Norte,Belém,Tablet,Educação,Consideração,Pago,727.38,44748,997,80,27,4690.83,5.17,33.2,FK02733,0.73,9.09,26.94,45-54,Masculino
+2025-07-12,Black Friday Teaser,Google Ads,Nordeste,Natal,Desktop,Moda,Conversão,Referral,220.91,21356,1004,65,14,3388.29,7.98,42.42,XA06356,0.22,3.4,15.78,45-54,Feminino
+2025-07-08,Campanha Primavera,LinkedIn,Sudeste,Belo Horizonte,Tablet,Educação,Remarketing,Social,766.64,18199,567,59,16,5927.33,4.01,30.49,RC67718,1.35,12.99,47.91,35-44,Masculino
+2025-07-30,Black Friday Teaser,Google Ads,Sul,Florianópolis,Desktop,Moda,Consideração,Social,704.58,56903,1469,123,48,7057.05,5.97,34.37,JN18207,0.48,5.73,14.68,25-34,Feminino
+2025-08-05,Black Friday Teaser,Google Ads,Norte,Belém,Mobile,Tecnologia,Awareness,Referral,482.91,64114,1289,133,49,18041.99,7.08,36.05,LV14651,0.37,3.63,9.86,18-24,Masculino
+2025-07-21,Black Friday Teaser,Facebook Ads,Sul,Florianópolis,Mobile,Saúde,Consideração,Referral,589.85,47590,1450,188,69,7624.5,7.12,37.33,AR18351,0.41,3.14,8.55,18-24,Masculino
+2025-08-01,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Mobile,Educação,Remarketing,Referral,567.4,64389,3003,229,66,32328.38,7.98,31.89,QQ14974,0.19,2.48,8.6,18-24,Feminino
+2025-07-28,Campanha Inverno,Instagram,Sudeste,São Paulo,Mobile,Tecnologia,Conversão,Referral,531.94,56468,2792,180,65,18714.48,6.17,43.64,MN20887,0.19,2.96,8.18,45-54,Feminino
+2025-07-11,Promoção Verão 25,Facebook Ads,Sudeste,Campinas,Desktop,Moda,Consideração,Pago,383.39,24626,920,94,26,2743.46,6.68,32.57,GQ60296,0.42,4.08,14.75,45-54,Feminino
+2025-07-21,Campanha Inverno,LinkedIn,Sul,Florianópolis,Desktop,Saúde,Remarketing,Referral,511.82,23805,551,76,21,10469.69,6.68,41.18,CU68801,0.93,6.73,24.37,18-24,Masculino
+2025-07-20,Campanha Primavera,LinkedIn,Nordeste,Recife,Mobile,Educação,Remarketing,Pago,717.28,69224,1811,266,100,48780.5,3.79,37.03,DZ68536,0.4,2.7,7.17,45-54,Masculino
+2025-07-23,Campanha Inverno,LinkedIn,Sudeste,Rio de Janeiro,Tablet,Saúde,Consideração,Pago,706.66,67697,2089,135,33,5544.29,6.67,35.05,AJ32348,0.34,5.23,21.41,18-24,Masculino
+2025-07-22,Black Friday Teaser,Facebook Ads,Nordeste,Recife,Tablet,Educação,Conversão,Social,777.36,62121,1469,117,31,6128.81,4.33,42.26,SI93484,0.53,6.64,25.08,18-24,Feminino
+2025-07-14,Black Friday Teaser,Facebook Ads,Nordeste,Recife,Tablet,Moda,Consideração,Pago,577.96,20203,716,92,20,6333.37,3.65,38.54,AT05652,0.81,6.28,28.9,25-34,Masculino
+2025-08-02,Campanha Inverno,Instagram,Nordeste,Salvador,Mobile,Moda,Remarketing,Pago,632.15,21403,943,84,24,8464.75,4.56,35.97,ZD29980,0.67,7.53,26.34,18-24,Masculino
+2025-08-01,Promoção Verão 25,Instagram,Norte,Belém,Desktop,Tecnologia,Consideração,Social,524.63,35276,1394,135,45,12934.91,3.98,27.6,QC90769,0.38,3.89,11.66,18-24,Masculino
+2025-08-02,Promoção Verão 25,Instagram,Norte,Boa Vista,Tablet,Tecnologia,Awareness,Referral,795.64,30055,1448,206,57,7879.63,5.25,37.87,TR25000,0.55,3.86,13.96,45-54,Feminino
+2025-07-08,Campanha Primavera,Facebook Ads,Sudeste,Belo Horizonte,Desktop,Moda,Consideração,Orgânico,229.56,36266,1637,243,55,25492.72,5.49,29.24,OH64791,0.14,0.94,4.17,18-24,Masculino
+2025-07-19,Campanha Inverno,Google Ads,Sul,Porto Alegre,Desktop,Tecnologia,Consideração,Social,375.68,68364,2066,185,62,26587.07,3.38,42.45,YG88205,0.18,2.03,6.06,18-24,Feminino
+2025-07-23,Black Friday Teaser,LinkedIn,Sudeste,Campinas,Desktop,Educação,Consideração,Pago,569.32,37465,783,71,20,6591.55,6.05,44.33,XY31996,0.73,8.02,28.47,35-44,Masculino
+2025-07-10,Campanha Inverno,Facebook Ads,Nordeste,Fortaleza,Desktop,Tecnologia,Consideração,Orgânico,530.01,26234,1105,118,25,3573.53,3.3,43.15,TZ13492,0.48,4.49,21.2,45-54,Masculino
+2025-08-01,Promoção Verão 25,Facebook Ads,Sudeste,Campinas,Desktop,Saúde,Awareness,Orgânico,381.97,22859,663,48,12,5753.96,6.05,30.61,QQ26557,0.58,7.96,31.83,18-24,Feminino
+2025-07-19,Campanha Inverno,Google Ads,Sudeste,Campinas,Desktop,Tecnologia,Consideração,Pago,290.97,64748,2131,163,36,9418.7,7.73,31.55,JW43837,0.14,1.79,8.08,18-24,Masculino
+2025-07-09,Black Friday Teaser,LinkedIn,Sul,Curitiba,Desktop,Moda,Consideração,Pago,337.82,16339,363,40,10,3033.55,3.45,29.17,IK85930,0.93,8.45,33.78,18-24,Masculino
+2025-07-29,Campanha Primavera,Google Ads,Sul,Curitiba,Mobile,Moda,Awareness,Referral,402.06,18350,799,107,33,11196.52,3.14,28.18,VG48394,0.5,3.76,12.18,45-54,Feminino
+2025-07-29,Promoção Verão 25,Instagram,Sudeste,Belo Horizonte,Desktop,Moda,Consideração,Referral,455.49,65653,3143,439,142,56653.71,4.59,40.91,YC59148,0.14,1.04,3.21,35-44,Masculino
+2025-07-26,Campanha Primavera,Google Ads,Norte,Boa Vista,Mobile,Saúde,Consideração,Pago,568.87,21168,608,70,24,4684.8,5.73,37.27,ES22981,0.94,8.13,23.7,25-34,Masculino
+2025-07-22,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Mobile,Educação,Awareness,Pago,517.05,18096,533,78,22,8700.1,4.97,32.83,TL15293,0.97,6.63,23.5,18-24,Masculino
+2025-08-03,Promoção Verão 25,Instagram,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Awareness,Orgânico,508.14,28269,937,106,38,15779.62,7.25,28.71,UO50562,0.54,4.79,13.37,45-54,Masculino
+2025-07-15,Promoção Verão 25,Google Ads,Sudeste,São Paulo,Mobile,Saúde,Conversão,Pago,634.84,41536,1703,102,38,10842.98,5.65,43.44,GB40794,0.37,6.22,16.71,18-24,Feminino
+2025-07-16,Campanha Inverno,Instagram,Sul,Florianópolis,Desktop,Moda,Awareness,Pago,569.31,49280,2405,262,61,11568.19,7.13,30.72,ML88519,0.24,2.17,9.33,45-54,Feminino
+2025-07-07,Campanha Inverno,Instagram,Sudeste,Campinas,Desktop,Educação,Consideração,Social,345.62,32435,1098,57,16,3509.76,6.0,26.06,WT21577,0.31,6.06,21.6,18-24,Masculino
+2025-07-20,Campanha Inverno,LinkedIn,Sul,Porto Alegre,Desktop,Tecnologia,Consideração,Social,513.51,19611,779,61,16,3838.55,5.95,37.19,RR44764,0.66,8.42,32.09,45-54,Feminino
+2025-08-03,Black Friday Teaser,Facebook Ads,Sul,Florianópolis,Desktop,Saúde,Conversão,Pago,462.3,55385,1342,90,25,5739.81,7.89,28.79,YC64986,0.34,5.14,18.49,45-54,Feminino
+2025-07-07,Black Friday Teaser,Facebook Ads,Norte,Boa Vista,Desktop,Tecnologia,Conversão,Social,705.1,28535,1012,115,40,17566.64,7.66,28.32,GZ18300,0.7,6.13,17.63,45-54,Masculino
+2025-07-08,Campanha Inverno,Facebook Ads,Nordeste,Recife,Mobile,Saúde,Conversão,Pago,620.95,64832,2014,276,69,10674.16,3.91,27.48,DW77654,0.31,2.25,9.0,18-24,Feminino
+2025-07-10,Black Friday Teaser,LinkedIn,Centro-Oeste,Brasília,Desktop,Saúde,Awareness,Orgânico,493.43,23992,506,38,12,3280.48,7.99,26.86,PQ77629,0.98,12.98,41.12,35-44,Masculino
+2025-07-09,Promoção Verão 25,Instagram,Centro-Oeste,Goiânia,Mobile,Moda,Remarketing,Referral,766.14,48587,2243,203,70,33356.49,7.82,37.21,XN02027,0.34,3.77,10.94,45-54,Feminino
+2025-08-01,Campanha Inverno,Facebook Ads,Sudeste,Belo Horizonte,Mobile,Saúde,Remarketing,Orgânico,333.29,59683,1672,166,40,19191.5,6.35,26.02,MF52000,0.2,2.01,8.33,25-34,Feminino
+2025-07-28,Black Friday Teaser,LinkedIn,Sudeste,Campinas,Tablet,Educação,Conversão,Pago,792.15,55659,1850,188,73,29224.93,5.91,32.06,YO38096,0.43,4.21,10.85,35-44,Masculino
+2025-07-14,Black Friday Teaser,Instagram,Centro-Oeste,Goiânia,Tablet,Saúde,Consideração,Orgânico,480.43,43244,901,112,27,3399.42,7.24,32.56,XN38899,0.53,4.29,17.79,18-24,Masculino
+2025-07-07,Campanha Inverno,LinkedIn,Norte,Belém,Tablet,Saúde,Remarketing,Referral,684.75,27104,802,97,33,10673.87,3.31,29.07,RM37042,0.85,7.06,20.75,18-24,Masculino
+2025-07-27,Campanha Inverno,Google Ads,Sul,Florianópolis,Mobile,Tecnologia,Conversão,Pago,647.7,42336,2031,242,95,24753.78,5.35,27.13,RJ20528,0.32,2.68,6.82,45-54,Feminino
+2025-07-22,Campanha Inverno,Google Ads,Norte,Manaus,Tablet,Educação,Consideração,Orgânico,477.94,38918,1339,168,34,3481.12,5.57,36.3,QV66318,0.36,2.84,14.06,45-54,Masculino
+2025-08-01,Campanha Primavera,LinkedIn,Norte,Boa Vista,Mobile,Saúde,Conversão,Pago,772.06,40867,1822,179,47,9426.42,3.25,32.08,TE09890,0.42,4.31,16.43,18-24,Masculino
+2025-07-10,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Desktop,Tecnologia,Remarketing,Orgânico,276.47,41986,939,56,11,3306.37,4.71,35.54,AB33474,0.29,4.94,25.13,45-54,Masculino
+2025-07-26,Black Friday Teaser,Instagram,Sudeste,São Paulo,Mobile,Tecnologia,Remarketing,Referral,466.45,25231,1080,156,46,16839.13,5.45,28.74,VI40501,0.43,2.99,10.14,35-44,Feminino
+2025-07-21,Campanha Primavera,Instagram,Sul,Florianópolis,Desktop,Educação,Conversão,Orgânico,627.39,54788,2376,225,52,13366.78,4.62,42.82,NS40397,0.26,2.79,12.07,45-54,Feminino
+2025-07-08,Black Friday Teaser,LinkedIn,Centro-Oeste,Goiânia,Mobile,Tecnologia,Awareness,Social,617.8,53547,2531,126,29,12183.17,4.44,35.49,VD89683,0.24,4.9,21.3,45-54,Masculino
+2025-07-07,Promoção Verão 25,Google Ads,Sul,Florianópolis,Desktop,Educação,Awareness,Orgânico,436.95,42779,1301,148,31,3222.73,3.98,28.75,IX80605,0.34,2.95,14.1,35-44,Feminino
+2025-07-20,Campanha Primavera,Instagram,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Conversão,Referral,210.86,25262,665,54,13,4217.52,6.64,39.86,LR72993,0.32,3.9,16.22,35-44,Masculino
+2025-07-29,Campanha Primavera,Google Ads,Sul,Florianópolis,Desktop,Moda,Consideração,Referral,432.76,16923,385,29,11,3198.74,4.2,44.99,GA04175,1.12,14.92,39.34,35-44,Feminino
+2025-07-26,Black Friday Teaser,Google Ads,Norte,Boa Vista,Mobile,Moda,Awareness,Orgânico,757.88,46442,2145,180,66,29689.18,7.29,31.7,UG58825,0.35,4.21,11.48,35-44,Feminino
+2025-07-16,Black Friday Teaser,Google Ads,Norte,Manaus,Mobile,Moda,Consideração,Pago,523.12,16431,713,55,13,4780.89,4.59,27.55,PX99348,0.73,9.51,40.24,25-34,Feminino
+2025-07-30,Black Friday Teaser,Instagram,Norte,Belém,Desktop,Moda,Remarketing,Orgânico,740.8,65934,2199,147,47,14142.97,7.43,26.35,PH40909,0.34,5.04,15.76,25-34,Masculino
+2025-08-03,Promoção Verão 25,LinkedIn,Centro-Oeste,Brasília,Desktop,Saúde,Conversão,Social,498.24,33855,1417,92,20,2260.88,7.92,37.41,UB49479,0.35,5.42,24.91,35-44,Feminino
+2025-08-05,Campanha Inverno,LinkedIn,Centro-Oeste,Goiânia,Mobile,Tecnologia,Consideração,Social,431.47,40602,818,50,11,2074.65,4.63,42.86,BQ52078,0.53,8.63,39.22,35-44,Masculino
+2025-07-20,Campanha Primavera,Instagram,Norte,Manaus,Desktop,Educação,Consideração,Social,336.54,60642,1509,187,53,5447.08,5.7,36.68,GV33042,0.22,1.8,6.35,25-34,Masculino
+2025-07-20,Campanha Inverno,Google Ads,Sudeste,Campinas,Desktop,Moda,Conversão,Pago,696.16,51144,2113,127,30,12388.56,3.72,38.23,DI22643,0.33,5.48,23.21,45-54,Feminino
+2025-07-29,Campanha Primavera,Instagram,Sudeste,São Paulo,Tablet,Moda,Remarketing,Referral,200.63,21651,838,82,25,8123.52,7.55,29.42,OF99174,0.24,2.45,8.03,18-24,Feminino
+2025-07-28,Campanha Primavera,Instagram,Sul,Porto Alegre,Desktop,Saúde,Awareness,Pago,436.92,18766,720,36,14,3437.33,4.81,40.4,IV35042,0.61,12.14,31.21,45-54,Masculino
+2025-07-21,Campanha Primavera,Google Ads,Nordeste,Salvador,Mobile,Moda,Awareness,Orgânico,697.94,50296,1622,125,34,5547.61,7.43,44.61,BK77591,0.43,5.58,20.53,18-24,Masculino
+2025-08-03,Black Friday Teaser,Instagram,Centro-Oeste,Goiânia,Tablet,Tecnologia,Consideração,Orgânico,328.69,55669,2330,299,61,21878.6,4.11,38.63,LT09433,0.14,1.1,5.39,25-34,Feminino
+2025-07-07,Campanha Primavera,LinkedIn,Centro-Oeste,Goiânia,Desktop,Educação,Remarketing,Pago,723.63,53589,2336,138,54,19817.75,6.23,35.16,RN07876,0.31,5.24,13.4,45-54,Masculino
+2025-07-14,Campanha Inverno,Instagram,Nordeste,Recife,Mobile,Moda,Conversão,Social,335.93,62470,2984,442,92,23068.59,5.31,34.45,ER62231,0.11,0.76,3.65,25-34,Feminino
+2025-07-28,Campanha Inverno,Instagram,Nordeste,Fortaleza,Desktop,Educação,Conversão,Referral,537.64,22376,528,72,21,10261.27,6.75,29.98,NY90958,1.02,7.47,25.6,35-44,Feminino
+2025-07-30,Black Friday Teaser,LinkedIn,Nordeste,Natal,Desktop,Tecnologia,Remarketing,Orgânico,763.64,35944,1148,114,34,3688.34,3.37,30.23,LI39116,0.67,6.7,22.46,35-44,Feminino
+2025-07-27,Campanha Inverno,LinkedIn,Norte,Belém,Mobile,Educação,Remarketing,Social,232.39,36454,858,99,34,7504.22,4.7,25.96,EC54555,0.27,2.35,6.83,18-24,Masculino
+2025-07-08,Black Friday Teaser,LinkedIn,Norte,Belém,Desktop,Tecnologia,Conversão,Social,446.56,15662,337,39,9,2836.07,3.69,29.22,LJ99141,1.33,11.45,49.62,45-54,Feminino
+2025-07-17,Campanha Inverno,LinkedIn,Norte,Manaus,Tablet,Educação,Awareness,Pago,212.86,51904,2277,213,68,26143.79,5.91,32.84,KB96065,0.09,1.0,3.13,35-44,Masculino
+2025-07-08,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Desktop,Educação,Awareness,Referral,383.58,68995,2188,134,50,23323.78,5.81,42.02,YX78696,0.18,2.86,7.67,35-44,Feminino
+2025-07-31,Campanha Primavera,Facebook Ads,Norte,Belém,Mobile,Educação,Conversão,Referral,681.73,58986,2774,297,90,11315.62,5.42,26.2,LL00381,0.25,2.3,7.57,45-54,Masculino
+2025-07-14,Promoção Verão 25,Instagram,Sul,Porto Alegre,Mobile,Educação,Consideração,Orgânico,636.21,55525,2117,196,66,22554.85,3.55,35.74,LO17081,0.3,3.25,9.64,25-34,Feminino
+2025-07-23,Campanha Inverno,Google Ads,Nordeste,Fortaleza,Desktop,Saúde,Awareness,Pago,401.73,46107,1190,93,34,10277.94,7.65,32.87,KN25775,0.34,4.32,11.82,45-54,Feminino
+2025-07-16,Black Friday Teaser,Instagram,Norte,Manaus,Mobile,Moda,Remarketing,Social,605.93,37638,1749,248,88,39547.61,3.31,27.46,GY45318,0.35,2.44,6.89,45-54,Feminino
+2025-07-29,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Tablet,Moda,Awareness,Referral,262.21,56704,1547,113,36,11219.14,6.42,40.74,IE29681,0.17,2.32,7.28,18-24,Feminino
+2025-07-26,Promoção Verão 25,Instagram,Centro-Oeste,Brasília,Tablet,Educação,Remarketing,Referral,601.25,32545,1605,175,56,15949.22,6.66,31.38,FS03979,0.37,3.44,10.74,25-34,Feminino
+2025-08-05,Promoção Verão 25,LinkedIn,Sudeste,Belo Horizonte,Mobile,Tecnologia,Conversão,Pago,536.17,36638,1726,124,30,10209.34,6.42,28.26,VI18678,0.31,4.32,17.87,18-24,Masculino
+2025-07-28,Campanha Primavera,Google Ads,Norte,Boa Vista,Tablet,Educação,Conversão,Referral,522.36,44926,1053,115,37,7386.73,7.2,27.91,JQ32453,0.5,4.54,14.12,45-54,Masculino
+2025-07-13,Promoção Verão 25,Instagram,Nordeste,Fortaleza,Mobile,Tecnologia,Awareness,Social,275.83,37611,828,63,16,5900.19,7.65,34.87,VB97427,0.33,4.38,17.24,45-54,Masculino
+2025-07-12,Black Friday Teaser,Google Ads,Sudeste,Campinas,Tablet,Tecnologia,Consideração,Pago,447.47,34413,730,70,15,6478.12,7.51,40.32,MW44995,0.61,6.39,29.83,18-24,Masculino
+2025-08-04,Campanha Inverno,Instagram,Sul,Curitiba,Mobile,Educação,Conversão,Referral,277.91,23160,664,50,18,7243.41,5.9,31.68,SV21561,0.42,5.56,15.44,45-54,Feminino
+2025-08-04,Black Friday Teaser,Google Ads,Sul,Porto Alegre,Tablet,Educação,Awareness,Orgânico,687.27,29186,1331,70,18,4797.25,6.75,44.58,AJ89063,0.52,9.82,38.18,35-44,Feminino
+2025-07-16,Campanha Inverno,Google Ads,Norte,Belém,Desktop,Moda,Consideração,Social,314.55,47694,2167,151,56,18511.4,6.44,25.94,BJ00621,0.15,2.08,5.62,25-34,Masculino
+2025-07-25,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Mobile,Saúde,Remarketing,Referral,213.29,59887,2049,110,43,14760.68,7.2,27.55,KV32961,0.1,1.94,4.96,35-44,Feminino
+2025-07-18,Campanha Primavera,Instagram,Norte,Manaus,Tablet,Tecnologia,Consideração,Referral,587.03,17792,593,71,14,2520.97,3.02,38.72,BT77635,0.99,8.27,41.93,35-44,Feminino
+2025-07-10,Campanha Inverno,Instagram,Norte,Boa Vista,Mobile,Tecnologia,Remarketing,Social,398.47,25186,937,107,31,11682.75,3.42,37.59,SY81368,0.43,3.72,12.85,45-54,Feminino
+2025-07-28,Promoção Verão 25,LinkedIn,Sudeste,Campinas,Mobile,Saúde,Conversão,Social,352.46,32955,1387,179,61,19550.93,5.26,36.87,HJ43765,0.25,1.97,5.78,45-54,Masculino
+2025-08-02,Campanha Primavera,Facebook Ads,Sudeste,Rio de Janeiro,Mobile,Saúde,Awareness,Referral,637.58,29941,1462,91,25,2545.49,6.32,33.51,HY46596,0.44,7.01,25.5,35-44,Masculino
+2025-07-18,Campanha Inverno,Instagram,Sul,Porto Alegre,Desktop,Moda,Remarketing,Pago,667.63,16079,653,50,12,3450.79,4.22,44.56,RE03926,1.02,13.35,55.64,18-24,Feminino
+2025-08-04,Black Friday Teaser,Facebook Ads,Centro-Oeste,Goiânia,Tablet,Educação,Awareness,Referral,501.81,58426,2082,162,54,24101.84,4.45,37.87,LG87473,0.24,3.1,9.29,18-24,Masculino
+2025-07-07,Campanha Inverno,Google Ads,Centro-Oeste,Goiânia,Mobile,Saúde,Conversão,Pago,260.59,69882,2241,216,83,28467.93,7.23,38.13,YY24004,0.12,1.21,3.14,18-24,Feminino
+2025-07-20,Black Friday Teaser,LinkedIn,Nordeste,Fortaleza,Mobile,Saúde,Remarketing,Orgânico,553.67,33341,674,97,28,10513.94,7.2,27.29,BS93292,0.82,5.71,19.77,45-54,Feminino
+2025-07-20,Black Friday Teaser,LinkedIn,Sudeste,Belo Horizonte,Tablet,Saúde,Consideração,Referral,202.6,43916,2193,273,77,16803.38,5.69,31.08,RI41435,0.09,0.74,2.63,25-34,Masculino
+2025-07-28,Campanha Inverno,Google Ads,Sul,Florianópolis,Desktop,Saúde,Awareness,Social,439.45,42004,1456,171,62,12616.41,6.14,25.45,YE71761,0.3,2.57,7.09,45-54,Feminino
+2025-07-18,Promoção Verão 25,Facebook Ads,Norte,Boa Vista,Desktop,Educação,Conversão,Referral,666.05,19623,401,51,16,7197.91,5.12,30.18,RX53114,1.66,13.06,41.63,18-24,Masculino
+2025-07-21,Promoção Verão 25,LinkedIn,Sul,Florianópolis,Tablet,Tecnologia,Awareness,Social,393.76,51344,1934,111,41,7269.75,7.05,36.0,PH58268,0.2,3.55,9.6,25-34,Masculino
+2025-07-20,Campanha Primavera,Facebook Ads,Sudeste,Belo Horizonte,Tablet,Educação,Consideração,Pago,779.51,23200,592,75,24,8102.26,5.17,40.47,NU04013,1.32,10.39,32.48,45-54,Feminino
+2025-07-22,Campanha Inverno,Facebook Ads,Nordeste,Recife,Mobile,Tecnologia,Awareness,Referral,572.76,56938,2737,358,101,30528.08,5.37,30.95,UX14047,0.21,1.6,5.67,18-24,Masculino
+2025-07-13,Promoção Verão 25,Google Ads,Sudeste,Belo Horizonte,Desktop,Educação,Consideração,Pago,420.98,39493,1823,273,92,18545.23,6.91,26.81,KP39147,0.23,1.54,4.58,18-24,Masculino
+2025-08-02,Campanha Inverno,Instagram,Sul,Porto Alegre,Desktop,Moda,Conversão,Pago,632.76,50020,1873,97,30,3723.41,5.73,30.89,ES01989,0.34,6.52,21.09,18-24,Feminino
+2025-08-04,Black Friday Teaser,Google Ads,Norte,Boa Vista,Desktop,Moda,Conversão,Orgânico,661.77,58294,1602,168,56,15146.98,3.24,30.76,IP85648,0.41,3.94,11.82,18-24,Feminino
+2025-07-28,Campanha Primavera,LinkedIn,Sudeste,Campinas,Tablet,Tecnologia,Consideração,Orgânico,674.82,37047,1320,131,40,5967.11,4.98,44.16,BT10788,0.51,5.15,16.87,18-24,Feminino
+2025-07-23,Campanha Primavera,Google Ads,Centro-Oeste,Cuiabá,Tablet,Saúde,Awareness,Social,464.95,24495,688,54,14,2256.14,5.04,40.39,DG33384,0.68,8.61,33.21,18-24,Feminino
+2025-07-29,Campanha Inverno,Facebook Ads,Nordeste,Recife,Desktop,Saúde,Consideração,Orgânico,471.7,26805,1194,91,26,10600.56,3.31,26.38,KU00091,0.4,5.18,18.14,25-34,Masculino
+2025-07-17,Promoção Verão 25,Instagram,Centro-Oeste,Cuiabá,Mobile,Saúde,Conversão,Referral,336.78,15038,702,45,14,2071.26,6.63,43.14,KN10062,0.48,7.48,24.06,25-34,Feminino
+2025-07-08,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Tablet,Educação,Conversão,Social,261.65,36641,914,97,23,7644.15,4.25,26.61,DU72958,0.29,2.7,11.38,18-24,Masculino
+2025-08-01,Black Friday Teaser,Instagram,Norte,Manaus,Desktop,Saúde,Awareness,Social,636.52,22901,517,51,11,3264.19,6.66,29.84,LF61331,1.23,12.48,57.87,25-34,Feminino
+2025-07-28,Promoção Verão 25,Instagram,Nordeste,Natal,Desktop,Saúde,Conversão,Orgânico,688.76,49285,1126,59,15,4607.73,3.82,27.25,UZ16735,0.61,11.67,45.92,35-44,Feminino
+2025-07-27,Black Friday Teaser,Instagram,Sudeste,Belo Horizonte,Tablet,Tecnologia,Conversão,Orgânico,689.61,37887,981,50,16,5847.75,7.46,38.42,UX60372,0.7,13.79,43.1,25-34,Feminino
+2025-07-18,Campanha Inverno,Google Ads,Sul,Porto Alegre,Mobile,Saúde,Conversão,Pago,496.2,20281,794,83,25,6478.12,5.12,44.83,MR27152,0.62,5.98,19.85,18-24,Feminino
+2025-08-03,Black Friday Teaser,Facebook Ads,Centro-Oeste,Goiânia,Mobile,Moda,Remarketing,Pago,404.14,49365,1758,144,35,8780.83,3.26,27.67,UC55598,0.23,2.81,11.55,25-34,Feminino
+2025-07-16,Campanha Inverno,Instagram,Norte,Boa Vista,Tablet,Saúde,Remarketing,Orgânico,797.06,47599,1098,78,29,14463.23,7.38,41.38,YT12533,0.73,10.22,27.48,18-24,Feminino
+2025-07-18,Black Friday Teaser,LinkedIn,Sudeste,Campinas,Tablet,Moda,Consideração,Orgânico,232.54,16315,430,27,10,1339.55,5.86,34.17,YV78615,0.54,8.61,23.25,35-44,Feminino
+2025-07-11,Promoção Verão 25,LinkedIn,Norte,Manaus,Mobile,Moda,Consideração,Orgânico,363.33,43172,1119,77,30,14134.76,4.5,43.25,RS73897,0.32,4.72,12.11,25-34,Feminino
+2025-07-09,Campanha Inverno,LinkedIn,Norte,Manaus,Tablet,Saúde,Consideração,Referral,228.42,31054,992,53,18,4540.18,4.48,33.58,OK50547,0.23,4.31,12.69,45-54,Masculino
+2025-07-31,Campanha Inverno,LinkedIn,Nordeste,Fortaleza,Desktop,Educação,Remarketing,Referral,701.26,47461,1856,108,36,10765.8,7.42,42.72,ZW49479,0.38,6.49,19.48,35-44,Masculino
+2025-07-21,Campanha Inverno,Instagram,Norte,Manaus,Tablet,Tecnologia,Conversão,Pago,343.84,36356,1063,123,30,14330.09,3.72,30.95,KV78017,0.32,2.8,11.46,18-24,Feminino
+2025-07-11,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Desktop,Saúde,Conversão,Orgânico,519.28,51209,2162,119,28,13500.2,7.4,34.1,XI11586,0.24,4.36,18.55,35-44,Masculino
+2025-07-18,Campanha Primavera,Instagram,Norte,Manaus,Tablet,Moda,Conversão,Social,662.58,40542,2010,112,37,14682.12,7.42,26.9,DT22884,0.33,5.92,17.91,18-24,Masculino
+2025-07-30,Promoção Verão 25,Google Ads,Nordeste,Recife,Tablet,Saúde,Remarketing,Orgânico,699.85,57090,2560,350,132,57121.18,4.69,43.81,AF53774,0.27,2.0,5.3,25-34,Feminino
+2025-08-03,Campanha Primavera,Instagram,Norte,Manaus,Desktop,Saúde,Awareness,Social,212.21,42480,1367,119,39,16041.99,7.55,29.84,XV99357,0.16,1.78,5.44,18-24,Feminino
+2025-07-20,Black Friday Teaser,Facebook Ads,Centro-Oeste,Brasília,Desktop,Saúde,Conversão,Orgânico,760.48,24159,1020,148,53,12115.2,6.84,25.46,FT04086,0.75,5.14,14.35,25-34,Feminino
+2025-07-18,Promoção Verão 25,Facebook Ads,Norte,Boa Vista,Desktop,Educação,Awareness,Orgânico,415.18,24755,1207,132,30,7884.27,6.6,35.27,BJ24150,0.34,3.15,13.84,35-44,Feminino
+2025-07-08,Promoção Verão 25,LinkedIn,Nordeste,Recife,Tablet,Tecnologia,Remarketing,Social,460.16,18827,471,53,18,4148.49,4.52,26.65,RN66922,0.98,8.68,25.56,45-54,Feminino
+2025-07-20,Promoção Verão 25,Facebook Ads,Centro-Oeste,Brasília,Mobile,Moda,Conversão,Referral,298.13,21813,966,133,50,13463.92,4.42,27.8,LI44348,0.31,2.24,5.96,18-24,Feminino
+2025-07-15,Campanha Primavera,Google Ads,Sudeste,Belo Horizonte,Tablet,Educação,Conversão,Pago,550.76,61049,2292,173,36,12662.37,3.13,26.28,TD41003,0.24,3.18,15.3,45-54,Masculino
+2025-07-11,Promoção Verão 25,LinkedIn,Sudeste,Campinas,Desktop,Tecnologia,Awareness,Orgânico,299.72,31968,1170,70,16,1915.79,6.91,40.22,ZA79612,0.26,4.28,18.73,35-44,Masculino
+2025-07-28,Campanha Primavera,Instagram,Norte,Boa Vista,Tablet,Tecnologia,Awareness,Pago,233.65,36867,1522,152,45,20687.99,6.83,27.58,LD44743,0.15,1.54,5.19,25-34,Masculino
+2025-07-15,Black Friday Teaser,Facebook Ads,Norte,Boa Vista,Tablet,Tecnologia,Awareness,Pago,261.73,52231,1831,107,26,11515.6,4.98,28.3,DA12882,0.14,2.45,10.07,18-24,Feminino
+2025-07-18,Promoção Verão 25,LinkedIn,Norte,Belém,Tablet,Educação,Remarketing,Pago,340.04,65509,1515,200,55,11129.32,7.17,29.72,TA49558,0.22,1.7,6.18,35-44,Feminino
+2025-07-29,Promoção Verão 25,Google Ads,Nordeste,Recife,Mobile,Educação,Consideração,Referral,678.91,58570,2877,385,119,51578.35,6.51,35.56,TY52827,0.24,1.76,5.71,25-34,Masculino
+2025-07-13,Promoção Verão 25,Google Ads,Nordeste,Natal,Desktop,Moda,Awareness,Social,335.91,27533,675,83,28,3228.76,7.21,44.2,JX94465,0.5,4.05,12.0,35-44,Masculino
+2025-07-09,Campanha Inverno,Google Ads,Sul,Curitiba,Mobile,Moda,Remarketing,Orgânico,593.63,24862,577,80,22,4599.27,5.15,31.44,SA04325,1.03,7.42,26.98,45-54,Masculino
+2025-07-25,Campanha Primavera,Facebook Ads,Sul,Florianópolis,Mobile,Tecnologia,Remarketing,Orgânico,209.78,68422,1526,203,51,16006.18,4.07,44.32,AY61911,0.14,1.03,4.11,18-24,Masculino
+2025-07-26,Campanha Inverno,Facebook Ads,Centro-Oeste,Cuiabá,Mobile,Saúde,Awareness,Pago,465.28,39209,1073,98,36,15444.66,4.79,30.15,EO17183,0.43,4.75,12.92,45-54,Feminino
+2025-07-23,Campanha Inverno,Google Ads,Sudeste,São Paulo,Tablet,Saúde,Remarketing,Pago,368.03,48610,1127,126,32,3233.84,6.73,35.64,FF16247,0.33,2.92,11.5,25-34,Masculino
+2025-07-12,Promoção Verão 25,Facebook Ads,Nordeste,Recife,Tablet,Educação,Remarketing,Referral,474.72,37453,1366,196,64,13824.71,5.37,27.59,IP93325,0.35,2.42,7.42,45-54,Feminino
+2025-07-18,Black Friday Teaser,LinkedIn,Sudeste,Campinas,Tablet,Moda,Consideração,Referral,771.44,61872,1556,177,68,25835.13,5.63,25.14,TP84141,0.5,4.36,11.34,18-24,Feminino
+2025-07-29,Campanha Inverno,Google Ads,Norte,Belém,Desktop,Educação,Consideração,Referral,487.78,41261,1279,78,19,9335.16,7.38,25.99,LY86738,0.38,6.25,25.67,25-34,Masculino
+2025-08-02,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Desktop,Moda,Remarketing,Orgânico,429.82,64260,2317,252,81,11996.09,7.14,43.24,PJ74466,0.19,1.71,5.31,45-54,Masculino
+2025-07-07,Campanha Primavera,LinkedIn,Nordeste,Salvador,Tablet,Educação,Awareness,Pago,341.32,54566,1750,155,35,4283.89,6.58,39.0,IW40144,0.2,2.2,9.75,35-44,Feminino
+2025-07-15,Promoção Verão 25,Google Ads,Nordeste,Fortaleza,Tablet,Tecnologia,Awareness,Pago,319.38,48608,1867,279,67,19131.3,4.78,40.24,BC90439,0.17,1.14,4.77,18-24,Feminino
+2025-07-23,Campanha Primavera,LinkedIn,Centro-Oeste,Cuiabá,Tablet,Moda,Consideração,Referral,519.94,67538,1922,222,84,38073.86,6.04,40.23,BS01672,0.27,2.34,6.19,25-34,Masculino
+2025-07-28,Campanha Primavera,Facebook Ads,Sul,Florianópolis,Desktop,Moda,Awareness,Social,333.95,32778,1077,93,32,6547.03,5.52,33.07,WK03630,0.31,3.59,10.44,35-44,Masculino
+2025-07-21,Campanha Primavera,Facebook Ads,Sul,Porto Alegre,Mobile,Moda,Consideração,Orgânico,221.68,67306,3047,444,140,31704.92,3.51,39.49,NC76206,0.07,0.5,1.58,18-24,Feminino
+2025-07-24,Campanha Primavera,LinkedIn,Sul,Florianópolis,Mobile,Tecnologia,Remarketing,Referral,253.24,58000,2254,136,42,8511.84,5.23,31.33,MD89095,0.11,1.86,6.03,45-54,Masculino
+2025-07-30,Black Friday Teaser,LinkedIn,Sul,Florianópolis,Mobile,Moda,Consideração,Social,211.47,45583,2104,157,40,7215.09,3.19,39.79,TB47123,0.1,1.35,5.29,18-24,Feminino
+2025-07-17,Promoção Verão 25,Facebook Ads,Norte,Boa Vista,Mobile,Saúde,Consideração,Orgânico,372.35,24464,1171,97,25,6772.03,5.6,42.86,NS09711,0.32,3.84,14.89,18-24,Masculino
+2025-08-02,Campanha Inverno,LinkedIn,Norte,Boa Vista,Mobile,Moda,Consideração,Orgânico,222.19,45054,1339,139,45,7186.9,6.73,42.67,EY45052,0.17,1.6,4.94,45-54,Feminino
+2025-08-04,Campanha Primavera,LinkedIn,Nordeste,Salvador,Mobile,Moda,Awareness,Referral,290.8,30199,1012,53,19,6349.6,3.24,43.44,OO43251,0.29,5.49,15.31,45-54,Feminino
+2025-07-19,Black Friday Teaser,Google Ads,Centro-Oeste,Brasília,Mobile,Saúde,Remarketing,Orgânico,213.32,24256,797,40,9,4320.59,5.1,30.32,RB93367,0.27,5.33,23.7,35-44,Feminino
+2025-07-17,Promoção Verão 25,LinkedIn,Nordeste,Natal,Tablet,Saúde,Awareness,Orgânico,413.41,41632,1443,135,42,14257.18,4.23,39.0,UD62573,0.29,3.06,9.84,25-34,Masculino
+2025-07-31,Black Friday Teaser,LinkedIn,Norte,Belém,Desktop,Educação,Consideração,Social,242.15,47173,1513,128,28,5821.45,3.01,25.28,LR01771,0.16,1.89,8.65,25-34,Feminino
+2025-07-24,Campanha Inverno,Instagram,Centro-Oeste,Goiânia,Desktop,Educação,Remarketing,Pago,284.84,41762,1378,161,32,15424.8,5.14,44.12,LS90093,0.21,1.77,8.9,25-34,Masculino
+2025-08-01,Campanha Primavera,Facebook Ads,Norte,Manaus,Mobile,Tecnologia,Consideração,Referral,397.1,21353,941,93,23,7185.97,4.09,38.58,KX73265,0.42,4.27,17.27,35-44,Masculino
+2025-07-21,Campanha Primavera,LinkedIn,Nordeste,Recife,Tablet,Tecnologia,Remarketing,Referral,276.32,62604,2180,320,66,10404.16,7.99,44.16,FY15616,0.13,0.86,4.19,45-54,Feminino
+2025-07-15,Campanha Primavera,Google Ads,Nordeste,Natal,Tablet,Tecnologia,Conversão,Social,360.55,55194,1615,203,60,23736.93,3.04,39.77,TH16150,0.22,1.78,6.01,45-54,Feminino
+2025-07-23,Campanha Inverno,Facebook Ads,Sudeste,Campinas,Mobile,Moda,Remarketing,Pago,635.67,31306,1277,84,20,6478.75,6.17,42.8,HU27770,0.5,7.57,31.78,25-34,Feminino
+2025-07-30,Campanha Inverno,Facebook Ads,Sul,Curitiba,Tablet,Moda,Consideração,Referral,673.07,34216,849,111,34,4487.46,7.78,25.85,JG97005,0.79,6.06,19.8,18-24,Feminino
+2025-07-11,Promoção Verão 25,Google Ads,Centro-Oeste,Cuiabá,Desktop,Moda,Consideração,Orgânico,543.06,39530,806,104,26,6776.47,5.49,43.36,CX46707,0.67,5.22,20.89,45-54,Feminino
+2025-08-03,Black Friday Teaser,Facebook Ads,Sudeste,Rio de Janeiro,Mobile,Educação,Consideração,Orgânico,234.01,68031,1909,191,56,9544.61,3.03,34.57,RL63633,0.12,1.23,4.18,45-54,Masculino
+2025-07-19,Campanha Inverno,LinkedIn,Centro-Oeste,Brasília,Desktop,Tecnologia,Conversão,Pago,694.04,60144,1268,121,43,11368.06,3.39,42.8,WX15759,0.55,5.74,16.14,18-24,Feminino
+2025-07-31,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Desktop,Saúde,Awareness,Referral,633.99,19026,709,47,13,4859.97,4.26,37.35,HN40447,0.89,13.49,48.77,45-54,Masculino
+2025-07-17,Campanha Inverno,Google Ads,Norte,Manaus,Tablet,Moda,Remarketing,Pago,251.5,67814,2972,293,96,20746.8,5.45,30.25,AI08743,0.08,0.86,2.62,25-34,Feminino
+2025-07-17,Campanha Primavera,Facebook Ads,Norte,Boa Vista,Tablet,Moda,Awareness,Orgânico,224.92,15895,433,22,7,1919.29,4.77,32.46,UP91803,0.52,10.22,32.13,25-34,Feminino
+2025-07-11,Black Friday Teaser,Instagram,Nordeste,Natal,Desktop,Tecnologia,Awareness,Pago,748.34,58538,1724,109,27,6265.91,3.21,42.54,RY31839,0.43,6.87,27.72,25-34,Feminino
+2025-07-24,Black Friday Teaser,Facebook Ads,Nordeste,Natal,Desktop,Tecnologia,Conversão,Pago,411.43,59649,2486,130,40,4227.91,4.21,26.16,QZ52432,0.17,3.16,10.29,35-44,Feminino
+2025-08-03,Black Friday Teaser,Facebook Ads,Centro-Oeste,Goiânia,Desktop,Tecnologia,Conversão,Pago,650.51,19454,918,122,47,23427.83,7.41,44.78,AY27710,0.71,5.33,13.84,35-44,Feminino
+2025-07-25,Black Friday Teaser,LinkedIn,Nordeste,Natal,Desktop,Tecnologia,Awareness,Orgânico,344.27,67669,1830,125,29,8739.08,5.15,35.85,EE24696,0.19,2.75,11.87,45-54,Feminino
+2025-07-08,Campanha Primavera,Google Ads,Nordeste,Salvador,Desktop,Educação,Conversão,Social,477.06,17258,780,92,25,3965.32,6.74,41.31,MU62298,0.61,5.19,19.08,25-34,Masculino
+2025-08-04,Black Friday Teaser,LinkedIn,Centro-Oeste,Cuiabá,Mobile,Tecnologia,Awareness,Referral,717.37,63712,3042,320,120,42801.86,3.9,27.72,ID71149,0.24,2.24,5.98,45-54,Feminino
+2025-07-18,Black Friday Teaser,Google Ads,Norte,Manaus,Desktop,Tecnologia,Consideração,Pago,366.42,50873,1556,189,57,26303.55,7.95,36.63,HX56664,0.24,1.94,6.43,25-34,Masculino
+2025-07-27,Promoção Verão 25,LinkedIn,Norte,Belém,Tablet,Educação,Remarketing,Pago,588.19,23163,765,70,23,2901.52,7.75,32.31,LH26826,0.77,8.4,25.57,45-54,Masculino
+2025-07-07,Campanha Primavera,LinkedIn,Sudeste,Campinas,Desktop,Saúde,Remarketing,Referral,399.77,36507,1623,226,68,19223.81,7.32,36.82,WE22175,0.25,1.77,5.88,18-24,Masculino
+2025-07-21,Campanha Primavera,Google Ads,Nordeste,Natal,Mobile,Saúde,Conversão,Orgânico,289.9,37840,838,79,18,5345.58,7.15,30.65,ZL42924,0.35,3.67,16.11,35-44,Masculino
+2025-08-05,Promoção Verão 25,Facebook Ads,Sudeste,Belo Horizonte,Tablet,Moda,Conversão,Social,525.19,39953,1379,181,54,6159.04,3.18,31.15,BM47686,0.38,2.9,9.73,18-24,Masculino
+2025-07-22,Black Friday Teaser,Instagram,Norte,Belém,Tablet,Tecnologia,Awareness,Pago,786.04,62819,2927,410,101,12255.91,5.12,25.89,IZ29882,0.27,1.92,7.78,25-34,Feminino
+2025-08-03,Campanha Primavera,Instagram,Centro-Oeste,Goiânia,Desktop,Moda,Awareness,Pago,638.63,58915,2560,291,79,17061.88,5.52,37.41,SD16418,0.25,2.19,8.08,45-54,Masculino
+2025-07-23,Black Friday Teaser,Instagram,Sudeste,Rio de Janeiro,Tablet,Moda,Conversão,Referral,327.05,24676,787,104,22,7928.35,6.82,36.82,RC45547,0.42,3.14,14.87,35-44,Masculino
+2025-07-12,Black Friday Teaser,Instagram,Sul,Porto Alegre,Desktop,Tecnologia,Conversão,Pago,480.25,39505,808,94,23,8318.19,6.12,36.05,QV13671,0.59,5.11,20.88,18-24,Feminino
+2025-08-03,Black Friday Teaser,Instagram,Centro-Oeste,Brasília,Tablet,Saúde,Awareness,Pago,230.72,49009,2198,230,65,28437.56,6.0,40.93,FU80022,0.1,1.0,3.55,45-54,Feminino
+2025-07-10,Campanha Primavera,LinkedIn,Sudeste,Campinas,Tablet,Tecnologia,Remarketing,Social,284.92,17197,474,53,16,4581.19,3.14,41.6,VC48393,0.6,5.38,17.81,45-54,Feminino
+2025-07-20,Campanha Inverno,LinkedIn,Norte,Belém,Tablet,Educação,Consideração,Pago,696.3,41290,1756,248,53,25730.75,7.6,33.9,JM80011,0.4,2.81,13.14,18-24,Feminino
+2025-07-20,Campanha Inverno,Google Ads,Norte,Belém,Desktop,Saúde,Consideração,Social,277.05,45836,1242,153,38,12878.28,3.84,26.8,AQ70353,0.22,1.81,7.29,25-34,Feminino
+2025-08-03,Campanha Inverno,LinkedIn,Sul,Curitiba,Tablet,Moda,Awareness,Orgânico,351.18,20090,731,82,29,6213.08,4.26,33.38,EF30331,0.48,4.28,12.11,35-44,Feminino
+2025-07-25,Promoção Verão 25,LinkedIn,Centro-Oeste,Cuiabá,Mobile,Moda,Remarketing,Referral,308.91,52338,1363,179,39,7242.21,4.76,41.06,RF77638,0.23,1.73,7.92,45-54,Masculino
+2025-07-21,Promoção Verão 25,Instagram,Centro-Oeste,Brasília,Desktop,Tecnologia,Remarketing,Referral,585.02,57887,1362,149,35,7851.55,4.51,33.04,NL05921,0.43,3.93,16.71,25-34,Masculino
+2025-07-13,Campanha Primavera,LinkedIn,Norte,Manaus,Tablet,Tecnologia,Consideração,Social,475.86,18672,734,72,18,4657.08,7.42,36.24,TP01171,0.65,6.61,26.44,45-54,Masculino
+2025-07-31,Campanha Inverno,LinkedIn,Sudeste,São Paulo,Desktop,Moda,Remarketing,Pago,714.15,68206,3380,268,54,12108.34,3.75,41.02,RW72177,0.21,2.66,13.22,25-34,Feminino
+2025-07-16,Campanha Inverno,Google Ads,Norte,Manaus,Mobile,Moda,Conversão,Social,636.49,38051,1594,217,65,24181.3,7.87,31.14,IT13141,0.4,2.93,9.79,35-44,Feminino
+2025-07-11,Promoção Verão 25,Google Ads,Sudeste,Rio de Janeiro,Desktop,Tecnologia,Awareness,Pago,630.19,52605,2513,315,121,45497.91,3.19,30.37,VG71773,0.25,2.0,5.21,45-54,Feminino
+2025-07-20,Campanha Primavera,LinkedIn,Norte,Belém,Mobile,Tecnologia,Awareness,Referral,685.22,62962,2371,176,54,17544.85,4.47,33.57,VM44371,0.29,3.89,12.69,25-34,Masculino
+2025-08-03,Campanha Primavera,Facebook Ads,Centro-Oeste,Cuiabá,Desktop,Educação,Consideração,Orgânico,616.33,36077,742,96,36,10205.75,4.19,30.81,QI14731,0.83,6.42,17.12,25-34,Masculino
+2025-07-13,Campanha Primavera,Instagram,Centro-Oeste,Brasília,Tablet,Moda,Awareness,Pago,242.39,56481,2227,113,39,15722.49,5.18,32.46,OK15602,0.11,2.15,6.22,25-34,Feminino
+2025-08-05,Campanha Inverno,LinkedIn,Norte,Manaus,Tablet,Educação,Remarketing,Pago,496.59,34540,798,72,15,4067.02,7.1,30.21,AC65466,0.62,6.9,33.11,25-34,Masculino
+2025-07-19,Black Friday Teaser,Google Ads,Sudeste,São Paulo,Mobile,Educação,Consideração,Social,710.43,47271,1323,144,49,6086.72,3.26,31.62,DV93046,0.54,4.93,14.5,18-24,Feminino
+2025-08-04,Campanha Inverno,Facebook Ads,Nordeste,Fortaleza,Desktop,Educação,Awareness,Pago,719.81,23047,634,52,14,5049.13,3.43,43.04,DA98283,1.14,13.84,51.41,18-24,Feminino
+2025-07-26,Campanha Inverno,Facebook Ads,Sudeste,Belo Horizonte,Desktop,Saúde,Remarketing,Orgânico,441.94,51145,1403,134,38,4427.81,3.13,32.32,FT82402,0.31,3.3,11.63,18-24,Feminino
+2025-07-17,Campanha Primavera,Facebook Ads,Sudeste,Campinas,Mobile,Educação,Remarketing,Pago,600.84,16726,487,42,14,2726.67,5.33,27.68,VM65285,1.23,14.31,42.92,25-34,Feminino
+2025-07-17,Campanha Inverno,Google Ads,Centro-Oeste,Cuiabá,Desktop,Tecnologia,Conversão,Social,418.82,62724,1927,252,96,37909.6,5.89,27.71,WF37586,0.22,1.66,4.36,18-24,Masculino
+2025-08-01,Campanha Inverno,Facebook Ads,Sul,Porto Alegre,Mobile,Saúde,Remarketing,Pago,221.59,30464,780,88,31,14872.92,7.46,33.71,EZ17776,0.28,2.52,7.15,25-34,Masculino
+2025-07-19,Promoção Verão 25,Facebook Ads,Sudeste,Campinas,Desktop,Tecnologia,Consideração,Referral,338.67,50740,2470,366,102,21614.61,6.2,31.42,OI96417,0.14,0.93,3.32,35-44,Feminino
+2025-08-04,Campanha Primavera,Google Ads,Norte,Belém,Mobile,Moda,Conversão,Referral,548.97,51857,2507,195,74,22772.55,7.96,35.62,NW49876,0.22,2.82,7.42,18-24,Masculino
+2025-07-07,Black Friday Teaser,LinkedIn,Sul,Florianópolis,Tablet,Educação,Consideração,Social,773.86,24676,740,104,34,16646.83,6.99,28.3,NA13031,1.05,7.44,22.76,18-24,Feminino
+2025-07-24,Black Friday Teaser,Instagram,Sul,Florianópolis,Desktop,Tecnologia,Remarketing,Social,541.98,49522,1006,84,29,8470.31,6.5,42.42,UF90963,0.54,6.45,18.69,35-44,Masculino
